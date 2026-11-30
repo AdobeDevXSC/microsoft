@@ -15,7 +15,7 @@ import {
 } from './aem.js';
 
 // pages with these blocks load scripts/commerce.js and the drop-ins; other pages skip them
-const COMMERCE_BLOCKS = '.product-details, .product-list-page, .product-recommendations';
+const COMMERCE_BLOCKS = '.product-details, .product-list-page, .product-recommendations, .product-carousel';
 
 if (window.trustedTypes && window.trustedTypes.createPolicy) {
   const innerTT = window.trustedTypes.createPolicy('tt-inner', {
@@ -187,6 +187,18 @@ function decorateSectionMetadata(main) {
 }
 
 /**
+ * Marks the paragraph right after a default-content h2/h3 as its intro (`p.intro`).
+ * CSS styles the class rather than `h2 + p`: in the DA quick-edit canvas every heading and
+ * paragraph sits in its own editor wrapper, so sibling selectors stop matching there.
+ * @param {Element} main The container element
+ */
+function decorateIntros(main) {
+  main.querySelectorAll('.default-content-wrapper :is(h2, h3) + p').forEach((p) => {
+    p.classList.add('intro');
+  });
+}
+
+/**
  * Decorates the main element.
  * @param {Element} main The main element
  */
@@ -198,6 +210,7 @@ export function decorateMain(main) {
   decorateSectionMetadata(main);
   decorateBlocks(main);
   decorateButtons(main);
+  decorateIntros(main);
 }
 
 /**

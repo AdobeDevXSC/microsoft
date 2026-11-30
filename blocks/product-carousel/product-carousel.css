@@ -1,0 +1,208 @@
+/* Product Carousel - source (microsoft.com/en-us/store/b/black-friday .productcards):
+   heading 29px/600, "Showing 1 through 4 of N items" + See all, 249px elevated cards
+   (shadow 0 2px 4px / 0 0 1px), 205px image area, body padding 0 16px, purple save badge,
+   underlined #0067b8 name, struck-out #505050 original price, 3-line description,
+   58px chevron controls either side */
+.product-carousel {
+  --product-carousel-card-width: 249px;
+  --product-carousel-gap: 16px;
+
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.product-carousel .product-carousel-header {
+  margin-bottom: 24px;
+}
+
+.product-carousel .product-carousel-header h2,
+.product-carousel .product-carousel-header h3 {
+  margin: 0 0 8px;
+  font-size: 29px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.product-carousel .product-carousel-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 16px;
+}
+
+.product-carousel .product-carousel-meta p {
+  margin: 0;
+}
+
+.product-carousel .product-carousel-viewport {
+  position: relative;
+}
+
+.product-carousel .product-carousel-track {
+  display: flex;
+  gap: var(--product-carousel-gap);
+  margin: 0;
+  padding: 4px 4px 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  list-style: none;
+}
+
+.product-carousel .product-carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+.product-carousel .product-carousel-track:focus-visible {
+  outline: 2px solid #0067b8;
+  outline-offset: 2px;
+}
+
+.product-carousel .product-carousel-card {
+  position: relative; /* keeps the visually hidden price label inside the scroller */
+  display: flex;
+  flex: 0 0 min(var(--product-carousel-card-width), 78%);
+  flex-direction: column;
+  padding-bottom: 24px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgb(0 0 0 / 13%), 0 0 1px rgb(0 0 0 / 11%);
+  scroll-snap-align: start;
+}
+
+.product-carousel .product-carousel-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 205px;
+}
+
+.product-carousel .product-carousel-image img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.product-carousel .product-carousel-body {
+  padding: 16px 16px 0;
+}
+
+.product-carousel .product-carousel-badge {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 6px 12px;
+  background-color: #882a8b;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.product-carousel .product-carousel-body h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.product-carousel .product-carousel-body h3 a:any-link {
+  color: #0067b8;
+  text-decoration: underline;
+}
+
+.product-carousel .product-carousel-body h3 a:hover {
+  color: #005da6;
+}
+
+.product-carousel .product-carousel-price {
+  margin: 0 0 16px;
+}
+
+.product-carousel .product-carousel-price s {
+  color: #505050;
+}
+
+.product-carousel .product-carousel-price strong {
+  font-weight: 600;
+}
+
+.product-carousel .product-carousel-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.product-carousel .product-carousel-description {
+  display: -webkit-box;
+  margin: 0;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+}
+
+.product-carousel .product-carousel-prev,
+.product-carousel .product-carousel-next {
+  display: none;
+}
+
+@media (width >= 900px) {
+  /* four cards between 58px chevron columns (source: cards at x=118..1162 in a 1152px row) */
+  .product-carousel .product-carousel-viewport {
+    padding: 0 46px;
+  }
+
+  .product-carousel .product-carousel-card {
+    flex-basis: calc((100% - 3 * var(--product-carousel-gap)) / 4);
+  }
+
+  .product-carousel .product-carousel-prev,
+  .product-carousel .product-carousel-next {
+    position: absolute;
+    top: 0;
+    bottom: 12px;
+    display: block;
+    width: 46px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #171717;
+    cursor: pointer;
+  }
+
+  .product-carousel .product-carousel-prev[hidden],
+  .product-carousel .product-carousel-next[hidden] {
+    display: none;
+  }
+
+  .product-carousel .product-carousel-prev { left: 0; }
+  .product-carousel .product-carousel-next { right: 0; }
+
+  .product-carousel .product-carousel-prev::before,
+  .product-carousel .product-carousel-next::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 14px;
+    height: 14px;
+    border-top: 2px solid currentcolor;
+    border-left: 2px solid currentcolor;
+    transform: translate(-30%, -50%) rotate(-45deg);
+  }
+
+  .product-carousel .product-carousel-next::before {
+    transform: translate(-70%, -50%) rotate(135deg);
+  }
+
+  .product-carousel .product-carousel-prev:disabled,
+  .product-carousel .product-carousel-next:disabled {
+    opacity: 0.3;
+    cursor: default;
+  }
+}

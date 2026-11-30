@@ -1,6 +1,6 @@
 /* Hero Banner: full-bleed image, overlay text card (source: 1280 x 549, card 384px at x=64, padding 48px) */
 main > .section.hero-banner-container > div,
-body.store-pdp main > .section.hero-banner-container > div {
+body:is(.store-pdp, .store-deals) main > .section.hero-banner-container > div {
   max-width: none;
   padding: 0;
 }
