@@ -175,8 +175,9 @@ main .section[id="specs"] .default-content-wrapper h3 {
   }
 }
 
-main .default-content-wrapper h2 + p,
-main .default-content-wrapper h3 + p {
+/* intro paragraph right after an h2/h3 (class set by decorateIntros in scripts.js, so it also
+   matches in the DA quick-edit canvas, where headings and paragraphs are wrapped separately) */
+main .default-content-wrapper p.intro {
   max-width: 760px;
   font-size: var(--body-font-size-l);
   line-height: 1.4;
@@ -187,8 +188,7 @@ main .section.dark:not(.footnotes-container) > .default-content-wrapper {
   text-align: center;
 }
 
-main .section.dark:not(.footnotes-container) > .default-content-wrapper h2 + p,
-main .section.dark:not(.footnotes-container) > .default-content-wrapper h3 + p {
+main .section.dark:not(.footnotes-container) > .default-content-wrapper p.intro {
   margin-inline: auto;
 }
 
@@ -555,7 +555,7 @@ main .section.highlight {
 
 /* store-pdp template: Microsoft Store product page (light, Segoe UI, #0067b8 accent).
    Values from the source page computed styles (microsoft.com/en-us/d/xbox-nano-controller). */
-body.store-pdp {
+body:is(.store-pdp, .store-deals) {
   --store-accent: #0067b8;
   --store-accent-hover: #005da6;
   --store-badge: #ffb900;
@@ -569,7 +569,13 @@ body.store-pdp {
   background-color: #fff;
 }
 
-body.store-pdp main {
+/* store-deals template: sale/collection pages (microsoft.com/en-us/store/b/black-friday)
+   use the wider 1152px container */
+body.store-deals {
+  --store-content-width: 1152px;
+}
+
+body:is(.store-pdp, .store-deals) main {
   --background-color: #fff;
   --text-color: #000;
   --link-color: var(--store-accent);
@@ -587,21 +593,21 @@ body.store-pdp main {
   line-height: 24px;
 }
 
-body.store-pdp main > .section {
+body:is(.store-pdp, .store-deals) main > .section {
   padding: 24px 0;
 }
 
-body.store-pdp main > .section:first-of-type {
+body:is(.store-pdp, .store-deals) main > .section:first-of-type {
   padding: 0;
 }
 
 /* 933px content column, like the source container (side padding 20px / 40px from 900px) */
-body.store-pdp main > .section > div {
+body:is(.store-pdp, .store-deals) main > .section > div {
   max-width: var(--store-content-width);
 }
 
-body.store-pdp main h2,
-body.store-pdp main h3 {
+body:is(.store-pdp, .store-deals) main h2,
+body:is(.store-pdp, .store-deals) main h3 {
   margin: 0 0 12px;
   font-family: var(--store-font-family);
   font-weight: 600;
@@ -609,23 +615,23 @@ body.store-pdp main h3 {
   text-transform: none;
 }
 
-body.store-pdp main h2 {
+body:is(.store-pdp, .store-deals) main h2 {
   margin-bottom: 16px;
   font-size: var(--store-h2-size);
   line-height: 1.2;
 }
 
-body.store-pdp main h3 {
+body:is(.store-pdp, .store-deals) main h3 {
   font-size: var(--store-h3-size);
   line-height: 1.2;
 }
 
-body.store-pdp main p {
+body:is(.store-pdp, .store-deals) main p {
   margin: 0 0 16px;
 }
 
 /* centered section headings ("Our smallest controller...", "Why buy ...") */
-body.store-pdp main > .section > .default-content-wrapper:first-child h2 {
+body:is(.store-pdp, .store-deals) main > .section > .default-content-wrapper:first-child h2 {
   margin: 0 auto 48px;
   max-width: 622px;
   font-size: var(--store-h2-size);
@@ -633,15 +639,15 @@ body.store-pdp main > .section > .default-content-wrapper:first-child h2 {
 }
 
 /* heading + "See all" above the recommendations (left aligned, like the source) */
-body.store-pdp main .product-recommendations-container > .default-content-wrapper:first-child h2 {
+body:is(.store-pdp, .store-deals) main .product-recommendations-container > .default-content-wrapper:first-child h2 {
   margin: 0 0 8px;
   max-width: none;
   text-align: left;
 }
 
 /* Microsoft Store buttons: square 2px corners, 16px semibold */
-body.store-pdp main a.button:any-link,
-body.store-pdp main button.button {
+body:is(.store-pdp, .store-deals) main a.button:any-link,
+body:is(.store-pdp, .store-deals) main button.button {
   margin: 8px 24px 8px 0;
   border: 2px solid transparent;
   border-radius: 2px;
@@ -651,40 +657,42 @@ body.store-pdp main button.button {
   font-weight: 600;
   line-height: 16px;
   text-decoration: none;
+  white-space: normal;
+  max-width: 100%;
 }
 
-body.store-pdp main a.button.primary:any-link {
+body:is(.store-pdp, .store-deals) main a.button.primary:any-link {
   border-color: var(--store-accent);
   background-color: var(--store-accent);
   color: #fff;
 }
 
-body.store-pdp main a.button.primary:hover,
-body.store-pdp main a.button.primary:focus-visible {
+body:is(.store-pdp, .store-deals) main a.button.primary:hover,
+body:is(.store-pdp, .store-deals) main a.button.primary:focus-visible {
   border-color: var(--store-accent-hover);
   background-color: var(--store-accent-hover);
   color: #fff;
 }
 
-body.store-pdp main a.button.secondary:any-link {
+body:is(.store-pdp, .store-deals) main a.button.secondary:any-link {
   border-color: var(--store-accent);
   background-color: transparent;
   color: var(--store-accent);
 }
 
-body.store-pdp main a.button.secondary:hover,
-body.store-pdp main a.button.secondary:focus-visible {
+body:is(.store-pdp, .store-deals) main a.button.secondary:hover,
+body:is(.store-pdp, .store-deals) main a.button.secondary:focus-visible {
   background-color: var(--store-accent);
   color: #fff;
 }
 
-body.store-pdp main p.button-wrapper:has(> a.secondary:only-child) {
+body:is(.store-pdp, .store-deals) main p.button-wrapper:has(> a.secondary:only-child) {
   text-align: center;
 }
 
 /* text links with a chevron (".cta" in the source) */
-body.store-pdp main a.store-cta:any-link,
-body.store-pdp main .product-recommendations-container .default-content-wrapper p > a:any-link:only-child {
+body:is(.store-pdp, .store-deals) main a.store-cta:any-link,
+body:is(.store-pdp, .store-deals) main .product-recommendations-container .default-content-wrapper p > a:any-link:only-child {
   display: inline-block;
   position: relative;
   padding-right: 27px;
@@ -693,8 +701,8 @@ body.store-pdp main .product-recommendations-container .default-content-wrapper 
   text-decoration: none;
 }
 
-body.store-pdp main a.store-cta:any-link::after,
-body.store-pdp main .product-recommendations-container .default-content-wrapper p > a:any-link:only-child::after {
+body:is(.store-pdp, .store-deals) main a.store-cta:any-link::after,
+body:is(.store-pdp, .store-deals) main .product-recommendations-container .default-content-wrapper p > a:any-link:only-child::after {
   content: "";
   position: absolute;
   top: 50%;
@@ -706,7 +714,37 @@ body.store-pdp main .product-recommendations-container .default-content-wrapper 
   transform: translateY(-50%) rotate(45deg);
 }
 
-body.store-pdp main a.store-cta:hover {
+body:is(.store-pdp, .store-deals) main a.store-cta:hover {
   text-decoration: underline;
 }
+
+/* store-deals: page title (h1) centered above the feature card, FAQ heading left aligned */
+body.store-deals main > .section > .default-content-wrapper:first-child h1 {
+  margin: 24px auto 48px;
+  max-width: 768px;
+  font-family: var(--store-font-family);
+  font-size: var(--store-h2-size);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: normal;
+  text-align: center;
+}
+
+body.store-deals main > .section.accordion-faq-container > .default-content-wrapper:first-child h2 {
+  margin: 0 0 24px;
+  max-width: none;
+  text-align: left;
+}
+
+/* small print sections (Section Metadata style: legal) */
+body:is(.store-pdp, .store-deals) main > .section.legal {
+  padding-bottom: 48px;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+body:is(.store-pdp, .store-deals) main > .section.legal p {
+  margin: 0 0 16px;
+}
+
 /* stylelint-enable no-descending-specificity */

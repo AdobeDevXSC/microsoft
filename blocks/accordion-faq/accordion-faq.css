@@ -288,3 +288,86 @@ main .section.accordion-faq-container .default-content-wrapper:has(+ .accordion-
     font-size: var(--heading-font-size-m);
   }
 }
+
+/* store pages: Microsoft Store FAQ (full container width, 16px semibold questions,
+   #0067b8 underlined Expand All / Collapse All links; source black-friday .accordion-component) */
+/* stylelint-disable no-descending-specificity -- template overrides of the Surface FAQ rules above */
+body:is(.store-pdp, .store-deals) .accordion-faq {
+  --accordion-faq-keyline: #d2d2d2;
+  --accordion-faq-answer-color: #000;
+
+  max-width: none;
+}
+
+body:is(.store-pdp, .store-deals) main > .section.accordion-faq-container {
+  padding: 24px 0 48px;
+}
+
+body:is(.store-pdp, .store-deals) main > .section.accordion-faq-container > .default-content-wrapper:has(+ .accordion-faq-wrapper) {
+  max-width: var(--store-content-width);
+}
+
+body:is(.store-pdp, .store-deals) .accordion-faq .accordion-faq-controls,
+body:is(.store-pdp, .store-deals) main .section .default-content-wrapper:has(> :is(h2, h3):last-child) + .accordion-faq-wrapper .accordion-faq-controls {
+  position: static;
+  justify-content: flex-start;
+  gap: 0;
+  margin: 0 0 16px;
+}
+
+body:is(.store-pdp, .store-deals) main .section.accordion-faq-container .default-content-wrapper:has(+ .accordion-faq-wrapper) > :is(h2, h3):last-child {
+  margin-bottom: 24px;
+}
+
+body:is(.store-pdp, .store-deals) .accordion-faq .accordion-faq-controls button {
+  height: auto;
+  padding: 10px 14px 10px 0;
+  color: var(--store-accent);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: normal;
+  text-decoration: underline;
+}
+
+body:is(.store-pdp, .store-deals) .accordion-faq .accordion-faq-controls button::after {
+  display: none;
+}
+
+/* "Expand All | Collapse All" */
+body:is(.store-pdp, .store-deals) .accordion-faq .accordion-faq-controls button + button::before {
+  content: "|";
+  margin-right: 14px;
+  color: #000;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+body:is(.store-pdp, .store-deals) .accordion-faq .accordion-faq-controls button:disabled {
+  color: #505050;
+  text-decoration: none;
+  opacity: 1;
+}
+
+body:is(.store-pdp, .store-deals) .accordion-faq .accordion-faq-item-label {
+  padding: 24px 12px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  letter-spacing: normal;
+}
+
+body:is(.store-pdp, .store-deals) .accordion-faq .accordion-faq-item-label::before {
+  top: 18px;
+}
+
+body:is(.store-pdp, .store-deals) .accordion-faq .accordion-faq-item-body {
+  padding: 0 12px 24px;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+body:is(.store-pdp, .store-deals) .accordion-faq .accordion-faq-item-body a:any-link {
+  color: var(--store-accent);
+}
+/* stylelint-enable no-descending-specificity */

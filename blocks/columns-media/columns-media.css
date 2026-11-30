@@ -36,10 +36,6 @@
   margin-bottom: 16px;
 }
 
-.columns-media .columns-media-text p:last-child {
-  margin-bottom: 0;
-}
-
 .columns-media.dark .columns-media-inner {
   background-color: #000;
   color: #fff;
@@ -53,6 +49,11 @@
 .columns-media.dark .columns-media-text h3,
 .columns-media.dark .columns-media-text p {
   color: #fff;
+}
+
+.columns-media .columns-media-text p:last-child,
+.columns-media .columns-media-text .prosemirror-editor:last-child p {
+  margin-bottom: 0;
 }
 
 @media (width >= 768px) {
@@ -84,6 +85,43 @@
   }
 
   .columns-media.dark .columns-media-text {
+    padding: 48px;
+  }
+}
+
+/* warm: deals feature card - beige #f5ede6, image col 33.33%, black primary button
+   (source: black-friday .feature, 1152 x 274) */
+.columns-media.warm .columns-media-inner {
+  background-color: #f5ede6;
+}
+
+.columns-media.warm .columns-media-text {
+  padding: 24px;
+}
+
+.columns-media.warm a.button.primary:any-link {
+  border-color: #000;
+  background-color: #000;
+  color: #fff;
+}
+
+.columns-media.warm a.button.primary:hover,
+.columns-media.warm a.button.primary:focus-visible {
+  border-color: #262626;
+  background-color: #262626;
+  color: #fff;
+}
+
+@media (width >= 768px) {
+  .columns-media.warm .columns-media-inner {
+    min-height: 274px;
+  }
+
+  .columns-media.warm .columns-media-image {
+    flex-basis: 33.333%;
+  }
+
+  .columns-media.warm .columns-media-text {
     padding: 48px;
   }
 }
