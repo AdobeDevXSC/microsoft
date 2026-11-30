@@ -149,5 +149,54 @@
         "price": 52.3
       }
     ]
+  },
+  {
+    "sku": "surface-laptop-13-8-inch-7th-edition",
+    "priceBookId": "main",
+    "regular": 1399.99,
+    "discounts": [
+      {
+        "code": "cyber_week_2026",
+        "price": 1049.99
+      }
+    ]
+  },
+  {
+    "sku": "surface-pro-13-inch-11th-edition",
+    "priceBookId": "main",
+    "regular": 1299.99
+  },
+  {
+    "sku": "surface-laptop-15-inch-7th-edition",
+    "priceBookId": "main",
+    "regular": 1599.99,
+    "discounts": [
+      {
+        "code": "cyber_week_2026",
+        "price": 1099.99
+      }
+    ]
+  },
+  {
+    "sku": "surface-pro-for-business-13-inch-12th-edition-intel",
+    "priceBookId": "main",
+    "regular": 2299.99,
+    "discounts": [
+      {
+        "code": "cyber_week_2026",
+        "price": 2184.99
+      }
+    ]
+  },
+  {
+    "sku": "xbox-wireless-controller-forza-horizon-6-limited-edition",
+    "priceBookId": "main",
+    "regular": 89.99,
+    "discounts": [
+      {
+        "code": "cyber_week_2026",
+        "price": 77.99
+      }
+    ]
   }
 ]

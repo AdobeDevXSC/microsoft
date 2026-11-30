@@ -317,6 +317,24 @@
     "searchTypes": []
   },
   {
+    "code": "cyberweek",
+    "source": {
+      "locale": "en-US"
+    },
+    "label": "Cyber Week",
+    "dataType": "BOOLEAN",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_LISTING",
+      "SEARCH_RESULTS"
+    ],
+    "filterable": true,
+    "sortable": false,
+    "searchable": false,
+    "searchWeight": 1,
+    "searchTypes": []
+  },
+  {
     "code": "deal_description",
     "source": {
       "locale": "en-US"

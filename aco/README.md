@@ -26,6 +26,15 @@ Products from the [Microsoft Store sale page](https://www.microsoft.com/en-us/st
 - the `deals/black-friday` route
 - a `black_friday_2026` discount on the `main` price book, when the store showed a lower current price
 
+### Cyber Week deals
+
+Products on the sale page during Cyber Week (plus the discounted controllers in its linked XBOX
+controllers collection) are flagged with:
+
+- `cyberweek` (BOOLEAN, filterable) set to `true`
+- for products added during Cyber Week: `deal_description`, `badge` set to "Cyber Week", and a
+  `cyber_week_2026` discount on the `main` price book, when the store showed a lower current price
+
 Configurable devices (Surface) are loaded as one product at the lowest "from" configuration. Its
 store SKU ID is in `externalIds`, and the available options are in `configuration_options`.
 
