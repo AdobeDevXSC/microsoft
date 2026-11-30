@@ -6,7 +6,9 @@ package.json
 package-lock.json
 test/*
 sync-block-collection.sh
-/tools/
+/tools/*
+!/tools/commerce-catalog/
+/tools/commerce-catalog/src/
 aco/
 
 *.d.ts
