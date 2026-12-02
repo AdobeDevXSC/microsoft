@@ -66,8 +66,11 @@ insert formats supported by this site:
 | SKU | `{{sku}}` |
 | Product link | `<p><a href="/products/{{urlKey}}/{{sku}}">{{name}}</a></p>` |
 
-The upstream default block formats (`product-teaser` and `cards-commerce`) do
-not have implementations in this site, so use the formats above instead.
+The upstream **Commerce Card block** format (`cards-commerce`, one SKU per row) is
+implemented in `blocks/cards-commerce`: it loads each product live and renders it with the
+`cards-content` card design (pass variants through, e.g. `cards-commerce (benefits)`; the
+default look is `trade-in`). The `product-teaser` format has no implementation, so use the
+other formats instead of it.
 Authors can also override the connection and templates in the plugin's settings;
 overrides are saved only in their browser.
 
