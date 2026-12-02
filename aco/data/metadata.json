@@ -335,6 +335,24 @@
     "searchTypes": []
   },
   {
+    "code": "featured_deal",
+    "source": {
+      "locale": "en-US"
+    },
+    "label": "Featured Deal",
+    "dataType": "BOOLEAN",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_LISTING",
+      "SEARCH_RESULTS"
+    ],
+    "filterable": true,
+    "sortable": false,
+    "searchable": false,
+    "searchWeight": 1,
+    "searchTypes": []
+  },
+  {
     "code": "deal_description",
     "source": {
       "locale": "en-US"

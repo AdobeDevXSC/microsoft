@@ -217,7 +217,7 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
@@ -228,6 +228,12 @@
       },
       {
         "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "featured_deal",
         "values": [
           "true"
         ]
@@ -383,7 +389,7 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
@@ -399,9 +405,15 @@
         ]
       },
       {
+        "code": "featured_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
         "code": "deal_description",
         "values": [
-          "Save up to $700"
+          "Save up to $900"
         ]
       },
       {
@@ -549,7 +561,7 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
@@ -565,9 +577,15 @@
         ]
       },
       {
+        "code": "featured_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
         "code": "deal_description",
         "values": [
-          "Save up to $600"
+          "Save up to $650"
         ]
       },
       {
@@ -715,7 +733,7 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
@@ -731,9 +749,15 @@
         ]
       },
       {
+        "code": "featured_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
         "code": "deal_description",
         "values": [
-          "0% APR from $216.67/mo for 12 months, plus trade in and get up to $1,000"
+          "Get 25 free XBOX games"
         ]
       },
       {
@@ -882,7 +906,7 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
@@ -898,9 +922,15 @@
         ]
       },
       {
+        "code": "featured_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
         "code": "deal_description",
         "values": [
-          "Black Friday business pricing"
+          "Save up to $612.50"
         ]
       },
       {
@@ -1142,7 +1172,7 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
@@ -1158,9 +1188,15 @@
         ]
       },
       {
+        "code": "featured_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
         "code": "deal_description",
         "values": [
-          "Black Friday pricing"
+          "Save up to $100"
         ]
       },
       {
@@ -1630,7 +1666,7 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
@@ -1779,7 +1815,7 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
@@ -1918,7 +1954,7 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
@@ -2049,7 +2085,7 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
@@ -2178,7 +2214,7 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
@@ -2297,7 +2333,7 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
@@ -2422,7 +2458,7 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
@@ -2551,6 +2587,12 @@
       },
       {
         "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "featured_deal",
         "values": [
           "true"
         ]
@@ -3004,6 +3046,12 @@
       },
       {
         "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "featured_deal",
         "values": [
           "true"
         ]
