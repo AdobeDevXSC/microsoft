@@ -1,0 +1,34 @@
+/* Link Chips - source microsoft.com/en-us/store/b/sale .msstore-chatonpage__prompt-pill:
+   15px/22px, #2a446f on #e6effd, 1px #2a446f border, 16px radius, 4px 12px padding */
+.link-chips .link-chips-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.link-chips a.link-chips-chip:any-link {
+  display: inline-block;
+  padding: 4px 12px;
+  border: 1px solid #2a446f;
+  border-radius: 16px;
+  background-color: #e6effd;
+  color: #2a446f;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 22px;
+  text-decoration: none;
+}
+
+.link-chips a.link-chips-chip:hover {
+  background-color: #cfe0fb;
+  color: #2a446f;
+}
+
+.link-chips a.link-chips-chip:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}

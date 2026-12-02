@@ -206,3 +206,168 @@
     cursor: default;
   }
 }
+
+/* offers: grid of offer cards (source microsoft.com/en-us/store/b/sale reimagine-card-feature:
+   341px cards, 16px gap, 1px #cbe6f4 border, 24px radius, media 8px inset with 16px radius,
+   content 24px; "Cyber Week" tag 12px/600 #5f166c on #ecdeed; title 18px/600 #0e1726;
+   price 24px/600 with 12px struck-out original; button #0078d4, 8px radius, 15px/600) */
+.product-carousel.offers .product-carousel-header {
+  margin-bottom: 0;
+}
+
+.product-carousel.offers .product-carousel-meta {
+  display: none;
+}
+
+.product-carousel.offers .product-carousel-track {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  max-width: 1056px;
+  margin: 0 auto;
+  padding: 0;
+  overflow: visible;
+  scroll-snap-type: none;
+}
+
+.product-carousel.offers .product-carousel-card {
+  flex: none;
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid #cbe6f4;
+  border-radius: 24px;
+  background-color: #fefefe;
+  box-shadow: 0 0 2px rgb(0 0 0 / 12%), 0 2px 4px rgb(0 0 0 / 14%);
+  color: #3a4c56;
+  scroll-snap-align: none;
+}
+
+.product-carousel.offers .product-carousel-image {
+  height: auto;
+  padding: 8px 8px 0;
+}
+
+.product-carousel.offers .product-carousel-frame {
+  display: block;
+  overflow: hidden;
+  border-radius: 16px;
+  background-color: #f3f3f3;
+}
+
+.product-carousel.offers .product-carousel-image img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 323 / 182;
+  mix-blend-mode: multiply;
+  object-fit: contain;
+}
+
+.product-carousel.offers .product-carousel-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 24px;
+}
+
+.product-carousel.offers .product-carousel-tag {
+  align-self: flex-start;
+  margin: 0 0 8px;
+  padding: 2px 4px;
+  border-radius: 4px;
+  background-color: #ecdeed;
+  color: #5f166c;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+.product-carousel.offers .product-carousel-body h3 {
+  margin: 0 0 16px;
+  color: #0e1726;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.product-carousel.offers .product-carousel-description {
+  display: block;
+  overflow: visible;
+  -webkit-line-clamp: unset;
+  line-clamp: none;
+}
+
+.product-carousel.offers .product-carousel-offer {
+  margin-top: auto;
+  padding-top: 32px;
+}
+
+.product-carousel.offers .product-carousel-badge {
+  margin: 0 0 4px;
+  padding: 2px 4px;
+  border-radius: 2px;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.product-carousel.offers .product-carousel-price {
+  margin: 0 0 16px;
+  color: #3a4c56;
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.product-carousel.offers .product-carousel-price strong {
+  color: #3a4c56;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.product-carousel.offers .product-carousel-price s {
+  color: #3a4c56;
+  font-size: 12px;
+}
+
+.product-carousel.offers p.button-wrapper {
+  margin: 0;
+}
+
+.product-carousel.offers a.button.primary:any-link {
+  display: inline-block;
+  margin: 0;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 8px;
+  background-color: #0078d4;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 22px;
+  letter-spacing: -0.3px;
+  text-decoration: none;
+}
+
+.product-carousel.offers a.button.primary:hover,
+.product-carousel.offers a.button.primary:focus-visible {
+  background-color: #006cbe;
+  color: #fff;
+}
+
+@media (width >= 600px) {
+  .product-carousel.offers .product-carousel-track {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (width >= 900px) {
+  .product-carousel.offers .product-carousel-viewport {
+    padding: 0;
+  }
+
+  .product-carousel.offers .product-carousel-track {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .product-carousel.offers .product-carousel-card {
+    flex-basis: auto;
+  }
+}
