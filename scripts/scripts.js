@@ -15,7 +15,7 @@ import {
 } from './aem.js';
 
 // pages with these blocks load scripts/commerce.js and the drop-ins; other pages skip them
-const COMMERCE_BLOCKS = '.product-details, .product-list-page, .product-recommendations, .product-carousel';
+const COMMERCE_BLOCKS = '.product-details, .product-list-page, .product-recommendations, .product-carousel, .cards-commerce';
 
 if (window.trustedTypes && window.trustedTypes.createPolicy) {
   const innerTT = window.trustedTypes.createPolicy('tt-inner', {
