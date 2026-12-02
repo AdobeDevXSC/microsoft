@@ -1,64 +1,58 @@
-# Xbox Nano Controller Product Page Migration Plan (Commerce Connector)
-
-## Status
-- **The commerce add-on is on.** Its tools are now available in this session.
-- **The commerce connector note is saved.** Future work on this site will assume product pages get their data from the commerce backend.
-- **Next:** run the commerce page migration for the Xbox Nano Controller page.
+# Cyber Week Sale Page Build Plan
 
 ## Goal
-Add the Microsoft Store product page for the **Xbox Nano Controller** (https://www.microsoft.com/en-us/d/xbox-nano-controller/8wg5vqp0x4g3) to the site as a new page that uses the commerce connector. The product data loads at runtime from the Adobe Commerce catalog and isn't copied in as static content:
-- title
-- price
-- gallery
-- color options
-- stock
-- add to cart
+Rebuild the Microsoft Store sale page (https://www.microsoft.com/en-us/store/b/sale?icid=black-friday-page_Feature_HOLFY27) as **`/deals/cyber-week`**, in the same Microsoft Store look as the Black Friday and Xbox pages.
+- **Offer cards load live** from the commerce catalog, using the products you uploaded with the **`cyberweek`** attribute.
+- **Offers that aren't catalog products** (for example Microsoft 365 or Game Pass offers) are left out and listed in the summary, as you chose.
+- **Everything else is authored content**, built by an import script: hero, tabs, trade-in cards, gift-help links, legal text and so on.
 
-The page document itself only holds block settings (for example, which product to show). The surrounding layout and styling should match the original. The Surface Laptop Ultra page, header and footer stay as they are.
+## Decisions so far
+- **Page path:** `/deals/cyber-week`.
+- **Offer cards:** live from the catalog only. Each tab or category with no matching catalog products is dropped rather than filled with static cards.
+- **Look:** reuse the `store-deals` template (light theme and 1152px column) from the Black Friday page.
+- **Changes stay local:** work happens in the local workspace and preview. Committing, opening a PR and uploading to Document Authoring happen only when you ask.
 
-## How the commerce workflow runs
-1. **Start the commerce migration.** It scrapes the Xbox page, which is likely bot-protected, so it may use the fallback fetch. Then it classifies the page.
-2. **Classify the page type.** The page should come out as a **PDP** (product detail page). If it's classified differently, I'll stop and check with you.
-3. **Run the product page migration.**
-   - Detect the page's blocks in two passes: commerce blocks such as product details, gallery, price, options, add to cart and recommendations, then content blocks.
-   - Map each one to its Edge Delivery commerce equivalent.
-   - Generate the commerce template settings and import script.
-4. **Import the content.** This creates a thin product page document that references the product. It doesn't copy product data.
-5. **Check the commerce connection.** Confirm the product page can reach the Adobe Commerce catalog and find this product. If the store endpoint, environment or product SKU isn't set up yet, I'll ask you for it instead of guessing.
-6. **Style it.**
-   - Extract the source design tokens: fonts, colors, spacing, buttons, swatches, price and rating styling.
-   - Style the commerce blocks to match.
-   - Scope any shared-style changes so the Surface page isn't affected.
-7. **Run a visual check.** Compare the preview with the original on desktop and mobile, section by section, and fix any differences.
+## What needs to be checked first
+- **The `cyberweek` attribute in the catalog.** The project's catalog files don't define it yet: they only have `black_friday_deal`, `deal_description` and `badge`. It was probably uploaded straight to the catalog or added on the shared main branch. I'll confirm:
+  - its type (true/false or text)
+  - that it can be used as a filter
+  - which products carry it, and their categories
+  - whether `deal_description`, `badge` and sale prices are set for them
 
-## Expected page areas (to be confirmed by block detection)
-| Area | Handling |
+  If it can't be used as a filter, I'll stop and tell you. The attribute would need to be marked filterable in the catalog, and the import scripts can't do that.
+- **The latest main branch:** I'll pull it, in case the attribute or new products were added there.
+
+## Block work
+| Need | Plan |
 |---|---|
-| Gallery, title, rating, price, color swatches, quantity, Add to cart | Commerce product details (runtime data) |
-| Description and highlights | Commerce product attributes, or authored content if they're not in the catalog |
-| Tech specs | Commerce attributes or the existing `table-specs` block |
-| Related or recommended products | Commerce recommendations if the connector supports them, otherwise reported as left out |
-| Marketing sections and footnotes | Existing content blocks (`cards-product`, `columns-features`, `footnotes`) where they fit |
+| **Tabs** | **New `tabs` block** for general content (`tabs-media` only switches media panels). It lists the tab labels, and each following section tagged with a matching `tab` section setting becomes that tab's panel. Panels can then hold blocks, including live offer cards. It follows the accessible tabs pattern: arrow keys, roving focus, and a URL hash for the selected tab. |
+| **Offer cards** | **Extend `product-carousel`** with an `offers` variant instead of writing a second catalog block: <ul><li>a card with the badge (from `deal_description`, or the "Save up to $…" fallback)</li><li>a large image, the name, and the sale price beside the struck-out original</li><li>one or two CTAs: **Shop now**, which opens the product page on this site, plus an optional **Buy on Microsoft Store** link from the product's store ID</li><li>a grid layout instead of a scrolling row</li></ul>New settings: `filter` rows, such as `cyberweek` set to `true`, in addition to `urlpath`, plus `cta` rows. |
+| **Trade-in cards** | **`cards-content`**, with a new `trade-in` variant if the source layout differs from the "Why buy" cards. |
+| **Gift-help links** | **New small `link-chips` block** for a row of rounded link buttons, which wraps on mobile. |
+| Hero, "Why buy" cards, FAQ, legal text | Reuse `columns-media`, `cards-content (benefits)`, `accordion-faq` and the `legal` section style, adding variants only where the source differs. |
 
-## Constraints
-- **Changes stay local.** Work happens in the local workspace and preview only. Nothing is uploaded to Document Authoring, previewed or published unless you ask for it.
-- **The existing uncommitted code change stays as it is.** It is in the site's main script and won't be overwritten or reverted. Any commerce setup will be added next to it.
-- **The Surface page shouldn't change.** It and its import setup stay unchanged, and it will be rechecked at the end.
-- **The vendored core library isn't edited.**
+All new CSS follows the Document Authoring editor rules, which means no sibling selectors on text and an editor version for position-based selectors. The editor check, eslint and stylelint run on every changed file.
+
+## Import
+- A new import script, `tools/importer/import-sale-page.js`, with a URL list:
+  - It maps each source tab or offer group to a category and filter, for example the Surface tab to `surface` plus `cyberweek`.
+  - Each offer group becomes a `product-carousel (offers)` block.
+  - Tabs and groups with no catalog match are skipped and logged.
+- It writes `content/deals/cyber-week.plain.html` with the `store-deals` template, and runs with the standard importer.
 
 ## Checklist
-- [x] Turn on the commerce add-on for this project
-- [x] Save a project note that this site uses the commerce connector
-- [ ] Start the commerce migration for the Xbox Nano Controller URL: scrape and classify
-- [ ] Confirm the page is classified as a product detail page (PDP)
-- [ ] Run the product page migration: two-pass block detection, then map blocks to commerce equivalents
-- [ ] Generate the commerce template settings and import script
-- [ ] Import the page as a thin product page document that references the product
-- [ ] Confirm the commerce catalog connection (store endpoint, environment, product SKU), asking you if anything is missing
-- [ ] Check that the product data (gallery, title, price, options, add to cart) loads in the preview
-- [ ] Extract the source design tokens and style the commerce blocks and any content blocks to match the original
-- [ ] Compare the preview with the original on desktop and mobile, and fix any differences
-- [ ] Recheck the Surface Laptop Ultra page, header and footer for unintended changes
-- [ ] Summarize what changed (local workspace only) and any commerce features that aren't available
+- [ ] Pull the latest main and confirm the `cyberweek` attribute in the catalog: type, filterable, which products have it, their categories and deal fields
+- [ ] Scrape and analyze the sale page: sections, tabs, offer cards, trade-in cards, gift-help links, legal text and design tokens
+- [ ] Map each tab or offer group to a catalog category plus the `cyberweek` filter, and list any groups with no catalog products
+- [ ] Build the `tabs` block, with panels built from tagged sections
+- [ ] Extend `product-carousel` with filter, CTA and `offers` (grid) support, keeping the Black Friday carousels unchanged
+- [ ] Build the `link-chips` block, and a `cards-content (trade-in)` variant if needed
+- [ ] Write the sale page import script and import `/deals/cyber-week`
+- [ ] Style everything to match the source (desktop 1280px and mobile 390px) and compare section by section
+- [ ] Run the editor CSS check, eslint and stylelint on all changed files
+- [ ] Recheck the Black Friday, Xbox Nano Controller and Surface Laptop Ultra pages for regressions
+- [ ] Summarize what changed (local only), which offers were left out and anything still to do in the catalog
+
+> Optional follow-up: point the Black Friday page's "Shop deals" link to `/deals/cyber-week` instead of microsoft.com. This is a content change, so I'll only make it if you want it.
 
 > Execution requires Execute mode.

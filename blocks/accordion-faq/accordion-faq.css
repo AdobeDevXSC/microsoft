@@ -172,6 +172,9 @@ main .section.accordion-faq-container .default-content-wrapper:has(+ .accordion-
 
 /* answer */
 .accordion-faq .accordion-faq-item-body {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
   padding: 0 0 40px;
   color: var(--accordion-faq-answer-color);
   font-size: var(--body-font-size-m);
@@ -182,20 +185,11 @@ main .section.accordion-faq-container .default-content-wrapper:has(+ .accordion-
   margin: 0;
 }
 
-.accordion-faq .accordion-faq-item-body > * + p {
-  margin-top: 24px;
-}
-
-.accordion-faq .accordion-faq-item-body > p + :is(ul, ol) {
-  margin-top: 0;
-}
-
-.accordion-faq .accordion-faq-item-body > :is(ul, ol) + p {
-  margin-top: 16px;
-}
-
+/* answer spacing (flex gap on the body): 24px between paragraphs, a list hugs the paragraph
+   above it (0px) and sits 16px above the next one. A gap instead of sibling selectors keeps
+   the spacing in the DA quick-edit canvas, where every paragraph/list is wrapped separately. */
 .accordion-faq .accordion-faq-item-body :is(ul, ol) {
-  margin: 0;
+  margin: -24px 0 -8px;
   padding-left: 40px;
 }
 
@@ -369,5 +363,102 @@ body:is(.store-pdp, .store-deals) .accordion-faq .accordion-faq-item-body {
 
 body:is(.store-pdp, .store-deals) .accordion-faq .accordion-faq-item-body a:any-link {
   color: var(--store-accent);
+}
+
+/* store-modern theme (sale page reimagine-accordion): 18px/600 questions, 40px #0078d4 square
+   icon buttons (minus when open), outlined Expand All / Collapse All on the heading row */
+body.store-modern .accordion-faq {
+  position: relative;
+}
+
+body.store-modern .accordion-faq .accordion-faq-item-label {
+  padding: 32px 72px 32px 0;
+  color: #0e1726;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+body.store-modern .accordion-faq .accordion-faq-item-label::before {
+  top: calc(50% - 20px);
+  right: 16px;
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  background-color: var(--store-accent);
+  transform: none;
+}
+
+body.store-modern .accordion-faq .accordion-faq-item-label::after {
+  position: absolute;
+  top: calc(50% - 20px);
+  right: 16px;
+  width: 40px;
+  height: 40px;
+  background-color: #fff;
+  mask-size: 14px 14px;
+}
+
+body.store-modern .accordion-faq .accordion-faq-item[open] > .accordion-faq-item-label::before {
+  background-color: #0f3e6d;
+}
+
+body.store-modern .accordion-faq .accordion-faq-item[open] > .accordion-faq-item-label::after {
+  mask-image: var(--accordion-faq-minus);
+  mask-size: 14px 1px;
+  transform: none;
+}
+
+body.store-modern .accordion-faq .accordion-faq-item-body {
+  padding: 0 72px 32px 0;
+  color: #3a4c56;
+}
+
+body.store-modern .accordion-faq .accordion-faq-item-body a:any-link {
+  color: #2a446f;
+}
+
+body.store-modern .accordion-faq .accordion-faq-controls button {
+  padding: 11px 15px;
+  border: 2px solid #2a446f;
+  border-radius: 8px;
+  color: #2a446f;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 22px;
+  letter-spacing: -0.3px;
+  text-decoration: none;
+}
+
+body.store-modern .accordion-faq .accordion-faq-controls button + button::before {
+  content: none;
+}
+
+body.store-modern .accordion-faq .accordion-faq-controls button:disabled {
+  border-color: #c5ccd6;
+  color: #6b7785;
+}
+
+@media (hover: hover) {
+  body.store-modern .accordion-faq .accordion-faq-item-label:hover::before {
+    background-color: #006cbe;
+    transform: none;
+  }
+
+  body.store-modern .accordion-faq .accordion-faq-item-label:hover::after {
+    background-color: #fff;
+    transform: none;
+  }
+}
+
+@media (width >= 900px) {
+  body.store-modern .accordion-faq .accordion-faq-controls,
+  body.store-modern main .section .default-content-wrapper:has(> :is(h2, h3):last-child) + .accordion-faq-wrapper .accordion-faq-controls {
+    position: absolute;
+    right: 0;
+    bottom: calc(100% + 24px);
+    gap: 8px;
+    margin: 0;
+  }
 }
 /* stylelint-enable no-descending-specificity */

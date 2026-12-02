@@ -747,4 +747,172 @@ body:is(.store-pdp, .store-deals) main > .section.legal p {
   margin: 0 0 16px;
 }
 
+/* store-modern theme: the newer Microsoft Store design (microsoft.com/en-us/store/b/sale):
+   Segoe UI Variable, 40px/500 headings in #0e1726, #3a4c56 text, 1168px column,
+   champagne-glow / navy / sand section bands, 8px-radius buttons */
+body.store-deals.store-modern {
+  --store-content-width: 1168px;
+  --store-font-family: "Segoe UI Variable Text", "Segoe UI", segoeui, -apple-system, blinkmacsystemfont, sans-serif;
+  --store-accent: #0078d4;
+  --store-accent-hover: #006cbe;
+}
+
+body.store-modern main {
+  color: #3a4c56;
+  letter-spacing: -0.48px;
+}
+
+body.store-modern main h1,
+body.store-modern main h2 {
+  color: #0e1726;
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 48px;
+  letter-spacing: -0.48px;
+}
+
+body.store-modern main > .section > .default-content-wrapper:first-child h1 {
+  margin: 48px auto 32px;
+  max-width: none;
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 48px;
+}
+
+body.store-modern main > .section > .default-content-wrapper:first-child h2 {
+  max-width: none;
+  margin-bottom: 48px;
+  font-size: 40px;
+}
+
+@media (width < 900px) {
+  body.store-modern main h1,
+  body.store-modern main h2,
+  body.store-modern main > .section > .default-content-wrapper:first-child h1,
+  body.store-modern main > .section > .default-content-wrapper:first-child h2 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+}
+
+/* intro paragraphs keep body size on this theme */
+body.store-modern main .default-content-wrapper p.intro {
+  max-width: none;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+body.store-modern main a.button:any-link {
+  border-width: 2px;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 15px;
+  line-height: 22px;
+  letter-spacing: -0.3px;
+}
+
+body.store-modern main a.button.secondary:any-link {
+  padding: 11px 15px;
+  border-color: #2a446f;
+  color: #2a446f;
+}
+
+body.store-modern main a.button.secondary:hover,
+body.store-modern main a.button.secondary:focus-visible {
+  background-color: #2a446f;
+  color: #fff;
+}
+
+/* section bands (Section Metadata style); glow is one continuous champagne tone, so stacked
+   glow sections (hero, tab panels) don't seam */
+body.store-modern main > .section.glow {
+  background-color: #f2e6e2;
+}
+
+body.store-modern main > .section.glow + .section.glow {
+  padding-top: 0;
+}
+
+body.store-modern main > .section.glow:first-of-type {
+  padding: 48px 0 32px;
+}
+
+body.store-modern main > .section.glow:first-of-type > .default-content-wrapper:first-child h1 {
+  margin-top: 0;
+}
+
+/* modern content cards: "Why buy" (benefits, two-up) on the sale page */
+body.store-modern .cards-content.benefits li {
+  overflow: hidden;
+  border: 1px solid #cbe6f4;
+  border-radius: 24px;
+  background-color: #fefefe;
+  box-shadow: 0 0 2px rgb(0 0 0 / 12%), 0 2px 4px rgb(0 0 0 / 14%);
+}
+
+body.store-modern .cards-content.benefits .cards-content-image {
+  padding: 48px 8px 0;
+}
+
+body.store-modern .cards-content.benefits .cards-content-image img {
+  height: 240px;
+}
+
+body.store-modern .cards-content .cards-content-body h3 {
+  color: #0e1726;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+body.store-modern .cards-content.benefits .cards-content-body {
+  padding: 32px 24px 48px;
+  color: #3a4c56;
+}
+
+body.store-modern main .section .cards-content-wrapper + .default-content-wrapper p.button-wrapper {
+  margin-top: 16px;
+}
+
+body.store-modern main > .section.midnight {
+  padding: 48px 0;
+  background-color: #2e303f;
+  color: #fff;
+  text-align: center;
+}
+
+body.store-modern main > .section.midnight h2 {
+  margin: 0 0 8px;
+  color: #fff;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 40px;
+}
+
+body.store-modern main > .section.midnight > .default-content-wrapper:first-child h2 {
+  margin-bottom: 8px;
+  font-size: 32px;
+}
+
+body.store-modern main > .section.midnight p {
+  margin: 0 0 24px;
+  color: #fff;
+}
+
+body.store-modern main > .section.sand {
+  padding: 48px 0;
+  background-color: #faf8f3;
+}
+
+body.store-modern main > .section.legal {
+  color: #3a4c56;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: -0.42px;
+}
+
+body.store-modern main > .section.legal p {
+  margin: 0 0 20px;
+}
+
 /* stylelint-enable no-descending-specificity */

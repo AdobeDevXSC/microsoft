@@ -1,0 +1,63 @@
+/* Tabs - pill tablist (source microsoft.com/en-us/store/b/sale reimagine-pill:
+   15px/600, 8px 24px, 200px radius; selected #005597 on white text, idle #e6f2fb / #2a446f) */
+
+/* centered when the pills fit; scrolls from the first pill when they don't (auto margins
+   instead of justify-content: center, which would clip the start of an overflowing row) */
+.tabs .tabs-list {
+  display: flex;
+  justify-content: flex-start;
+  gap: 8px;
+  margin: 0;
+  padding: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.tabs .tabs-list::-webkit-scrollbar {
+  display: none;
+}
+
+.tabs .tabs-tab {
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 8px 24px;
+  border: 1px solid transparent;
+  border-radius: 200px;
+  background-color: #e6f2fb;
+  color: #2a446f;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 24px;
+  letter-spacing: -0.3px;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.tabs .tabs-tab:first-child {
+  margin-left: auto;
+}
+
+.tabs .tabs-tab:last-child {
+  margin-right: auto;
+}
+
+.tabs .tabs-tab:hover {
+  background-color: #cfe4f7;
+}
+
+.tabs .tabs-tab[aria-selected="true"] {
+  background-color: #005597;
+  color: #fff;
+}
+
+.tabs .tabs-tab:focus-visible {
+  outline: 2px solid #005597;
+  outline-offset: 2px;
+}
+
+/* panels are page sections; hidden ones stay out of layout */
+main > .section.tabs-panel[hidden] {
+  display: none;
+}

@@ -1,5 +1,5 @@
 /* Cards (content) - source: 2 x 455px cards, 24px gutter; benefits: 4 x 215px elevated cards */
-.cards-content > ul {
+.cards-content .cards-content-list {
   display: grid;
   grid-template-columns: 1fr;
   gap: 48px 24px;
@@ -44,13 +44,13 @@
 }
 
 @media (width >= 600px) {
-  .cards-content > ul {
+  .cards-content .cards-content-list {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
 /* benefits: elevated cards, centered icon, link pinned to the bottom */
-.cards-content.benefits > ul {
+.cards-content.benefits .cards-content-list {
   gap: 24px;
 }
 
@@ -85,7 +85,99 @@
 }
 
 @media (width >= 900px) {
-  .cards-content.benefits > ul {
+  .cards-content.benefits .cards-content-list {
     grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.cards-content .cards-content-tag {
+  display: inline-block;
+  align-self: flex-start;
+  margin: 0 0 8px;
+  padding: 2px 4px;
+  border-radius: 4px;
+  background-color: #ecdeed;
+  color: #5f166c;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+}
+
+/* trade-in: three elevated offer cards (source sale page "Trade in and save": 379px cards,
+   24px radius, #cbe6f4 border, image inset 8px / 16px radius, button + underlined link) */
+.cards-content.trade-in .cards-content-list {
+  gap: 16px;
+}
+
+.cards-content.trade-in li {
+  overflow: hidden;
+  border: 1px solid #cbe6f4;
+  border-radius: 24px;
+  background-color: #fefefe;
+  box-shadow: 0 0 2px rgb(0 0 0 / 12%), 0 2px 4px rgb(0 0 0 / 14%);
+  color: #3a4c56;
+}
+
+.cards-content.trade-in .cards-content-image {
+  padding: 8px 8px 0;
+}
+
+.cards-content.trade-in .cards-content-image img {
+  border-radius: 16px;
+}
+
+.cards-content.trade-in .cards-content-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 24px;
+}
+
+.cards-content.trade-in .cards-content-body h3 {
+  margin: 0 0 16px;
+  color: #0e1726;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+.cards-content.trade-in .cards-content-body p.button-wrapper {
+  margin: auto 0 0;
+  padding-top: 32px;
+}
+
+.cards-content.trade-in .cards-content-body p.cards-content-link {
+  margin-top: 16px;
+}
+
+.cards-content.trade-in a.store-cta:any-link {
+  padding-right: 0;
+  color: #2a446f;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.cards-content.trade-in a.store-cta:any-link::after {
+  display: none;
+}
+
+@media (width >= 900px) {
+  .cards-content.trade-in .cards-content-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* two-up: two cards per row from 600px (source sale page "Why buy" 2 x 576px) */
+@media (width >= 600px) {
+  .cards-content.two-up .cards-content-list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+
+@media (width >= 900px) {
+  .cards-content.benefits.two-up .cards-content-list {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
