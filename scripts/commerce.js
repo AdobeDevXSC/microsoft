@@ -187,14 +187,27 @@ export function getProductLink(urlKey, sku) {
 }
 
 /**
- * Gets the product SKU from a `sku` row in the Product Details block, then page metadata,
+ * Reads the SKU authored in a Product Details block. Accepts a `sku | {value}` row or,
+ * when authors drop the label, the first cell that looks like a SKU.
+ * @param {Element} block The block element
+ * @returns {string|undefined} The SKU
+ */
+export function getBlockSku(block) {
+  if (!block || block.querySelector(':scope > .product-details__wrapper')) return block?.dataset.sku;
+  const rows = [...block.children];
+  const cells = (row) => [...row.children].map((c) => c.textContent.trim());
+  const labelled = rows.map(cells).find(([label]) => label?.toLowerCase() === 'sku');
+  if (labelled) return labelled.slice(1).find(Boolean);
+  return rows.flatMap(cells).find((text) => /^[\w.-]+$/.test(text) && text.toLowerCase() !== 'sku');
+}
+
+/**
+ * Gets the product SKU from the Product Details block, then page metadata,
  * falling back to `/products/{urlKey}/{sku}`.
  * @returns {string|undefined} The SKU
  */
 export function getProductSku() {
-  const row = [...document.querySelectorAll('.product-details > div')]
-    .find((r) => r.children[0]?.textContent.trim().toLowerCase() === 'sku');
-  const blockSku = row?.children[1]?.textContent.trim();
+  const blockSku = getBlockSku(document.querySelector('.product-details'));
   if (blockSku) return blockSku;
   if (getMetadata('sku')) return getMetadata('sku');
   return window.location.pathname.match(/\/products\/[\w-]+\/([\w-]+)$/)?.[1];

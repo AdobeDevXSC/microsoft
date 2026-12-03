@@ -11,6 +11,7 @@ import ProductGallery from '@dropins/storefront-pdp/containers/ProductGallery.js
 
 import {
   fetchPlaceholders,
+  getBlockSku,
   getMicrosoftStoreUrl,
   getOptionsUIDsFromUrl,
   getProductLink,
@@ -92,8 +93,6 @@ function readBlockRow(block, key) {
     .find((r) => r.children[0]?.textContent.trim().toLowerCase() === key);
   return row?.children[1]?.textContent.trim();
 }
-
-const readBlockSku = (block) => readBlockRow(block, 'sku');
 
 /**
  * Returns the product for `sku`. The PDP initializer loads the page's product once per page
@@ -288,7 +287,7 @@ function buildStoreGallery($gallery, labels) {
 export default async function decorate(block) {
   renderCount += 1;
   const renderId = renderCount;
-  const sku = readBlockSku(block) || block.dataset.sku || getProductSku();
+  const sku = getBlockSku(block) || getProductSku();
   if (sku) block.dataset.sku = sku;
 
   const [product, labels] = await Promise.all([loadProduct(sku), fetchPlaceholders()]);
