@@ -1,13 +1,16 @@
-/* header bar: solid, scrolls with the page */
+/* header bar: solid, scrolls with the page. Light Microsoft Store theme (source
+   microsoft.com/en-us/store/b/sale UHF: white bar, #262626 13px Segoe UI, #f2f2f2 panels) */
 header .header {
-  --header-bg: #1b1b1b;
-  --header-panel-bg: #2d2d2d;
-  --header-hover-bg: #333;
-  --header-footer-bg: #1f1f1f;
-  --header-divider: #484848;
-  --header-text: #fff;
+  --header-bg: #fff;
+  --header-panel-bg: #f2f2f2;
+  --header-hover-bg: #d9d9d9;
+  --header-footer-bg: #e6e6e6;
+  --header-divider: #e6e6e6;
+  --header-text: #262626;
+  --header-font-family: "Segoe UI", segoeui, "Helvetica Neue", helvetica, arial, sans-serif;
   --header-bar-height: 54px;
   --header-font-size: 13px;
+  --cart: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M0 1.5A.5.5 0 0 1 .5 1h1.6a1 1 0 0 1 .97.76L3.35 3H15a.5.5 0 0 1 .48.64l-1.8 6A.5.5 0 0 1 13.2 10H5.03l.25 1H13a.5.5 0 0 1 0 1H4.88a.5.5 0 0 1-.49-.38L2.1 2H.5a.5.5 0 0 1-.5-.5ZM3.6 4l1.18 5h8.05l1.5-5H3.6ZM5.5 13a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Zm7 0a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3Z'/%3E%3C/svg%3E");
   --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M1.65 4.65a.5.5 0 0 1 .7 0L8 10.29l5.65-5.64a.5.5 0 0 1 .7.7l-6 6a.5.5 0 0 1-.7 0l-6-6a.5.5 0 0 1 0-.7Z'/%3E%3C/svg%3E");
   --magnifier: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M10 1.5a4.5 4.5 0 1 1-2.9 7.94l-5.25 5.25a.5.5 0 0 1-.7-.7L6.4 8.73A4.5 4.5 0 0 1 10 1.5Zm0 1a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z'/%3E%3C/svg%3E");
 }
@@ -18,9 +21,9 @@ header .nav-wrapper {
   width: 100%;
   background-color: var(--header-bg);
   color: var(--header-text);
-  font-family: var(--body-font-family);
+  font-family: var(--header-font-family);
   font-size: var(--header-font-size);
-  font-weight: var(--body-font-weight);
+  font-weight: 400;
   line-height: 1.5;
 }
 
@@ -282,7 +285,7 @@ header .nav-list {
 header .nav-trigger,
 header .nav-link,
 header .nav-mega-title,
-header .nav-mega-footer a:any-link {
+header .nav-mega-bottom a:any-link {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -315,7 +318,7 @@ header .nav-mega-top .nav-panel-list {
 @media (hover: hover) {
   header .nav-trigger:hover span,
   header .nav-link:hover,
-  header .nav-mega-footer a:hover {
+  header .nav-mega-bottom a:hover {
     text-decoration: underline;
     text-underline-offset: 5px;
   }
@@ -343,16 +346,16 @@ header .nav-search-input {
   height: 36px;
   margin: 0;
   padding: 0 40px 0 11px;
-  border: 1px solid var(--accent-color);
+  border: 1px solid #0067b8;
   border-radius: 0;
-  background-color: var(--header-panel-bg);
+  background-color: #fff;
   color: var(--header-text);
   font: inherit;
   font-size: 16px;
 }
 
 header .nav-search-input::placeholder {
-  color: #a6a6a6;
+  color: #616161;
 }
 
 header .nav-search-input::-webkit-search-cancel-button {
@@ -542,14 +545,14 @@ header nav.search-open .nav-search-form {
 
   header .nav-trigger,
   header .nav-link,
-  header .nav-mega-footer a:any-link {
+  header .nav-mega-bottom a:any-link {
     justify-content: flex-start;
     gap: 5px;
     min-height: 0;
     padding: 12px 24px;
     border-bottom: 0;
     font-size: var(--header-font-size);
-    line-height: 19.5px;
+    line-height: normal;
     white-space: nowrap;
   }
 
@@ -602,6 +605,7 @@ header nav.search-open .nav-search-form {
 
   header .nav-panel .nav-link {
     padding: 12px 24px;
+    line-height: normal;
     white-space: normal;
   }
 
@@ -702,13 +706,13 @@ header nav.search-open .nav-search-form {
     display: none;
   }
 
-  header .nav-mega-footer {
+  header .nav-mega-bottom {
     display: flex;
     justify-content: center;
     background-color: var(--header-footer-bg);
   }
 
-  header .nav-mega-footer a:any-link {
+  header .nav-mega-bottom a:any-link {
     width: auto;
     padding: 9px 24px;
   }
@@ -787,5 +791,276 @@ header nav.search-open .nav-search-form {
     height: auto;
     overflow: visible;
     clip-path: none;
+  }
+}
+
+/* promo banner above the bar (source .uhf-promo-banner theme-light: 80px, white, 4px shadow;
+   48px image, 16px/600 title, 14px text, underlined "No Thanks", #0067b8 "Shop now") */
+header:has(.nav-promo) {
+  height: auto;
+}
+
+header .nav-promo {
+  position: relative;
+  z-index: 11;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  box-sizing: border-box;
+  padding: 16px 15px;
+  background-color: #fff;
+  box-shadow: 0 4px 6px #ccc;
+  color: #000;
+  font-family: var(--header-font-family);
+}
+
+header .nav-promo-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+}
+
+header .nav-promo-media img {
+  display: block;
+  width: 48px;
+  height: 48px;
+}
+
+header .nav-promo-text {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+header .nav-promo-title {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+header .nav-promo-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-left: auto;
+}
+
+header .nav-promo-dismiss {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #262626;
+  font: inherit;
+  font-size: 14px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+header a.nav-promo-cta:any-link {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #0067b8;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 16px;
+  text-decoration: none;
+}
+
+header a.nav-promo-cta:hover,
+header a.nav-promo-cta:focus-visible {
+  background-color: #005da6;
+  color: #fff;
+}
+
+header .nav-promo :focus-visible {
+  outline: 2px solid #262626;
+  outline-offset: 2px;
+}
+
+/* cart link: "Cart" + cart icon (label hidden on small screens) */
+header a.nav-cart:any-link {
+  grid-area: 1 / 4;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: var(--header-bar-height);
+  padding: 0 8px;
+  color: var(--header-text);
+  white-space: nowrap;
+}
+
+header a.nav-cart::after {
+  content: '';
+  width: 16px;
+  height: 16px;
+  background-color: currentcolor;
+  mask: var(--cart) center / contain no-repeat;
+}
+
+header a.nav-cart span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+header a.nav-cart:hover span {
+  text-decoration: underline;
+}
+
+@media (width >= 900px) {
+  header .nav-promo {
+    min-height: 80px;
+    padding: 16px var(--nav-pad, 24px);
+  }
+
+  header a.nav-cart span {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip-path: none;
+  }
+}
+
+/* breakpoint-exception: the promo banner shares the bar's 1600px content cap, which starts at 1400px */
+@media (width >= 1400px) {
+  header .nav-promo {
+    padding-inline: max(5%, calc((100% - 1600px) / 2));
+  }
+}
+
+/* announcement bar under the header (source reimagine-announcement: 40px, #882a8b, white
+   16px centered text, 14px/600 underlined link, dismiss × at the right) */
+header .nav-announcement {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 40px;
+  padding: 8px 48px;
+  background-color: #882a8b;
+  color: #fff;
+  font-family: "Segoe UI Variable Text", "Segoe UI", segoeui, -apple-system, blinkmacsystemfont, sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: -0.48px;
+  text-align: center;
+}
+
+header .nav-announcement-text {
+  margin: 0;
+}
+
+header a.nav-announcement-link:any-link {
+  margin-left: 4px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  text-decoration: underline;
+  text-underline-offset: 4.8px;
+  white-space: nowrap;
+}
+
+header .nav-announcement-close {
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  width: 32px;
+  height: 32px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background-color: transparent;
+  color: #fff;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+header .nav-announcement-close::before,
+header .nav-announcement-close::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 18px;
+  height: 2px;
+  background-color: currentcolor;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+header .nav-announcement-close::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+header .nav-announcement :focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+header:has(.nav-announcement) {
+  height: auto;
+}
+
+/* store header on mobile (no site-name row): one 54px row with the cart before the avatar,
+   and the hamburger menu lists the contextual links above the All Microsoft groups
+   (source UHF mobile: 15px items, 43px link rows / 45px group rows, 1px #e6e6e6 dividers) */
+header .nav-bar:not(:has(.nav-discover)) {
+  grid-template-columns: 28px 26px 1fr auto auto;
+  grid-template-rows: var(--header-bar-height);
+}
+
+header nav:not(:has(.nav-discover))::before {
+  display: none;
+}
+
+header:not(:has(.nav-discover)) {
+  height: auto;
+}
+
+header .nav-bar:not(:has(.nav-discover)) .nav-account {
+  grid-area: 1 / 5;
+}
+
+header .nav-mega-context .nav-link,
+header .nav-mega-column .nav-link,
+header .nav-mega-bottom a:any-link,
+header .nav-mega-title {
+  min-height: 0;
+  line-height: normal;
+  letter-spacing: normal;
+}
+
+header .nav-mega-context > .nav-item {
+  border-bottom: 1px solid var(--header-divider);
+}
+
+header .nav-mega-context .nav-link {
+  border-bottom: 0;
+}
+
+header .nav-mega-title {
+  min-height: 45px;
+}
+
+@media (width >= 900px) {
+  header .nav-mega-context {
+    display: none;
+  }
+
+  header .nav-bar:not(:has(.nav-discover)) {
+    grid-template-columns: none;
+    grid-template-rows: none;
   }
 }
