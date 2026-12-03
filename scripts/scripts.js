@@ -13,6 +13,20 @@ import {
   readBlockConfig,
   toClassName,
 } from './aem.js';
+import {
+  runExperimentation,
+  runExperimentationLazy,
+} from './experiment-loader.js';
+
+const experimentationConfig = {
+  // .live and custom domains are production: no simulation UI there
+  isProd: () => !window.location.hostname.endsWith('.page')
+    && window.location.hostname !== 'localhost',
+  audiences: {
+    mobile: () => window.innerWidth < 600,
+    desktop: () => window.innerWidth >= 600,
+  },
+};
 
 // pages with these blocks load scripts/commerce.js and the drop-ins; other pages skip them
 const COMMERCE_BLOCKS = '.product-details, .product-list-page, .product-recommendations, .product-carousel, .cards-commerce';
@@ -222,6 +236,8 @@ async function loadEager(doc) {
   const [, lang, region] = window.location.pathname.match(/^\/([a-z]{2})-([a-z]{2})(\/|$)/) || [];
   document.documentElement.lang = lang ? `${lang}-${region.toUpperCase()}` : 'en';
   decorateTemplateAndTheme();
+  // swaps in the variant's content, so it must run before the commerce block check
+  await runExperimentation(doc, experimentationConfig);
   const main = doc.querySelector('main');
   if (main) {
     const commerce = main.querySelector(COMMERCE_BLOCKS) ? await import('./commerce.js') : null;
@@ -284,6 +300,7 @@ async function loadLazy(doc) {
 
   loadCSS(`${window.hlx.codeBasePath}/styles/lazy-styles.css`);
   loadFonts();
+  runExperimentationLazy(doc, experimentationConfig);
 }
 
 /**
