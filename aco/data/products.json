@@ -217,11 +217,23 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
         "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "featured_deal",
         "values": [
           "true"
         ]
@@ -377,7 +389,7 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
@@ -387,9 +399,21 @@
         ]
       },
       {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "featured_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
         "code": "deal_description",
         "values": [
-          "Save up to $700"
+          "Save up to $900"
         ]
       },
       {
@@ -537,7 +561,7 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
@@ -547,9 +571,21 @@
         ]
       },
       {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "featured_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
         "code": "deal_description",
         "values": [
-          "Save up to $600"
+          "Save up to $650"
         ]
       },
       {
@@ -697,7 +733,7 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
@@ -707,9 +743,21 @@
         ]
       },
       {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "featured_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
         "code": "deal_description",
         "values": [
-          "0% APR from $216.67/mo for 12 months, plus trade in and get up to $1,000"
+          "Get 25 free XBOX games"
         ]
       },
       {
@@ -858,7 +906,7 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
@@ -868,9 +916,21 @@
         ]
       },
       {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "featured_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
         "code": "deal_description",
         "values": [
-          "Black Friday business pricing"
+          "Save up to $612.50"
         ]
       },
       {
@@ -1112,7 +1172,7 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
@@ -1122,9 +1182,21 @@
         ]
       },
       {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "featured_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
         "code": "deal_description",
         "values": [
-          "Black Friday pricing"
+          "Save up to $100"
         ]
       },
       {
@@ -1594,11 +1666,17 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
         "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "cyberweek",
         "values": [
           "true"
         ]
@@ -1737,11 +1815,17 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
         "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "cyberweek",
         "values": [
           "true"
         ]
@@ -1870,11 +1954,17 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
         "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "cyberweek",
         "values": [
           "true"
         ]
@@ -1995,11 +2085,17 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
         "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "cyberweek",
         "values": [
           "true"
         ]
@@ -2118,11 +2214,17 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
         "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "cyberweek",
         "values": [
           "true"
         ]
@@ -2231,11 +2333,17 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
         "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "cyberweek",
         "values": [
           "true"
         ]
@@ -2350,11 +2458,17 @@
       {
         "code": "badge",
         "values": [
-          "Black Friday"
+          "Cyber Week"
         ]
       },
       {
         "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "cyberweek",
         "values": [
           "true"
         ]
@@ -2415,6 +2529,741 @@
       },
       {
         "id": "ZHP2",
+        "origin": "microsoft-store-sku-id"
+      }
+    ]
+  },
+  {
+    "sku": "surface-laptop-13-8-inch-7th-edition",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Surface Laptop, 13.8-inch (7th Edition)",
+    "slug": "surface-laptop-13-8-inch-7th-edition",
+    "status": "ENABLED",
+    "description": "<p>Enjoy incredible performance, a sleek 13.8-inch display, and impressive, all-day battery life with Surface Laptop, 7th Edition. Choose between Snapdragon® X Plus (10 Core) or Snapdragon® X Elite (12 Core) processors to power your day.</p><p>Copilot+ PCs are designed for advanced AI experiences that help make your device smarter, faster, and more creative, and make every day more efficient and productive.</p>",
+    "shortDescription": "13.8-inch Surface Laptop (7th Edition) with Qualcomm Snapdragon X Plus (10 Core) or Elite (12 Core) processor, touchscreen and long battery life.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Buy Surface Laptop, 13.8-inch (7th Edition) - See Price & Availability | Microsoft Store",
+      "description": "13.8-inch Surface Laptop (7th Edition) with Qualcomm Snapdragon X Plus (10 Core) or Elite (12 Core) processor, touchscreen and long battery life.",
+      "keywords": [
+        "surface",
+        "laptop",
+        "copilot+ pc",
+        "windows 11",
+        "cyber week",
+        "deal",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Surface"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Devices"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Laptop"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "featured_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Save up to $1,500"
+        ]
+      },
+      {
+        "code": "processor",
+        "values": [
+          "Snapdragon® X Elite (12 Core)"
+        ]
+      },
+      {
+        "code": "memory",
+        "values": [
+          "16GB RAM"
+        ]
+      },
+      {
+        "code": "storage",
+        "values": [
+          "512GB SSD"
+        ]
+      },
+      {
+        "code": "color",
+        "values": [
+          "Sapphire"
+        ]
+      },
+      {
+        "code": "display_size",
+        "values": [
+          "13.8\""
+        ]
+      },
+      {
+        "code": "configuration_options",
+        "values": [
+          "Processor: Snapdragon® X Plus (10 Core), Snapdragon® X Elite (12 Core)",
+          "Color: Sapphire, Black, Dune, Platinum",
+          "Memory: 16GB RAM, 32GB RAM, 64GB RAM",
+          "Storage: 512GB SSD, 1TB SSD"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX1C-2000x1500-BB-A-00",
+        "label": "A front view of Surface Laptop in the color Sapphire.",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX1C-2000x1500-BB-A-01",
+        "label": "Surface Laptop, 13.8-inch (7th Edition) in the color Sapphire, side view"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX1C-2000x1500-BB-A-02",
+        "label": "Surface Laptop, 13.8-inch (7th Edition) in the color Sapphire, top view"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b03-Surface-Laptop-Snapdragon-X-Series-13pt8in-7Ed-15in-7Ed-Duo-Sapphire-Platinum",
+        "label": "Surface Laptop 13.8-inch and 15-inch (7th Edition) in Sapphire and Platinum"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX1C-2000x1500-BB-05",
+        "label": "Surface Laptop, 13.8-inch (7th Edition), ports view"
+      }
+    ],
+    "routes": [
+      {
+        "path": "surface"
+      },
+      {
+        "path": "surface/laptops"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8MZBMMCJZQJK",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "JZCZ",
+        "origin": "microsoft-store-sku-id"
+      }
+    ]
+  },
+  {
+    "sku": "surface-pro-13-inch-11th-edition",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Surface Pro, 13-inch (11th Edition)",
+    "slug": "surface-pro-13-inch-11th-edition",
+    "status": "ENABLED",
+    "description": "<p>Surface Pro, 11th Edition. Exceptional performance, all-day battery life, and new, unique AI experiences help make your device smarter, faster, and more creative—all in a flexible design combining the portability of a tablet and the power of a laptop.</p><p>Choose between Snapdragon® X Plus (10 Core) or Snapdragon® X Elite (12 Core) processors, with an optional OLED display and 5G.</p>",
+    "shortDescription": "13-inch Surface Pro (11th Edition) with the powerful Snapdragon X Plus (10 Core) or Elite (12 Core) processor, featuring a touchscreen and long battery life.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Buy Surface Pro, 13-inch (11th Edition) - See Price & Availability | Microsoft Store",
+      "description": "13-inch Surface Pro (11th Edition) with the powerful Snapdragon X Plus (10 Core) or Elite (12 Core) processor, featuring a touchscreen and long battery life.",
+      "keywords": [
+        "surface",
+        "2-in-1",
+        "copilot+ pc",
+        "windows 11",
+        "cyber week",
+        "deal",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Surface"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Devices"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "2-in-1"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Save up to $1,500"
+        ]
+      },
+      {
+        "code": "processor",
+        "values": [
+          "Snapdragon® X Plus (10 Core)"
+        ]
+      },
+      {
+        "code": "memory",
+        "values": [
+          "16GB RAM"
+        ]
+      },
+      {
+        "code": "storage",
+        "values": [
+          "512GB SSD"
+        ]
+      },
+      {
+        "code": "color",
+        "values": [
+          "Platinum"
+        ]
+      },
+      {
+        "code": "display_size",
+        "values": [
+          "13\""
+        ]
+      },
+      {
+        "code": "configuration_options",
+        "values": [
+          "Processor: Snapdragon® X Plus (10 Core), Snapdragon® X Elite (12 Core)",
+          "Display: LCD, OLED",
+          "Color: Platinum, Black, Sapphire, Dune",
+          "Network: Wi-Fi, 5G",
+          "Memory: 16GB RAM, 32GB RAM, 64GB RAM",
+          "Storage: 256GB SSD, 512GB SSD, 1TB SSD"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX2C-2000x1500-BB-C-00",
+        "label": "A front view of Surface Pro in the color Platinum.",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX2C-2000x1500-BB-C-01",
+        "label": "Surface Pro, 13-inch (11th Edition) in the color Platinum, angled view"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX2C-2000x1500-BB-C-02",
+        "label": "Surface Pro, 13-inch (11th Edition) in the color Platinum, rear view"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b03-Surface-Pro-Snapdragon-X-Series-13in-11Ed-Platinum-Profile-Right",
+        "label": "Surface Pro, 13-inch (11th Edition) in the color Platinum, right profile"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX2C-2000x1500-BB-04",
+        "label": "Surface Pro, 13-inch (11th Edition) with keyboard"
+      }
+    ],
+    "routes": [
+      {
+        "path": "surface"
+      },
+      {
+        "path": "surface/2-in-1"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8N9T09P96CMJ",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "DKW2",
+        "origin": "microsoft-store-sku-id"
+      }
+    ]
+  },
+  {
+    "sku": "surface-laptop-15-inch-7th-edition",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Surface Laptop, 15-inch (7th Edition)",
+    "slug": "surface-laptop-15-inch-7th-edition",
+    "status": "ENABLED",
+    "description": "<p>Added power, extended battery life, and more ports—tackle demanding workloads with Surface Laptop, 7th Edition, with an expansive 15-inch display and turbocharged Snapdragon® X Elite (12 Core) processors.</p><p>Copilot+ PCs are designed for advanced AI experiences that help make your device smarter, faster, and more creative, and make every day more efficient and productive.</p>",
+    "shortDescription": "15-inch Surface Laptop (7th Edition) with Qualcomm Snapdragon X Elite (12 Core) processor, a touchscreen and long battery life.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Buy Surface Laptop, 15-inch (7th Edition) - See Price & Availability | Microsoft Store",
+      "description": "15-inch Surface Laptop (7th Edition) with Qualcomm Snapdragon X Elite (12 Core) processor, a touchscreen and long battery life.",
+      "keywords": [
+        "surface",
+        "laptop",
+        "copilot+ pc",
+        "windows 11",
+        "cyber week",
+        "deal",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Surface"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Devices"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Laptop"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Save up to $700"
+        ]
+      },
+      {
+        "code": "processor",
+        "values": [
+          "Snapdragon® X Elite (12 Core)"
+        ]
+      },
+      {
+        "code": "memory",
+        "values": [
+          "16GB RAM"
+        ]
+      },
+      {
+        "code": "storage",
+        "values": [
+          "512GB SSD"
+        ]
+      },
+      {
+        "code": "color",
+        "values": [
+          "Platinum"
+        ]
+      },
+      {
+        "code": "display_size",
+        "values": [
+          "15\""
+        ]
+      },
+      {
+        "code": "configuration_options",
+        "values": [
+          "Processor: Snapdragon® X Elite (12 Core)",
+          "Color: Platinum, Black",
+          "Memory: 16GB RAM, 32GB RAM, 64GB RAM",
+          "Storage: 256GB SSD, 512GB SSD, 1TB SSD"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/B00-Surface-Laptop-AI-7Ed-15-Platinum-02",
+        "label": "A Surface Laptop, Copilot+ PC, 15-inch in the color Platinum.",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/B01-Surface-Laptop-AI-7Ed-15-Platinum-05",
+        "label": "Surface Laptop, 15-inch (7th Edition) in the color Platinum, side view"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/B02-Surface-Laptop-AI-7Ed-15-Platinum-04",
+        "label": "Surface Laptop, 15-inch (7th Edition) in the color Platinum, top view"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b03-Surface-Laptop-Snapdragon-X-Elite-13pt8in-7Ed-15in-7Ed-Duo-Sapphire-Platinum",
+        "label": "Surface Laptop 13.8-inch and 15-inch (7th Edition) in Sapphire and Platinum"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX1C-2000x1500-BB-05",
+        "label": "Surface Laptop (7th Edition), ports view"
+      }
+    ],
+    "routes": [
+      {
+        "path": "surface"
+      },
+      {
+        "path": "surface/laptops"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8MZBMMCJZQC4",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "B7ZT",
+        "origin": "microsoft-store-sku-id"
+      }
+    ]
+  },
+  {
+    "sku": "surface-pro-for-business-13-inch-12th-edition-intel",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "Surface Pro for Business, 13-inch (12th Edition) | Intel",
+    "slug": "surface-pro-for-business-13-inch-12th-edition-intel",
+    "status": "ENABLED",
+    "description": "<p>Laptop performance, tablet flexibility—all in one ultra-portable device. Intel® Core™ Ultra Series 3 processors power demanding apps and all-day battery life so you can tackle the hardest workflows with ease.</p><p>Optional 5G gives you the flexibility needed to stay connected and productive from anywhere, be it your desk or on the go. Windows 11 Pro, Intel AI Boost (50 TOPS), Wi-Fi 7, removable Gen 4 SSD, and a 2880 × 1920 display with optional OLED.</p>",
+    "shortDescription": "Surface Pro for Business, 13-inch (12th Edition) — a 2-in-1 with Windows 11 Pro, Intel Core Ultra (Series 3) processors, optional 5G, and a 2880 × 1920 display with optional OLED.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Buy Surface Pro for Business, 13-inch (12th Edition) | Intel - See Price & Availability | Microsoft Store",
+      "description": "Surface Pro for Business, 13-inch (12th Edition) — a 2-in-1 with Windows 11 Pro, Intel Core Ultra (Series 3) processors, optional 5G, and a 2880 × 1920 display with optional OLED.",
+      "keywords": [
+        "surface",
+        "2-in-1",
+        "business",
+        "copilot+ pc",
+        "windows 11",
+        "cyber week",
+        "deal",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Surface"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Devices"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "2-in-1"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "featured_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Save up to $235"
+        ]
+      },
+      {
+        "code": "processor",
+        "values": [
+          "Intel® Core™ Ultra 5 processor (Series 3)"
+        ]
+      },
+      {
+        "code": "memory",
+        "values": [
+          "16GB RAM"
+        ]
+      },
+      {
+        "code": "storage",
+        "values": [
+          "256GB SSD"
+        ]
+      },
+      {
+        "code": "color",
+        "values": [
+          "Black"
+        ]
+      },
+      {
+        "code": "display_size",
+        "values": [
+          "13\""
+        ]
+      },
+      {
+        "code": "configuration_options",
+        "values": [
+          "Processor: Intel® Core™ Ultra 5 (Series 3), Intel® Core™ Ultra 7 (Series 3)",
+          "Display: LCD, OLED",
+          "Color: Platinum, Black",
+          "Network: Wi-Fi, Wi-Fi + 5G",
+          "Memory: 16GB RAM, 32GB RAM, 64GB RAM",
+          "Storage: 256GB SSD, 512GB SSD, 1TB SSD"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b00-Surface-Pro-Intel-13-inch-12Ed-MC-Front",
+        "label": "A Surface Pro for Business in the color Platinum.",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b01-Surface-Pro-Intel-13-inch-12Ed-MC-Left-Angle",
+        "label": "An angled view of a Surface Pro for Business in the color Platinum."
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b02-Surface-Pro-Intel-13-inch-12Ed-MD-Front",
+        "label": "A Surface Pro for Business in the color Black."
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b03-Surface-Pro-Intel-13-inch-12Ed-MD-Left-Angle",
+        "label": "An angled view of a Surface Pro for Business in the color Black."
+      }
+    ],
+    "routes": [
+      {
+        "path": "surface"
+      },
+      {
+        "path": "surface/business"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8MZBMMCJZPN4",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "LPC3",
+        "origin": "microsoft-store-sku-id"
+      }
+    ]
+  },
+  {
+    "sku": "xbox-wireless-controller-forza-horizon-6-limited-edition",
+    "source": {
+      "locale": "en-US"
+    },
+    "name": "XBOX Wireless Controller – Forza Horizon 6 Limited Edition",
+    "slug": "xbox-wireless-controller-forza-horizon-6-limited-edition",
+    "status": "ENABLED",
+    "description": "<p>Explore breathtaking Japan. Inspired by the winding Touge roads of Japan, the XBOX controller blends high-performance style with festival flair. Lock into the open-world driving action with black and pink diamond-patterned grips. Get up to 40 hours of battery life.</p><p>Part of the Forza Horizon 6 Limited Edition Accessories Collection. Compatible with XBOX Series X|S &amp; Windows PC.</p>",
+    "shortDescription": "Inspired by the winding Touge roads of Japan, the XBOX controller blends high-performance style with festival flair.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Buy XBOX Wireless Controller – Forza Horizon 6 Limited Edition - See Price & Availability | Microsoft Store",
+      "description": "Inspired by the winding Touge roads of Japan, the XBOX controller blends high-performance style with festival flair.",
+      "keywords": [
+        "xbox",
+        "controller",
+        "wireless controller",
+        "forza horizon 6",
+        "gaming",
+        "accessories",
+        "cyber week",
+        "deal",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "XBOX"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Devices"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Controller"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Save $12.00"
+        ]
+      },
+      {
+        "code": "compatible_with",
+        "values": [
+          "Xbox Series X|S",
+          "Xbox One",
+          "Windows"
+        ]
+      },
+      {
+        "code": "battery_life_hours",
+        "values": [
+          "40"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/394587762-B_Image-Buy-Box-0_01_2000x2000",
+        "label": "Front angle of the XBOX Wireless Controller – Forza Horizon 6 Limited Edition",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/394587762-B_Image-Buy-Box-0_02_2000x2000",
+        "label": "Front right angle of the XBOX Wireless Controller – Forza Horizon 6 Limited Edition"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/394587762-B_Image-Buy-Box-0_03_2000x2000",
+        "label": "Front and rear angle of the XBOX Wireless Controller – Forza Horizon 6 Limited Edition"
+      }
+    ],
+    "routes": [
+      {
+        "path": "xbox"
+      },
+      {
+        "path": "xbox/accessories"
+      },
+      {
+        "path": "xbox/accessories/controllers"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8MZBMMCJZPB0",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "7521",
         "origin": "microsoft-store-sku-id"
       }
     ]

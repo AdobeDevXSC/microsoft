@@ -4,3 +4,4 @@ scripts/__dropins__
 scripts/acdl
 aco
 tools/commerce-catalog/
+plugins/experimentation
