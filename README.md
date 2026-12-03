@@ -41,6 +41,7 @@ A/B tests use the [AEM experimentation plugin](https://github.com/adobe/aem-expe
 - Put challenger pages in `/experiments/{id}/`. The root `metadata.json` sheet marks them `noindex, nofollow`.
 - Force a variant with `?experiment={id}/control` or `?experiment={id}/challenger-1`.
 - Example: `exp-0001` on `/deals/cyber-week`.
+- On preview, the Sidekick's **Experimentation** button opens the variant switcher and reports. It's registered in the `sidekick` section of the [site config](https://admin.hlx.page/config/adobedevxsc/sites/microsoft/sidekick.json), not in `tools/sidekick/config.json`.
 
 ## Commerce Catalog authoring extension
 
