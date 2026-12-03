@@ -11,10 +11,10 @@ To pin a page to one product, add a `sku` row to the block:
 |---|---|
 | sku | xbox-nano-controller |
 
-The SKU is looked up in this order: the block's `sku` row, then `sku` page metadata, then the URL.
+The SKU is looked up in this order: the block's `sku` row, then `sku` page metadata, then the URL. Changing the `sku` row in the DA canvas (Experience Workspace) reloads the product without a preview or publish.
 
 ## Behaviour
-- Shows the gallery, title, price, short description, options, overview and specifications.
+- Shows the gallery, title, price, short description and options, then **Overview** (catalog description) and **Tech specs** tabs. Tech specs lists the product's catalog attributes, except merchandising flags such as `badge`, `cyberweek` and `featured_deal`.
 - No cart. **Buy on Microsoft Store** links to `https://www.microsoft.com/en-us/d/{urlKey}/{microsoft-store-product-id}`, built from the product's `externalIds`. The button is hidden if there's no store id.
 - Writes JSON-LD and the OG/product meta tags.
 - Unknown SKUs redirect to `/notfound`.
