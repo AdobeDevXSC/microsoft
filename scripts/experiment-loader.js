@@ -72,14 +72,39 @@ export async function runExperimentation(document, config) {
   }
 }
 
+const SIDEKICK_SELECTOR = 'aem-sidekick, helix-sidekick';
+
 /**
- * Loads the simulation UI (lazy). No-op in production.
+ * Resolves once the AEM Sidekick is on the page. Never resolves for visitors without it.
+ * @param {Document} document The document object.
+ * @returns {Promise<void>}
+ */
+const whenSidekick = (document) => new Promise((resolve) => {
+  if (document.querySelector(SIDEKICK_SELECTOR)) {
+    resolve();
+    return;
+  }
+  document.addEventListener('sidekick-ready', () => resolve(), { once: true });
+  const observer = new MutationObserver(() => {
+    if (document.querySelector(SIDEKICK_SELECTOR)) {
+      observer.disconnect();
+      resolve();
+    }
+  });
+  observer.observe(document.documentElement, { childList: true, subtree: true });
+});
+
+/**
+ * Loads the simulation UI (lazy) once the Sidekick is present. No-op in production.
+ * The plugin opens the hosted panel for ?experiment= deep links; waiting for the
+ * Sidekick keeps that heavy third-party UI away from visitors and Lighthouse.
  * @param {Document} document The document object.
  * @param {Object} config The experimentation configuration.
  * @returns {Promise<void>}
  */
 export async function runExperimentationLazy(document, config) {
   if (!isPreview(config)) return null;
+  await whenSidekick(document);
 
   try {
     const { loadLazy } = await import(PLUGIN);
