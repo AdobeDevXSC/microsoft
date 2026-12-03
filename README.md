@@ -33,6 +33,15 @@ npm run lint
 1. Start AEM Proxy: `aem up` (opens your browser at `http://localhost:3000`)
 1. Open the `microsoft` directory in your favorite IDE and start coding :)
 
+## Experimentation
+
+A/B tests use the [AEM experimentation plugin](https://github.com/adobe/aem-experimentation), copied into `plugins/experimentation` (upstream `df007dd`; `git subtree` wasn't available). `scripts/experiment-loader.js` loads it only on pages with experiment, campaign or audience metadata, and never in the DA canvas.
+
+- Authors add `Experiment` and `Experiment Variants` rows to the page metadata. The **Experiment** library entry has examples.
+- Put challenger pages in `/experiments/{id}/`. The root `metadata.json` sheet marks them `noindex, nofollow`.
+- Force a variant with `?experiment={id}/control` or `?experiment={id}/challenger-1`.
+- Example: `exp-0001` on `/deals/cyber-week`.
+
 ## Commerce Catalog authoring extension
 
 The [Experience Workspace Commerce Catalog plugin](https://github.com/markszulc/ew-ext-commerce)
