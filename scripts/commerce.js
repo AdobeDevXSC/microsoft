@@ -188,7 +188,7 @@ export function getProductLink(urlKey, sku) {
 
 /**
  * Reads the SKU authored in a Product Details block. Accepts a `sku | {value}` row or,
- * when authors drop the label, the first cell that looks like a SKU.
+ * when authors overwrite the label, the last SKU-like cell of the first such row.
  * @param {Element} block The block element
  * @returns {string|undefined} The SKU
  */
@@ -198,7 +198,9 @@ export function getBlockSku(block) {
   const cells = (row) => [...row.children].map((c) => c.textContent.trim());
   const labelled = rows.map(cells).find(([label]) => label?.toLowerCase() === 'sku');
   if (labelled) return labelled.slice(1).find(Boolean);
-  return rows.flatMap(cells).find((text) => /^[\w.-]+$/.test(text) && text.toLowerCase() !== 'sku');
+  const isSku = (text) => /^[\w.-]+$/.test(text) && text.toLowerCase() !== 'sku';
+  // value cell wins, as in the `sku | value` layout
+  return rows.map((row) => cells(row).filter(isSku).pop()).find(Boolean);
 }
 
 /**
