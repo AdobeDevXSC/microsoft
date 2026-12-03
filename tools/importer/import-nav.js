@@ -3,20 +3,40 @@
 
 // Builds the site nav document (/nav) from the Microsoft UHF header on a source page.
 // Output is flat, semantic sections only (no classes/ids/forms) so it round-trips through DA:
+//   0. announcement bar (when the source page has one): text, link, dismiss label
 //   1. brand: logo link + site brand link
 //   2. contextual (Surface) nav: links and dropdowns (label + nested list), overflow items included
 //   3. All Microsoft megamenu: label, top-row links, headed columns, footer link
-//   4. tools: search link + its labels, sign-in link + avatar label
+//   4. tools: search link + its labels, cart link, sign-in link + avatar label
+//   5. mobile extras (only when the source has a site link)
+// header.js finds the announcement section (first child is plain text, no list), the
+// others by position.
 
 const SEARCH_URL = 'https://www.microsoft.com/en-us/search/explore';
 const SIGN_IN_URL = 'https://login.live.com/login.srf';
 const LOGO_PATH = 'images/microsoft-logo.png';
 
+// source pages already migrated to this site -> site-relative paths (query strings dropped)
+const LOCAL_PAGES = {
+  '/en-us/store/b/sale': '/deals/cyber-week',
+  '/en-us/store/b/black-friday': '/deals/black-friday',
+};
+
+function localHref(href) {
+  try {
+    const url = new URL(href);
+    if (url.hostname === 'www.microsoft.com' && LOCAL_PAGES[url.pathname.replace(/\/+$/, '')]) {
+      return LOCAL_PAGES[url.pathname.replace(/\/+$/, '')];
+    }
+  } catch (e) { /* relative or invalid: keep */ }
+  return href;
+}
+
 const text = (el) => (el ? el.textContent.replace(/\s+/g, ' ').trim() : '');
 
 function link(document, href, label) {
   const a = document.createElement('a');
-  a.href = href;
+  a.href = localHref(href);
   a.textContent = label;
   return a;
 }
@@ -110,6 +130,21 @@ function globalSection(document, hdr) {
   return div;
 }
 
+// Announcement bar under the header (sale pages: purple "This Cyber Week, trade in..." strip).
+// On the source it sits at the top of the page content; on this site it belongs to the header.
+function announcementSection(document) {
+  const bar = document.querySelector('reimagine-announcement-v1');
+  const label = text(bar?.querySelector('p'));
+  if (!label) return null;
+  const div = document.createElement('div');
+  div.append(para(document, label));
+  const cta = bar.querySelector('a[href]');
+  if (cta) div.append(para(document, link(document, cta.href, text(cta))));
+  // plain paragraph = dismiss label; header.js builds the close button
+  div.append(para(document, bar.getAttribute('close-title') || 'Dismiss'));
+  return div;
+}
+
 function toolsSection(document, hdr) {
   const div = document.createElement('div');
   const search = hdr.querySelector('uhf-search');
@@ -117,9 +152,16 @@ function toolsSection(document, hdr) {
   div.append(para(document, link(document, SEARCH_URL, text(search?.querySelector('button')) || 'Search')));
   div.append(para(document, input?.placeholder || 'Search or ask a question'));
   div.append(para(document, 'Cancel'));
+  const cart = hdr.querySelector('a[aria-label="Cart"], uhf-cart a');
+  if (cart) div.append(para(document, link(document, cart.href, text(cart).replace(/\s*\d+$/, '') || 'Cart')));
   const me = hdr.querySelector('uhf-mecontrol');
-  div.append(para(document, link(document, SIGN_IN_URL, text(me?.querySelector('.uhf-mecontrol-signin-label')) || 'Sign in')));
-  div.append(para(document, link(document, SIGN_IN_URL, text(me?.querySelector('button')) || 'ME')));
+  const meButtons = [...(me?.querySelectorAll('button') || [])];
+  const signIn = text(me?.querySelector('.uhf-mecontrol-signin-label'))
+    || text(meButtons.find((b) => /sign in/i.test(text(b)))) || 'Sign in';
+  // the avatar is the short-label button ("ME"), not the "Sign in" text button
+  const avatar = text(meButtons.find((b) => text(b) && text(b).length <= 3)) || 'ME';
+  div.append(para(document, link(document, SIGN_IN_URL, signIn)));
+  div.append(para(document, link(document, SIGN_IN_URL, avatar)));
   return div;
 }
 
@@ -128,9 +170,10 @@ function toolsSection(document, hdr) {
 const MOBILE_HOME_LABEL = 'Home';
 
 function mobileSection(document, hdr) {
-  const div = document.createElement('div');
   const siteLink = [...hdr.querySelectorAll('uhf-brand a')][1];
-  if (siteLink) div.append(para(document, link(document, siteLink.href, MOBILE_HOME_LABEL)));
+  if (!siteLink) return null;
+  const div = document.createElement('div');
+  div.append(para(document, link(document, siteLink.href, MOBILE_HOME_LABEL)));
   return div;
 }
 
@@ -140,21 +183,29 @@ const HANDOFF_ID = 'eds-nav-import';
 
 export default {
   onLoad: async ({ document }) => {
-    // UHF web components hydrate after load; wait for dropdown + megamenu content
-    const ready = () => document.querySelector('uhf-contextual-nav-desktop uhf-popout a')
+    // UHF web components hydrate after load; wait for the contextual nav + megamenu content
+    // (store pages have plain contextual links; product pages have dropdowns)
+    const ready = () => document.querySelector('uhf-contextual-nav-desktop a')
       && document.querySelector('uhf-global-nav-desktop uhf-dropdown-column a')
       && document.querySelector('uhf-brand a');
     for (let i = 0; i < 40 && !ready(); i += 1) {
       // eslint-disable-next-line no-await-in-loop
       await new Promise((r) => { setTimeout(r, 250); });
     }
-    const hdr = document.querySelector('.cge-uhf-header');
+    // the announcement bar (when the page has one) renders a little after the header
+    for (let i = 0; i < 24 && !document.querySelector('reimagine-announcement-v1 p'); i += 1) {
+      // eslint-disable-next-line no-await-in-loop
+      await new Promise((r) => { setTimeout(r, 250); });
+    }
+    const hdr = document.querySelector('.cge-uhf-header') || document.querySelector('uhf-header');
     const out = document.createElement('div');
     out.id = HANDOFF_ID;
     out.hidden = true;
-    [brandSection, contextualSection, globalSection, toolsSection, mobileSection].forEach((build) => {
-      out.append(build(document, hdr));
-    });
+    [announcementSection, brandSection, contextualSection, globalSection, toolsSection, mobileSection]
+      .forEach((build) => {
+        const section = build(document, hdr);
+        if (section) out.append(section);
+      });
     document.body.append(out);
   },
   transform: ({ document }) => {

@@ -1,10 +1,11 @@
 /*
  * Header block
- * Renders the nav fragment (brand, contextual nav, global megamenu, tools, mobile extras)
- * as a click-to-open dropdown header. On desktop, items that don't fit the bar move into an
- * overflow menu; on mobile the global menu opens from a hamburger and the contextual nav
- * from a site-name row, both as accordion lists. All copy and links come from the nav
- * document; this file only adds structure, controls and behaviour.
+ * Renders the nav fragment (optional promo banner, brand, contextual nav, global megamenu,
+ * tools, mobile extras, optional announcement bar) as a click-to-open dropdown header.
+ * On desktop, items that don't fit the bar move into an overflow menu; on mobile the global
+ * menu opens from a hamburger and
+ * the contextual nav from a site-name row, both as accordion lists. All copy and links come
+ * from the nav document; this file only adds structure, controls and behaviour.
  */
 
 const isDesktop = window.matchMedia('(width >= 900px)');
@@ -183,7 +184,9 @@ function buildSections(section, mobileLinks) {
 function buildMegamenu(section) {
   const children = [...section.children];
   const label = children.find((c) => c.tagName === 'P' && !c.querySelector('a, strong'));
-  const topRow = children.find((c) => c.tagName === 'UL');
+  // a top row is a list before the first column title (product menus have one; store menus don't)
+  const firstTitle = children.findIndex((c) => c.tagName === 'P' && c.querySelector('strong'));
+  const topRow = children.find((c, i) => c.tagName === 'UL' && (firstTitle < 0 || i < firstTitle));
   const columns = el('div', { class: 'nav-mega-columns' });
   children.forEach((c, i) => {
     const title = c.tagName === 'P' ? c.querySelector('strong') : null;
@@ -201,16 +204,109 @@ function buildMegamenu(section) {
     { class: 'nav-panel nav-mega' },
     topRow ? el('div', { class: 'nav-mega-top' }, panelList(topRow)) : null,
     columns,
-    footerLink ? el('div', { class: 'nav-mega-footer' }, footerLink.cloneNode(true)) : null,
+    footerLink ? el('div', { class: 'nav-mega-bottom' }, footerLink.cloneNode(true)) : null,
   );
   return el('ul', { class: 'nav-list nav-global' }, disclosure(label?.textContent.trim() || '', panel, 'nav-menu nav-menu-mega', true));
 }
 
-/** Tools: search (opens an inline search form) and account links. */
+const PROMO_DISMISSED_KEY = 'nav-promo-dismissed';
+
+/**
+ * Promo banner: image, bold title, text, dismiss label (plain paragraph) and CTA link.
+ * Dismissing hides it for the rest of the browser session.
+ * @param {Element} section Promo section of the nav fragment
+ * @returns {Element|null}
+ */
+function buildPromo(section) {
+  const paras = [...section.querySelectorAll(':scope > p')];
+  const titlePara = paras.find((p) => p.querySelector('strong'));
+  const title = titlePara?.textContent.trim() || '';
+  try {
+    if (title && sessionStorage.getItem(PROMO_DISMISSED_KEY) === title) return null;
+  } catch { /* storage unavailable: show the banner */ }
+  const imgPara = paras.find((p) => p.querySelector('img, picture'));
+  const plain = paras.filter((p) => p !== titlePara && p !== imgPara && !p.querySelector('a, img, picture'));
+  const [textPara, dismissPara] = plain;
+  const cta = paras.find((p) => p.querySelector('a'))?.querySelector('a');
+
+  const media = imgPara?.querySelector('picture, img')?.cloneNode(true);
+  const content = el(
+    'div',
+    { class: 'nav-promo-content' },
+    media ? el('span', { class: 'nav-promo-media' }, media) : null,
+    el(
+      'p',
+      { class: 'nav-promo-text' },
+      title ? el('strong', { class: 'nav-promo-title' }, title) : null,
+      textPara ? el('span', { class: 'nav-promo-paragraph' }, textPara.textContent.trim()) : null,
+    ),
+  );
+  const actions = el('div', { class: 'nav-promo-actions' });
+  const banner = el('div', {
+    class: 'nav-promo', role: 'region', 'aria-label': 'Promotional banner',
+  }, content, actions);
+  if (dismissPara) {
+    const label = dismissPara.textContent.trim();
+    const dismiss = el('button', { type: 'button', class: 'nav-promo-dismiss' }, label);
+    dismiss.addEventListener('click', () => {
+      banner.remove();
+      try { sessionStorage.setItem(PROMO_DISMISSED_KEY, title); } catch { /* ignore */ }
+    });
+    actions.append(dismiss);
+  }
+  if (cta) {
+    const link = cta.cloneNode(true);
+    link.className = 'nav-promo-cta';
+    actions.append(link);
+  }
+  return banner;
+}
+
+const ANNOUNCEMENT_DISMISSED_KEY = 'nav-announcement-dismissed';
+
+/**
+ * Announcement bar under the header: text, optional link, dismiss label (last plain paragraph).
+ * Dismissing hides it for the rest of the browser session.
+ * @param {Element} section Announcement section of the nav fragment
+ * @returns {Element|null}
+ */
+function buildAnnouncement(section) {
+  const paras = [...section.querySelectorAll(':scope > p')];
+  const plain = paras.filter((p) => !p.querySelector('a, img, picture'));
+  const dismissPara = plain.length > 1 ? plain[plain.length - 1] : null;
+  const textParas = plain.filter((p) => p !== dismissPara);
+  const label = textParas.map((p) => p.textContent.trim()).join(' ');
+  try {
+    if (label && sessionStorage.getItem(ANNOUNCEMENT_DISMISSED_KEY) === label) return null;
+  } catch { /* storage unavailable: show the bar */ }
+  const message = el('p', { class: 'nav-announcement-text' }, el('span', {}, label));
+  const link = paras.find((p) => p.querySelector('a'))?.querySelector('a');
+  if (link) {
+    const a = link.cloneNode(true);
+    a.className = 'nav-announcement-link';
+    message.append(' ', a);
+  }
+  const bar = el('div', { class: 'nav-announcement', role: 'region', 'aria-label': 'Announcement' }, message);
+  if (dismissPara) {
+    const close = el('button', {
+      type: 'button', class: 'nav-announcement-close', 'aria-label': dismissPara.textContent.trim(), title: dismissPara.textContent.trim(),
+    });
+    close.addEventListener('click', () => {
+      bar.remove();
+      try { sessionStorage.setItem(ANNOUNCEMENT_DISMISSED_KEY, label); } catch { /* ignore */ }
+    });
+    bar.append(close);
+  }
+  return bar;
+}
+
+/** Tools: search (opens an inline search form), cart and account links. */
 function buildTools(section, nav) {
   const tools = el('div', { class: 'nav-tools' });
   const paras = [...section.querySelectorAll(':scope > p')];
-  const [searchPara, placeholderPara, cancelPara, ...accountParas] = paras;
+  const cartPara = paras.find((p) => /\/cart\b/.test(p.querySelector('a')?.getAttribute('href') || ''));
+  const rest = paras.filter((p) => p !== cartPara);
+  const [searchPara, placeholderPara, cancelPara, ...accountParas] = rest;
   const searchLink = searchPara?.querySelector('a');
   if (searchLink) {
     const label = searchLink.textContent.trim();
@@ -239,6 +335,14 @@ function buildTools(section, nav) {
     form.addEventListener('submit', (e) => { if (!input.value.trim()) e.preventDefault(); });
     tools.append(open);
     nav.append(form);
+  }
+  const cartLink = cartPara?.querySelector('a');
+  if (cartLink) {
+    const cart = cartLink.cloneNode(true);
+    cart.className = 'nav-cart';
+    cart.setAttribute('aria-label', cart.textContent.trim());
+    cart.replaceChildren(el('span', {}, cart.textContent.trim()));
+    tools.append(cart);
   }
   const account = el('div', { class: 'nav-account' });
   accountParas.forEach((p, i) => {
@@ -289,7 +393,14 @@ export default async function decorate(block) {
   const fragment = await fetchNav();
   block.textContent = '';
   if (!fragment) return;
-  const [brandSec, contextSec, globalSec, toolsSec, mobileSec] = [...fragment.doc.children].filter((c) => c.tagName === 'DIV');
+  const all = [...fragment.doc.children].filter((c) => c.tagName === 'DIV');
+  // promo banner: image + bold title; announcement bar: starts with plain text and has no list;
+  // the rest go by position
+  const promoSec = all.find((c) => c.querySelector('img, picture') && c.querySelector('strong'));
+  const announceSec = all.find((c) => c !== promoSec && !c.querySelector('ul, img, picture')
+    && c.firstElementChild?.tagName === 'P' && !c.firstElementChild.querySelector('a'));
+  const [brandSec, contextSec, globalSec, toolsSec, mobileSec] = all
+    .filter((c) => c !== promoSec && c !== announceSec);
 
   const nav = el('nav', { id: 'nav', 'aria-expanded': 'false', 'aria-label': 'Main' });
   const bar = el('div', { class: 'nav-bar' });
@@ -319,6 +430,23 @@ export default async function decorate(block) {
     wireToggle(discover, sections);
   }
 
+  // no site-name row (store pages): the hamburger menu lists the contextual nav first
+  const megaPanel = mega?.querySelector('.nav-mega');
+  if (!discover && contextSec && megaPanel) {
+    const ctx = el('ul', { class: 'nav-list nav-mega-context' });
+    [...(contextSec.querySelector(':scope > ul')?.children || [])].forEach((li) => {
+      const sub = li.querySelector(':scope > ul');
+      const label = li.querySelector(':scope > p, :scope > a') || li;
+      if (sub) {
+        const panel = el('div', { class: 'nav-panel nav-dropdown' }, panelList(sub));
+        ctx.append(disclosure(label.textContent.trim(), panel, 'nav-menu'));
+      } else if (li.querySelector('a')) {
+        ctx.append(linkItem(li.querySelector('a')));
+      }
+    });
+    megaPanel.prepend(ctx);
+  }
+
   if (brand) bar.append(brand);
   if (sections) menus.append(sections);
   menus.append(right);
@@ -339,7 +467,11 @@ export default async function decorate(block) {
   });
 
   const wrapper = el('div', { class: 'nav-wrapper' }, nav);
+  const promo = promoSec ? buildPromo(promoSec) : null;
+  if (promo) block.append(promo);
   block.append(wrapper);
+  const announcement = announceSec ? buildAnnouncement(announceSec) : null;
+  if (announcement) block.append(announcement);
 
   // the contextual nav is a panel on mobile but always shown in the desktop bar
   const applyMode = () => {

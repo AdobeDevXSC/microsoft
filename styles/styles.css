@@ -104,6 +104,11 @@ body.appear {
 
 header {
   height: var(--nav-height);
+
+  /* solid white like the Microsoft Store header, also on the dark Surface pages */
+  background-color: #fff;
+  color: #262626;
+  font-family: "Segoe UI", segoeui, "Helvetica Neue", helvetica, arial, sans-serif;
 }
 
 header .header,
