@@ -271,17 +271,17 @@ function buildPromo(section) {
 const ANNOUNCEMENT_DISMISSED_KEY = 'nav-announcement-dismissed';
 
 /**
- * Reads the `style` row of a section-metadata table in a nav section (the fragment isn't
- * decorated, so section metadata stays a plain table).
+ * A nav section's `style`: Edge Delivery serves it as classes on the section div; the local
+ * preview serves the raw section-metadata table (the fragment isn't decorated).
  * @param {Element} section Nav section
  * @returns {string[]} Class names
  */
 function sectionStyles(section) {
   const row = [...section.querySelectorAll(':scope > .section-metadata > div')]
     .find((r) => r.children[0]?.textContent.trim().toLowerCase() === 'style');
-  return (row?.children[1]?.textContent || '').split(',')
-    .map((s) => s.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''))
-    .filter(Boolean);
+  const authored = (row?.children[1]?.textContent || '').split(',')
+    .map((s) => s.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''));
+  return [...new Set([...section.classList, ...authored])].filter(Boolean);
 }
 
 /**
