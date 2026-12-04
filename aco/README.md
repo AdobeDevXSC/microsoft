@@ -100,10 +100,10 @@ for a PIM. It's served at `https://main--microsoft--adobedevxsc.aem.page/pim/pro
 To change product information:
 
 1. Edit the sheet in DA and preview it.
-2. Run `npm run pim`. It merges the sheet over `data/`, sends the attribute metadata and the
-   changed products to ACO, and saves the result to `data/` so `npm run ingest` keeps the edits.
+2. Run `npm run pim`. It merges the sheet over `data/en-US/`, sends the attribute metadata and the
+   changed products to ACO, and saves the result to `data/en-US/` so `npm run ingest` keeps the edits.
 
 To add an attribute, add a row to `attributes` and a column with the same code to `products`. An
 empty cell removes that attribute from the product. Merchandising attributes (deals, badges) and
-SKUs that aren't in `data/products.json` aren't managed by the sheet. The product-details block
+SKUs that aren't in `data/en-US/products.json` aren't managed by the sheet. The product-details block
 shows PIM attributes in its Tech specs tab after ACO finishes indexing.
