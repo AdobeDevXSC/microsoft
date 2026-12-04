@@ -1,58 +1,74 @@
-# Cyber Week Sale Page Build Plan
+# Product Nav (Xbox) Plan
 
 ## Goal
-Rebuild the Microsoft Store sale page (https://www.microsoft.com/en-us/store/b/sale?icid=black-friday-page_Feature_HOLFY27) as **`/deals/cyber-week`**, in the same Microsoft Store look as the Black Friday and Xbox pages.
-- **Offer cards load live** from the commerce catalog, using the products you uploaded with the **`cyberweek`** attribute.
-- **Offers that aren't catalog products** (for example Microsoft 365 or Game Pass offers) are left out and listed in the summary, as you chose.
-- **Everything else is authored content**, built by an import script: hero, tabs, trade-in cards, gift-help links, legal text and so on.
+Build a second nav for Xbox product pages that matches the header on https://www.microsoft.com/en-us/d/xbox-nano-controller/8wg5vqp0x4g3. The current nav stays the default for every other page. The Microsoft logo, All Microsoft, Search, Cart and Sign in work the same way in both navs. Only the links next to the logo and the bar under the header are different.
+
+## What the source header shows (desktop, 1440px)
+| Area | Source |
+|---|---|
+| **Main bar** (white, 54px tall) | <ul><li>Microsoft logo, then the site name **XBOX Gaming**</li><li>**Consoles**, **Accessories**, **Games and Game Pass** and **New and featured** each open a menu when clicked</li><li>**Support** is a plain link, and **More** collects items that don't fit</li><li>On the right: **All Microsoft**, **Search**, **Cart**, **Sign in** and the **ME** account button</li></ul> |
+| **Bar under the header** | Green (#107c10), white text: "Gift with confidence—return almost any physical product by Jan 31, 2027 for a full refund. **Exclusions apply.\***", which links to the store returns page. This bar has **no close button**, unlike the purple Cyber Week bar. |
+| **White promo banner** ("Shop deals" / "No Thanks") | Only some visitors see it. It's left out, as with the current nav. |
+
+I couldn't see what's inside the four menus yet: they only open on a real click, and an automated browser can't open them on the source. I'll read their links from the page code while building, and compare them with the source by hand, the same way I did for the current nav.
 
 ## Decisions so far
-- **Page path:** `/deals/cyber-week`.
-- **Offer cards:** live from the catalog only. Each tab or category with no matching catalog products is dropped rather than filled with static cards.
-- **Look:** reuse the `store-deals` template (light theme and 1152px column) from the Black Friday page.
-- **Changes stay local:** work happens in the local workspace and preview. Committing, opening a PR and uploading to Document Authoring happen only when you ask.
+- **Which pages:** Xbox product pages only. A page gets the Xbox nav by setting **`nav`** to `/nav-product` in its page metadata. The Xbox Nano Controller page gets this setting.
+- **Pages that stay on the current nav:**
+  - the Surface Laptop Ultra page
+  - the shared product page that every catalog product link (`/products/...`) uses
+  - all other pages
+- **Name:** the new nav is its own page, `/nav-product`, next to the existing `/nav`. Authors edit it the same way.
+- **Changes stay local:** committing, opening a pull request, uploading to Document Authoring and previewing happen only when you ask.
 
-## What needs to be checked first
-- **The `cyberweek` attribute in the catalog.** The project's catalog files don't define it yet: they only have `black_friday_deal`, `deal_description` and `badge`. It was probably uploaded straight to the catalog or added on the shared main branch. I'll confirm:
-  - its type (true/false or text)
-  - that it can be used as a filter
-  - which products carry it, and their categories
-  - whether `deal_description`, `badge` and sale prices are set for them
-
-  If it can't be used as a filter, I'll stop and tell you. The attribute would need to be marked filterable in the catalog, and the import scripts can't do that.
-- **The latest main branch:** I'll pull it, in case the attribute or new products were added there.
-
-## Block work
+## Code changes
 | Need | Plan |
 |---|---|
-| **Tabs** | **New `tabs` block** for general content (`tabs-media` only switches media panels). It lists the tab labels, and each following section tagged with a matching `tab` section setting becomes that tab's panel. Panels can then hold blocks, including live offer cards. It follows the accessible tabs pattern: arrow keys, roving focus, and a URL hash for the selected tab. |
-| **Offer cards** | **Extend `product-carousel`** with an `offers` variant instead of writing a second catalog block: <ul><li>a card with the badge (from `deal_description`, or the "Save up to $…" fallback)</li><li>a large image, the name, and the sale price beside the struck-out original</li><li>one or two CTAs: **Shop now**, which opens the product page on this site, plus an optional **Buy on Microsoft Store** link from the product's store ID</li><li>a grid layout instead of a scrolling row</li></ul>New settings: `filter` rows, such as `cyberweek` set to `true`, in addition to `urlpath`, plus `cta` rows. |
-| **Trade-in cards** | **`cards-content`**, with a new `trade-in` variant if the source layout differs from the "Why buy" cards. |
-| **Gift-help links** | **New small `link-chips` block** for a row of rounded link buttons, which wraps on mobile. |
-| Hero, "Why buy" cards, FAQ, legal text | Reuse `columns-media`, `cards-content (benefits)`, `accordion-faq` and the `legal` section style, adding variants only where the source differs. |
+| **Choosing the nav** | The header reads the page's `nav` metadata (standard Edge Delivery behaviour) and falls back to `/nav`. Local preview and Document Authoring are both handled, as they are now. |
+| **Menus on the site links** | The site links next to the logo are plain links today. A site link that has a nested list in the nav document becomes a button that opens a dropdown panel. It closes on Escape or a click outside, and only one panel is open at a time. On mobile, these links become accordions in the site-name row. "More" keeps working. |
+| **Site name next to the logo** | "XBOX Gaming" comes from a second link in the brand section. It shows on desktop and becomes the label of the site-name row on mobile. If the brand section has no second link, nothing changes for the current nav. |
+| **Green bar without a close button** | The bar takes its colour from a style on its nav section: the default stays purple, and `green` gives #107c10. The close button appears only when the nav document gives it a label, so the returns bar has none. |
+| **Styles** | Kept inside the header block, using the existing light theme. Font sizes and spacing of the menus are copied from the source. |
 
-All new CSS follows the Document Authoring editor rules, which means no sibling selectors on text and an editor version for position-based selectors. The editor check, eslint and stylelint run on every changed file.
+The current `/nav` and the Cyber Week bar must look and work exactly as they do now. I'll recheck them after every change.
 
-## Import
-- A new import script, `tools/importer/import-sale-page.js`, with a URL list:
-  - It maps each source tab or offer group to a category and filter, for example the Surface tab to `surface` plus `cyberweek`.
-  - Each offer group becomes a `product-carousel (offers)` block.
-  - Tabs and groups with no catalog match are skipped and logged.
-- It writes `content/deals/cyber-week.plain.html` with the `store-deals` template, and runs with the standard importer.
+## Content and import
+- **The nav importer gets an output setting**, so it can write `content/nav-product.plain.html` from the Xbox product URL:
+  - an `urls-nav-product.txt` list with that URL
+  - the brand section with the site name
+  - the site links, each with its menu list
+  - the green returns bar
+  - the All Microsoft menu and tools, same as before
+- **Importing `/nav` still works the same way.**
+- **The Xbox Nano Controller page** gets `nav: /nav-product` in its metadata. That page's import script will also set it, so a re-import keeps the setting.
+
+## Checks
+- **Desktop (1440px) and mobile (375px)**, compared with the source:
+  - the bar, the site name, each menu panel, the green bar, and the More overflow
+- **Behaviour:**
+  - only one panel open at a time
+  - Escape and clicking outside close panels
+  - keyboard focus moves through the links
+  - mobile accordions open and close
+- **Regression check on the current nav**, using:
+  - the Cyber Week and Black Friday pages
+  - the Surface Laptop Ultra page
+  - a catalog product page
+- **Code checks:** lint for scripts and styles, plus the Document Authoring editor CSS check on changed files.
 
 ## Checklist
-- [ ] Pull the latest main and confirm the `cyberweek` attribute in the catalog: type, filterable, which products have it, their categories and deal fields
-- [ ] Scrape and analyze the sale page: sections, tabs, offer cards, trade-in cards, gift-help links, legal text and design tokens
-- [ ] Map each tab or offer group to a catalog category plus the `cyberweek` filter, and list any groups with no catalog products
-- [ ] Build the `tabs` block, with panels built from tagged sections
-- [ ] Extend `product-carousel` with filter, CTA and `offers` (grid) support, keeping the Black Friday carousels unchanged
-- [ ] Build the `link-chips` block, and a `cards-content (trade-in)` variant if needed
-- [ ] Write the sale page import script and import `/deals/cyber-week`
-- [ ] Style everything to match the source (desktop 1280px and mobile 390px) and compare section by section
-- [ ] Run the editor CSS check, eslint and stylelint on all changed files
-- [ ] Recheck the Black Friday, Xbox Nano Controller and Surface Laptop Ultra pages for regressions
-- [ ] Summarize what changed (local only), which offers were left out and anything still to do in the catalog
+- [ ] Capture the source Xbox header: links, the contents of each menu from the page code, the green bar text and link, and spacing and colours at desktop and mobile widths
+- [ ] Update the header to load the nav named in the page's `nav` metadata, falling back to `/nav`
+- [ ] Add dropdown menus to the site links (desktop panels, mobile accordions), keeping "More" working
+- [ ] Add the site name next to the logo from the brand section
+- [ ] Let the bar under the header take a colour style and leave out the close button when no label is set
+- [ ] Extend the nav importer with an output path and import `/nav-product` from the Xbox product URL
+- [ ] Set `nav: /nav-product` on the Xbox Nano Controller page and in its import script
+- [ ] Compare the new nav with the source at desktop and mobile widths, and fix any differences
+- [ ] Recheck the current nav on the Cyber Week, Black Friday, Surface Laptop Ultra and catalog product pages
+- [ ] Run lint and the editor CSS check on all changed files
+- [ ] Summarize what changed (local only) and anything left to do
 
-> Optional follow-up: point the Black Friday page's "Shop deals" link to `/deals/cyber-week` instead of microsoft.com. This is a content change, so I'll only make it if you want it.
+> **Possible follow-up:** catalog product links (`/products/...`) all use one shared product page, so they all get the same nav. To give Xbox catalog products the Xbox nav automatically, the header would have to pick the nav from the product's category. That needs extra code, so I've left it out of this plan.
 
-> Execution requires Execute mode.
+> Running this plan requires Execute mode.
