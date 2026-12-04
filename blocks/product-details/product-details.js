@@ -18,6 +18,7 @@ import {
   setJsonLd,
 } from '../../scripts/commerce.js';
 import { IMAGES_SIZES } from '../../scripts/initializers/pdp.js';
+import { loadPimSpecs, buildSpecsTable } from '../../scripts/pim.js';
 
 function formatNumericAttributeValue(value) {
   const trimmed = String(value).trim();
@@ -85,11 +86,13 @@ const NON_SPEC_ATTRIBUTES = [
 const mounted = [];
 let renderCount = 0;
 
-function readBlockSku(block) {
+function readBlockRow(block, key) {
   const row = [...block.children]
-    .find((r) => r.children[0]?.textContent.trim().toLowerCase() === 'sku');
+    .find((r) => r.children[0]?.textContent.trim().toLowerCase() === key);
   return row?.children[1]?.textContent.trim();
 }
+
+const readBlockSku = (block) => readBlockRow(block, 'sku');
 
 /**
  * Returns the product for `sku`. The PDP initializer loads the page's product once per page
@@ -144,6 +147,19 @@ function renderSpecs(product, $specs, $tab) {
   $specs.replaceChildren(table);
 }
 
+/** `specs | pim`: Tech specs from the PIM sheet (scripts/pim.js) instead of the catalog. */
+async function renderPimSpecs(product, $specs, $tab) {
+  const { rows } = await loadPimSpecs(product?.sku);
+  $tab.hidden = !rows.length;
+  if (!rows.length) {
+    $specs.replaceChildren();
+    return;
+  }
+  const table = buildSpecsTable(rows, `${product.name || product.sku} tech specs`);
+  table.className = 'product-details__specs-table product-details__specs-table--pim';
+  $specs.replaceChildren(table);
+}
+
 function decorateTabs(container) {
   const tabs = [...container.querySelectorAll('[role="tab"]')];
   const select = (tab, focus) => {
@@ -174,6 +190,95 @@ function decorateTabs(container) {
   });
 }
 
+/** Dynamic Media images take a width; other hosts are used as they are. */
+function sizedImageUrl(url, width) {
+  if (!/dynmedia|scene7/.test(url)) return url;
+  return `${url}${url.includes('?') ? '&' : '?'}wid=${width}&qlt=90`;
+}
+
+/**
+ * Store buy-box gallery (microsoft.com PDP): the drop-in shows one static image; an
+ * "Open gallery" button opens a dialog with every product image stacked in a scrolling column.
+ * gap: ProductGallery 3.3.2 has no gallery trigger outside the carousel, and its zoom overlay
+ * is a single-image carousel, not a stacked list (see migration-work/dropin-mapping.md).
+ * @param {Element} $gallery Gallery container (trigger and dialog go in its media column)
+ * @param {object} labels Placeholders
+ * @returns {{update: Function, remove: Function}}
+ */
+function buildStoreGallery($gallery, labels) {
+  const trigger = document.createElement('button');
+  trigger.type = 'button';
+  trigger.className = 'product-details__gallery-open';
+  trigger.textContent = labels.Custom?.OpenGallery || 'Open gallery';
+  trigger.hidden = true;
+
+  const dialog = document.createElement('dialog');
+  dialog.className = 'product-details__gallery-dialog';
+  dialog.setAttribute('aria-labelledby', 'product-details-gallery-title');
+  dialog.innerHTML = `
+    <div class="product-details__gallery-dialog-header">
+      <h2 id="product-details-gallery-title" class="product-details__gallery-dialog-title"></h2>
+      <p class="product-details__gallery-dialog-count"></p>
+    </div>
+    <button type="button" class="product-details__gallery-dialog-close"></button>
+    <ul class="product-details__gallery-dialog-list"></ul>`;
+  const close = dialog.querySelector('.product-details__gallery-dialog-close');
+  const closeLabel = labels.Custom?.CloseGallery || 'Close gallery window';
+  close.setAttribute('aria-label', closeLabel);
+  close.title = closeLabel;
+
+  trigger.addEventListener('click', () => dialog.showModal());
+  // gap: ProductGallery 3.3.2 opens its zoom overlay when the main image is activated, even with
+  // `zoom: false`; on the store buy box the image opens this gallery instead (capture phase on
+  // the block's own media column, so the drop-in's handler doesn't run)
+  const openFromImage = (e) => {
+    if (!e.target.closest?.('.pdp-carousel__slide img')) return;
+    if (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ') return;
+    e.preventDefault();
+    e.stopPropagation();
+    if (!trigger.hidden) dialog.showModal();
+  };
+  $gallery.addEventListener('click', openFromImage, true);
+  $gallery.addEventListener('keydown', openFromImage, true);
+  close.addEventListener('click', () => dialog.close());
+  // a click on the backdrop lands on the dialog element itself
+  dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
+  dialog.addEventListener('close', () => trigger.focus());
+
+  // beside the drop-in container, not inside it (the container owns its own markup)
+  $gallery.parentElement.append(trigger, dialog);
+
+  const update = (product) => {
+    const images = (product?.images || []).filter((img) => img?.url);
+    trigger.hidden = !images.length;
+    if (dialog.open && !images.length) dialog.close();
+    dialog.querySelector('.product-details__gallery-dialog-title').textContent = product?.name || '';
+    const count = labels.Custom?.GalleryImageCount || '{0} images';
+    dialog.querySelector('.product-details__gallery-dialog-count').textContent = count.replace('{0}', images.length);
+    dialog.querySelector('.product-details__gallery-dialog-list').replaceChildren(...images.map((img) => {
+      const li = document.createElement('li');
+      const el = document.createElement('img');
+      el.src = sizedImageUrl(img.url, 1200);
+      el.alt = img.label || product?.name || '';
+      el.loading = 'lazy';
+      el.width = 1166;
+      el.height = 656;
+      li.append(el);
+      return li;
+    }));
+  };
+  return {
+    update,
+    remove: () => {
+      if (dialog.open) dialog.close();
+      $gallery.removeEventListener('click', openFromImage, true);
+      $gallery.removeEventListener('keydown', openFromImage, true);
+      trigger.remove();
+      dialog.remove();
+    },
+  };
+}
+
 export default async function decorate(block) {
   renderCount += 1;
   const renderId = renderCount;
@@ -189,7 +294,9 @@ export default async function decorate(block) {
 
   const fragment = document.createRange().createContextualFragment(`
     <div class="product-details__wrapper">
-      <div class="product-details__gallery"></div>
+      <div class="product-details__media">
+        <div class="product-details__gallery"></div>
+      </div>
       <div class="product-details__summary">
         <div class="product-details__header"></div>
         <div class="product-details__price"></div>
@@ -233,8 +340,11 @@ export default async function decorate(block) {
   // pages with a Tech Specs block have page-level Overview (authored) / Tech Specs (PIM) tabs,
   // which replace the block's own description and catalog-spec tabs
   const hasTechSpecs = !!document.querySelector('main .tech-specs');
+  // `specs | pim`: catalog description + PIM specs, in microsoft.com folder tabs
+  const pimSpecs = readBlockRow(block, 'specs')?.toLowerCase() === 'pim';
   if (hasTechSpecs) $tabs.remove();
   else decorateTabs($tabs);
+  if (pimSpecs) $tabs.classList.add('product-details__tabs--pim');
   block.replaceChildren(fragment);
 
   if (!product) {
@@ -242,15 +352,30 @@ export default async function decorate(block) {
     return;
   }
 
-  const instances = await Promise.all([
-    pdpRendered.render(ProductGallery, {
+  // Microsoft Store product pages: one static buy-box image (270px source image in a 164px box)
+  // plus an "Open gallery" dialog; other pages keep the thumbnail carousel
+  const storeGallery = document.body.classList.contains('store-pdp');
+  const galleryConfig = storeGallery
+    ? {
+      controls: null,
+      arrows: false,
+      peak: false,
+      gap: null,
+      loop: false,
+      zoom: false,
+      imageParams: { width: 270, height: 270 },
+    }
+    : {
       controls: 'thumbnailsColumn',
       arrows: true,
       peak: false,
       gap: 'small',
       loop: false,
       imageParams: { ...IMAGES_SIZES },
-    })($gallery),
+    };
+
+  const instances = await Promise.all([
+    pdpRendered.render(ProductGallery, galleryConfig)($gallery),
     pdpRendered.render(ProductHeader, {})($header),
     pdpRendered.render(ProductPrice, {})($price),
     pdpRendered.render(ProductShortDescription, {})($shortDescription),
@@ -259,8 +384,15 @@ export default async function decorate(block) {
   ]);
   mounted.push(...instances);
 
+  if (storeGallery) {
+    const gallery = buildStoreGallery($gallery, labels);
+    const galleryData = events.on('pdp/data', (data) => gallery.update(data), { eager: true });
+    mounted.push({ remove: () => { galleryData?.off(); gallery.remove(); } });
+  }
+
   if (!hasTechSpecs) {
-    const specs = events.on('pdp/data', (data) => renderSpecs(data, $specs, $specsTab), { eager: true });
+    const render = pimSpecs ? renderPimSpecs : renderSpecs;
+    const specs = events.on('pdp/data', (data) => render(data, $specs, $specsTab), { eager: true });
     mounted.push({ remove: () => specs?.off() });
   }
 
