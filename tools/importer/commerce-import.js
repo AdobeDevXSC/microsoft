@@ -268,19 +268,30 @@ export default {
       // light Microsoft Store look (styles.css body.store-pdp); the site default is the dark Surface theme
       Template: 'store-pdp',
     };
+    // Xbox products use the Xbox product nav (/nav-product: "XBOX Gaming" links, green bar);
+    // other products keep the site nav
+    if (/\bxbox\b/i.test(meta.Title)) meta.Nav = '/nav-product';
     const ogImage = document.querySelector('meta[property="og:image"]')?.content;
 
     // Commerce block configuration (not DOM-dependent)
     const productDetails = table(document, 'Product Details', [['sku', sku]]);
     const recommendations = table(document, 'Product Recommendations', [['recid', ''], ['currentsku', sku]]);
 
+    // Overview / Tech Specs tabs (source: cmp-tabs under the buy box). The Overview panel is
+    // the authored sections below; Tech Specs is filled from the PIM sheet (/pim/products.json)
+    // by the Tech Specs block at runtime.
+    const tabLabels = [...document.querySelectorAll('.cmp-tabs__tablist [role="tab"]')]
+      .map((t) => clean(t.textContent)).filter(Boolean);
+    const [overviewLabel, specsLabel] = tabLabels.length >= 2 ? tabLabels : ['Overview', 'Tech Specs'];
+    const tabs = table(document, 'Tabs (folder)', [[overviewLabel], [specsLabel]]);
+    const tabMeta = (label) => table(document, 'Section Metadata', [['tab', label]]);
+    const techSpecs = table(document, 'Tech Specs', [['sku', sku]]);
+
     // STEP 2: clear - no DOM queries after this line
     main.innerHTML = '';
 
     // STEP 3: rebuild sections in page order
-    const sections = [
-      [hero],
-      [productDetails],
+    const overviewSections = [
       [cardsIntroHeading, cardsIntro],
       [easyWayIn],
       [carouselHeading, carousel],
@@ -290,7 +301,14 @@ export default {
       [whyHeading, whyCards, whyButton],
       [footnotes, ...legal],
     ];
-    sections.forEach((nodes, i) => {
+    const sections = [
+      [hero],
+      [productDetails],
+      [tabs],
+      ...overviewSections.map((nodes) => (nodes.some(Boolean) ? [...nodes, tabMeta(overviewLabel)] : nodes)),
+      [techSpecs, tabMeta(specsLabel)],
+    ];
+    sections.forEach((nodes) => {
       const items = nodes.filter(Boolean);
       if (!items.length) return;
       if (main.children.length) main.append(document.createElement('hr'));

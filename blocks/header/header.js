@@ -8,16 +8,22 @@
  * from the nav document; this file only adds structure, controls and behaviour.
  */
 
+import { getMetadata } from '../../scripts/aem.js';
+
 const isDesktop = window.matchMedia('(width >= 900px)');
 
+const SITE_NAV = '/nav';
+
 /**
- * Fetches the nav fragment: local preview serves it under /content, DA/EDS at the root.
+ * Fetches a nav fragment. Local preview serves it under /content, DA/EDS at the root.
+ * A missing custom nav falls back to the site nav.
+ * @param {string} path Nav document path (from the page's `nav` metadata, default /nav)
  * @returns {Promise<{doc: Element, base: string}|null>}
  */
-async function fetchNav() {
-  let resp = await fetch('/content/nav.plain.html');
-  if (!resp.ok) resp = await fetch('/nav.plain.html');
-  if (!resp.ok) return null;
+async function fetchNav(path = SITE_NAV) {
+  let resp = await fetch(`/content${path}.plain.html`);
+  if (!resp.ok) resp = await fetch(`${path}.plain.html`);
+  if (!resp.ok) return path === SITE_NAV ? null : fetchNav(SITE_NAV);
   const doc = document.createElement('div');
   doc.innerHTML = await resp.text();
   // relative media paths are relative to the fragment, not the page
@@ -265,7 +271,22 @@ function buildPromo(section) {
 const ANNOUNCEMENT_DISMISSED_KEY = 'nav-announcement-dismissed';
 
 /**
- * Announcement bar under the header: text, optional link, dismiss label (last plain paragraph).
+ * Reads the `style` row of a section-metadata table in a nav section (the fragment isn't
+ * decorated, so section metadata stays a plain table).
+ * @param {Element} section Nav section
+ * @returns {string[]} Class names
+ */
+function sectionStyles(section) {
+  const row = [...section.querySelectorAll(':scope > .section-metadata > div')]
+    .find((r) => r.children[0]?.textContent.trim().toLowerCase() === 'style');
+  return (row?.children[1]?.textContent || '').split(',')
+    .map((s) => s.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''))
+    .filter(Boolean);
+}
+
+/**
+ * Announcement bar under the header: text, optional link, dismiss label (last plain paragraph;
+ * without one the bar has no close button). A section `style` (e.g. green) sets the colour.
  * Dismissing hides it for the rest of the browser session.
  * @param {Element} section Announcement section of the nav fragment
  * @returns {Element|null}
@@ -287,6 +308,7 @@ function buildAnnouncement(section) {
     message.append(' ', a);
   }
   const bar = el('div', { class: 'nav-announcement', role: 'region', 'aria-label': 'Announcement' }, message);
+  bar.classList.add(...sectionStyles(section));
   if (dismissPara) {
     const close = el('button', {
       type: 'button', class: 'nav-announcement-close', 'aria-label': dismissPara.textContent.trim(), title: dismissPara.textContent.trim(),
@@ -390,7 +412,12 @@ function fitOverflow(nav) {
  * @param {Element} block The header block element
  */
 export default async function decorate(block) {
-  const fragment = await fetchNav();
+  // product pages can name their own nav (e.g. `nav: /nav-product`)
+  const navMeta = getMetadata('nav');
+  const navPath = navMeta
+    ? new URL(navMeta, window.location).pathname.replace(/(\.plain)?\.html$/, '')
+    : SITE_NAV;
+  const fragment = await fetchNav(navPath);
   block.textContent = '';
   if (!fragment) return;
   const all = [...fragment.doc.children].filter((c) => c.tagName === 'DIV');
