@@ -51,7 +51,8 @@
   /* layout */
   --content-max-width: 1146px;
   --section-padding: 48px;
-  --nav-height: 88px;
+  --nav-height: 54px;
+  --announcement-height: 88px;
   --section-nav-height: 44px;
 
   /* space taken by sticky bars when jumping to an anchor (the header itself scrolls away) */
@@ -102,13 +103,51 @@ body.appear {
   display: block;
 }
 
+/* the header loads lazily; reserve its full height up front so the page doesn't shift when it
+   arrives: the one/two/three-line /nav announcement, and on PDPs the /nav-product site-name row
+   (mobile) and its green announcement */
+:root:has(meta[name="nav"][content$="/nav-product"]) {
+  --nav-height: 88px;
+  --announcement-height: 104px;
+}
+
+@media (width >= 480px) {
+  :root:has(meta[name="nav"][content$="/nav-product"]) {
+    --announcement-height: 80px;
+  }
+}
+
+@media (width >= 600px) {
+  :root {
+    --announcement-height: 64px;
+  }
+}
+
+@media (width >= 900px) {
+  :root:has(meta[name="nav"][content$="/nav-product"]) {
+    --nav-height: 54px;
+    --announcement-height: 58px;
+  }
+}
+
+@media (width >= 1024px) {
+  :root {
+    --announcement-height: 40px;
+  }
+}
+
 header {
-  height: var(--nav-height);
+  height: calc(var(--nav-height) + var(--announcement-height));
 
   /* solid white like the Microsoft Store header, also on the dark Surface pages */
   background-color: #fff;
   color: #262626;
   font-family: "Segoe UI", segoeui, "Helvetica Neue", helvetica, arial, sans-serif;
+}
+
+/* the nav came without an announcement: give back the reserved space */
+header:has(.header[data-block-status="loaded"]):not(:has(.nav-announcement)) {
+  height: var(--nav-height);
 }
 
 header .header,
