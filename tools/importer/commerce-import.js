@@ -285,7 +285,8 @@ export default {
     const [overviewLabel, specsLabel] = tabLabels.length >= 2 ? tabLabels : ['Overview', 'Tech Specs'];
     const tabs = table(document, 'Tabs (folder)', [[overviewLabel], [specsLabel]]);
     const tabMeta = (label) => table(document, 'Section Metadata', [['tab', label]]);
-    const techSpecs = table(document, 'Tech Specs', [['sku', sku]]);
+    // no sku row: the block takes the SKU from the Product Details block on the page
+    const techSpecs = table(document, 'Tech Specs', []);
 
     // STEP 2: clear - no DOM queries after this line
     main.innerHTML = '';
