@@ -11,8 +11,12 @@
  *
  * ARIA tabs pattern (roving tabindex, arrow/Home/End keys). The URL hash (`#surface-deals`)
  * selects a tab on load and when a link to it is followed.
+ *
+ * On store product pages (store-pdp) the folder variant's section is a sticky bar with the
+ * product summary (scripts/store-sticky-tabs.js), as on microsoft.com.
  */
 import { toClassName } from '../../scripts/aem.js';
+import initStickyTabs from '../../scripts/store-sticky-tabs.js';
 
 let instance = 0;
 
@@ -62,9 +66,11 @@ export default function decorate(block) {
     if (focus) tabs[index].focus();
   };
 
+  let sticky = null;
   tabs.forEach((tab, i) => {
     tab.addEventListener('click', () => {
       select(i);
+      sticky?.scrollToStart();
       window.history.replaceState(null, '', `#${tab.id}`);
     });
   });
@@ -95,4 +101,11 @@ export default function decorate(block) {
   const bold = labels.findIndex((l) => l.bold);
   select(hashed >= 0 ? hashed : Math.max(bold, 0));
   block.replaceChildren(tablist);
+
+  // store product pages: folder tabs stick to the top with the product summary (microsoft.com)
+  const section = block.closest('.section');
+  if (block.classList.contains('folder') && document.body.classList.contains('store-pdp')
+    && section && main.querySelector('.product-details')) {
+    sticky = initStickyTabs({ sticky: section, host: block });
+  }
 }

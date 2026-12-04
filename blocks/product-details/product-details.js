@@ -19,6 +19,7 @@ import {
 } from '../../scripts/commerce.js';
 import { IMAGES_SIZES } from '../../scripts/initializers/pdp.js';
 import { loadPimSpecs, buildSpecsTable } from '../../scripts/pim.js';
+import initStickyTabs from '../../scripts/store-sticky-tabs.js';
 
 function formatNumericAttributeValue(value) {
   const trimmed = String(value).trim();
@@ -160,7 +161,7 @@ async function renderPimSpecs(product, $specs, $tab) {
   $specs.replaceChildren(table);
 }
 
-function decorateTabs(container) {
+function decorateTabs(container, onSelect) {
   const tabs = [...container.querySelectorAll('[role="tab"]')];
   const select = (tab, focus) => {
     tabs.forEach((t) => {
@@ -173,7 +174,10 @@ function decorateTabs(container) {
   };
 
   tabs.forEach((tab) => {
-    tab.addEventListener('click', () => select(tab));
+    tab.addEventListener('click', () => {
+      select(tab);
+      onSelect?.();
+    });
     tab.addEventListener('keydown', (e) => {
       const visible = tabs.filter((t) => !t.hidden);
       const i = visible.indexOf(tab);
@@ -344,10 +348,21 @@ export default async function decorate(block) {
   const hasTechSpecs = !!document.querySelector('main .tech-specs');
   // `specs | pim`: catalog description + PIM specs, in microsoft.com folder tabs
   const pimSpecs = readBlockRow(block, 'specs')?.toLowerCase() === 'pim';
+  // store product pages: the tab list sticks to the top with the product summary
+  // (microsoft.com sticky tab bar, scripts/store-sticky-tabs.js)
+  let sticky = null;
   if (hasTechSpecs) $tabs.remove();
-  else decorateTabs($tabs);
+  else decorateTabs($tabs, () => sticky?.scrollToStart());
   if (pimSpecs) $tabs.classList.add('product-details__tabs--pim');
   block.replaceChildren(fragment);
+  if (!hasTechSpecs && document.body.classList.contains('store-pdp')) {
+    const $tablist = $tabs.querySelector('.product-details__tablist');
+    const $bar = document.createElement('div');
+    $bar.className = 'product-details__sticky';
+    $tablist.before($bar);
+    $bar.append($tablist);
+    sticky = initStickyTabs({ sticky: $bar, host: $bar, productBlock: block });
+  }
 
   if (!product) {
     $tabs.hidden = true;

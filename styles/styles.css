@@ -676,6 +676,90 @@ body:is(.store-pdp, .store-deals) main > .section > .default-content-wrapper:fir
   }
 }
 
+/* sticky tab bar (source PDP .stickyRoot, scripts/store-sticky-tabs.js): white, full width,
+   sticks at -1px; an 80px row above the tabs shows the product name (h3 size, 600), price
+   (16px/600) and buy button once stuck (name hidden below 600px) */
+body.store-pdp main .store-sticky {
+  position: sticky;
+  top: -1px;
+  z-index: 20;
+  background-color: #fff;
+  box-shadow: 0 0 0 100vmax #fff;
+  clip-path: inset(0 -100vmax);
+}
+
+body.store-pdp main > .section.store-sticky {
+  padding: 0;
+}
+
+body.store-pdp main .store-sticky-summary {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  box-sizing: border-box;
+  height: 80px;
+  padding-top: 16px;
+  color: #000;
+}
+
+body.store-pdp main .store-sticky:not(.is-stuck) .store-sticky-summary {
+  visibility: hidden;
+}
+
+body.store-pdp main .store-sticky-title {
+  display: none;
+  overflow: hidden;
+  margin: 0;
+  font-size: var(--store-h3-size);
+  font-weight: 600;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+body.store-pdp main .store-sticky-buy {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 12px;
+}
+
+body.store-pdp main .store-sticky-price {
+  display: flex;
+  gap: 8px;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+}
+
+body.store-pdp main .store-sticky-price * {
+  margin: 0;
+  font: inherit;
+}
+
+/* sale price, then the struck-out regular price */
+body.store-pdp main .store-sticky-price > * {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+body.store-pdp main .store-sticky-cta {
+  margin: 0;
+}
+
+body.store-pdp main .store-sticky-cta a.button:any-link {
+  margin: 0;
+}
+
+@media (width >= 600px) {
+  body.store-pdp main .store-sticky-title {
+    display: block;
+  }
+}
+
 /* heading + "See all" above the recommendations (left aligned, like the source) */
 body:is(.store-pdp, .store-deals) main .product-recommendations-container > .default-content-wrapper:first-child h2 {
   margin: 0 0 8px;
