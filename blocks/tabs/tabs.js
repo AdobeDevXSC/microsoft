@@ -8,6 +8,8 @@
  *     otherwise the first tab is selected)
  *   - each panel is a later section whose Section Metadata has `tab | <label>`; several
  *     sections may share a label and form one panel
+ *   - translated pages: if a label has no matching section, unmatched sections are paired with
+ *     unmatched labels in order, so labels can be translated while section `tab` values stay put
  *
  * ARIA tabs pattern (roving tabindex, arrow/Home/End keys). The URL hash (`#surface-deals`)
  * selects a tab on load and when a link to it is followed.
@@ -32,10 +34,17 @@ export default function decorate(block) {
   tablist.className = 'tabs-list';
   tablist.setAttribute('role', 'tablist');
 
+  // translation can change the labels but not the section `tab` values (or the reverse), so
+  // labels without a matching section take the unmatched section values in order
+  const ids = labels.map((l) => toClassName(l.text));
+  const values = [...new Set(sections.map((s) => toClassName(s.dataset.tab)))];
+  const spare = values.filter((v) => !ids.includes(v));
+  const keys = ids.map((id) => (values.includes(id) ? id : spare.shift()));
+
   const tabs = [];
   const panels = [];
   labels.forEach((label, i) => {
-    const id = toClassName(label.text);
+    const id = ids[i];
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'tabs-tab';
@@ -46,7 +55,7 @@ export default function decorate(block) {
     tablist.append(button);
     tabs.push(button);
 
-    const own = sections.filter((s) => toClassName(s.dataset.tab) === id);
+    const own = sections.filter((s) => toClassName(s.dataset.tab) === keys[i]);
     own.forEach((s, j) => {
       s.classList.add('tabs-panel');
       s.setAttribute('role', 'tabpanel');
