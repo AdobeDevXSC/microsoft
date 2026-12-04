@@ -20,6 +20,19 @@
         "view-id": "3236ec4c-add4-4f02-a5ef-090010100d62",
         "locale": "en-US"
       }
+    },
+    "/es-mx/": {
+      "headers": {
+        "cs": {
+          "ac-price-book-id": "mx",
+          "ac-source-locale": "es-MX"
+        }
+      },
+      "analytics": {
+        "base-currency-code": "MXN",
+        "store-view-currency-code": "MXN",
+        "locale": "es-MX"
+      }
     }
   }
 }

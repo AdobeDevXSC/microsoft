@@ -13,10 +13,9 @@
  * the block hides itself if none load.
  */
 import { loadCSS } from '../../scripts/aem.js';
-import { CS_FETCH_GRAPHQL, getProductLink } from '../../scripts/commerce.js';
+import { CS_FETCH_GRAPHQL, getProductLink, label } from '../../scripts/commerce.js';
 
 const LAYOUT_VARIANTS = ['benefits', 'trade-in'];
-const CTA_LABEL = 'Shop now';
 
 const QUERY = `query CARDS_COMMERCE($skus: [String]) {
   products(skus: $skus) {
@@ -104,13 +103,13 @@ function renderCard(product) {
   if (final) {
     const price = document.createElement('p');
     price.className = 'cards-commerce-price';
-    const prefix = attrs.configuration_options ? 'From ' : '';
+    const prefix = attrs.configuration_options ? label('FromPrefix', 'From ') : '';
     const onSale = regular && regular.value - final.value >= 0.01;
     if (attrs.deal_description || onSale) {
       const deal = document.createElement('span');
       deal.className = 'cards-commerce-deal';
       deal.textContent = attrs.deal_description
-        || `Save up to ${formatPrice({ value: regular.value - final.value, currency: final.currency })}`;
+        || label('SaveUpTo', 'Save up to {0}', formatPrice({ value: regular.value - final.value, currency: final.currency }));
       price.append(deal, document.createElement('br'));
     }
     const now = document.createElement('strong');
@@ -121,7 +120,7 @@ function renderCard(product) {
       was.textContent = formatPrice(regular);
       const sr = document.createElement('span');
       sr.className = 'cards-commerce-sr';
-      sr.textContent = `, originally ${formatPrice(regular)}`;
+      sr.textContent = label('OriginallySuffix', ', originally {0}', formatPrice(regular));
       price.append(' ', was, sr);
       was.setAttribute('aria-hidden', 'true');
     }
@@ -133,8 +132,9 @@ function renderCard(product) {
   const button = document.createElement('a');
   button.className = 'button primary';
   button.href = getProductLink(product.urlKey, product.sku);
-  button.textContent = CTA_LABEL;
-  button.setAttribute('aria-label', `${CTA_LABEL}: ${product.name}`);
+  const cta = label('ShopNow', 'Shop now');
+  button.textContent = cta;
+  button.setAttribute('aria-label', `${cta}: ${product.name}`);
   action.append(button);
   body.append(action);
 

@@ -2,12 +2,14 @@
  * PIM (fake product information sheet) helpers, shared by the Tech Specs and Product Details
  * blocks.
  *
- * The sheet (/pim/products.json) is a multi-sheet JSON:
+ * The sheet (/pim/products.json, or /{locale}/pim/products.json under a locale folder such as
+ * /es-mx/) is a multi-sheet JSON:
  *   - `products`: one row per product, keyed by `sku`, one column per attribute code
  *   - `attributes`: `code`, `label`, `dataType`, `visibleIn` (`;`-separated surfaces)
  */
 
-export const DEFAULT_PIM_SOURCE = '/pim/products.json';
+const LOCALE = window.location.pathname.match(/^\/[a-z]{2}-[a-z]{2}(?=\/)/)?.[0] || '';
+export const DEFAULT_PIM_SOURCE = `${LOCALE}/pim/products.json`;
 const SURFACE = 'PRODUCT_DETAIL';
 // catalog classification, not specs: left out unless listed explicitly
 const NOT_SPECS = ['brand', 'product_family', 'product_type'];

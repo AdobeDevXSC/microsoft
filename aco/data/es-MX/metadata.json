@@ -1,0 +1,507 @@
+[
+  {
+    "code": "sku",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "SKU",
+    "dataType": "TEXT",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_LISTING",
+      "SEARCH_RESULTS",
+      "PRODUCT_COMPARE"
+    ],
+    "filterable": false,
+    "sortable": false,
+    "searchable": true,
+    "searchWeight": 1,
+    "searchTypes": [
+      "AUTOCOMPLETE"
+    ]
+  },
+  {
+    "code": "name",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Nombre",
+    "dataType": "TEXT",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_LISTING",
+      "SEARCH_RESULTS",
+      "PRODUCT_COMPARE"
+    ],
+    "filterable": false,
+    "sortable": true,
+    "searchable": true,
+    "searchWeight": 5,
+    "searchTypes": [
+      "AUTOCOMPLETE"
+    ]
+  },
+  {
+    "code": "description",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Descripción",
+    "dataType": "TEXT",
+    "visibleIn": [
+      "PRODUCT_DETAIL"
+    ],
+    "filterable": false,
+    "sortable": false,
+    "searchable": false,
+    "searchWeight": 1,
+    "searchTypes": [
+      "AUTOCOMPLETE"
+    ]
+  },
+  {
+    "code": "shortDescription",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Descripción breve",
+    "dataType": "TEXT",
+    "visibleIn": [
+      "PRODUCT_DETAIL"
+    ],
+    "filterable": false,
+    "sortable": false,
+    "searchable": true,
+    "searchWeight": 1,
+    "searchTypes": [
+      "AUTOCOMPLETE"
+    ]
+  },
+  {
+    "code": "brand",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Marca",
+    "dataType": "TEXT",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_LISTING",
+      "SEARCH_RESULTS",
+      "PRODUCT_COMPARE"
+    ],
+    "filterable": true,
+    "sortable": false,
+    "searchable": true,
+    "searchWeight": 3,
+    "searchTypes": [
+      "AUTOCOMPLETE"
+    ]
+  },
+  {
+    "code": "product_family",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Familia de productos",
+    "dataType": "TEXT",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_LISTING",
+      "SEARCH_RESULTS",
+      "PRODUCT_COMPARE"
+    ],
+    "filterable": true,
+    "sortable": false,
+    "searchable": true,
+    "searchWeight": 2,
+    "searchTypes": [
+      "AUTOCOMPLETE"
+    ]
+  },
+  {
+    "code": "product_type",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Tipo de producto",
+    "dataType": "TEXT",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_LISTING",
+      "SEARCH_RESULTS",
+      "PRODUCT_COMPARE"
+    ],
+    "filterable": true,
+    "sortable": false,
+    "searchable": true,
+    "searchWeight": 2,
+    "searchTypes": [
+      "AUTOCOMPLETE"
+    ]
+  },
+  {
+    "code": "badge",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Distintivo",
+    "dataType": "TEXT",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_LISTING",
+      "SEARCH_RESULTS"
+    ],
+    "filterable": false,
+    "sortable": false,
+    "searchable": false,
+    "searchWeight": 1,
+    "searchTypes": []
+  },
+  {
+    "code": "connectivity",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Conectividad",
+    "dataType": "TEXT",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_COMPARE"
+    ],
+    "filterable": false,
+    "sortable": false,
+    "searchable": false,
+    "searchWeight": 1,
+    "searchTypes": [
+      "AUTOCOMPLETE"
+    ]
+  },
+  {
+    "code": "compatible_with",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Compatible con",
+    "dataType": "TEXT",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_COMPARE"
+    ],
+    "filterable": true,
+    "sortable": false,
+    "searchable": true,
+    "searchWeight": 2,
+    "searchTypes": [
+      "AUTOCOMPLETE"
+    ]
+  },
+  {
+    "code": "includes",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Incluye",
+    "dataType": "TEXT",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_COMPARE"
+    ],
+    "filterable": false,
+    "sortable": false,
+    "searchable": false,
+    "searchWeight": 1,
+    "searchTypes": []
+  },
+  {
+    "code": "battery",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Batería",
+    "dataType": "TEXT",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_COMPARE"
+    ],
+    "filterable": false,
+    "sortable": false,
+    "searchable": false,
+    "searchWeight": 1,
+    "searchTypes": []
+  },
+  {
+    "code": "battery_life_hours",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Duración de la batería (horas)",
+    "dataType": "DECIMAL",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_COMPARE"
+    ],
+    "filterable": true,
+    "sortable": true,
+    "searchable": false,
+    "searchWeight": 1,
+    "searchTypes": []
+  },
+  {
+    "code": "dimensions",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Dimensiones",
+    "dataType": "TEXT",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_COMPARE"
+    ],
+    "filterable": false,
+    "sortable": false,
+    "searchable": false,
+    "searchWeight": 1,
+    "searchTypes": []
+  },
+  {
+    "code": "weight_g",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Peso (g)",
+    "dataType": "DECIMAL",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_COMPARE"
+    ],
+    "filterable": false,
+    "sortable": true,
+    "searchable": false,
+    "searchWeight": 1,
+    "searchTypes": []
+  },
+  {
+    "code": "additional_features",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Características adicionales",
+    "dataType": "TEXT",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_COMPARE"
+    ],
+    "filterable": false,
+    "sortable": false,
+    "searchable": false,
+    "searchWeight": 1,
+    "searchTypes": []
+  },
+  {
+    "code": "black_friday_deal",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Oferta de Black Friday",
+    "dataType": "BOOLEAN",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_LISTING",
+      "SEARCH_RESULTS"
+    ],
+    "filterable": true,
+    "sortable": false,
+    "searchable": false,
+    "searchWeight": 1,
+    "searchTypes": []
+  },
+  {
+    "code": "cyberweek",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Cyber Week",
+    "dataType": "BOOLEAN",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_LISTING",
+      "SEARCH_RESULTS"
+    ],
+    "filterable": true,
+    "sortable": false,
+    "searchable": false,
+    "searchWeight": 1,
+    "searchTypes": []
+  },
+  {
+    "code": "featured_deal",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Oferta destacada",
+    "dataType": "BOOLEAN",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_LISTING",
+      "SEARCH_RESULTS"
+    ],
+    "filterable": true,
+    "sortable": false,
+    "searchable": false,
+    "searchWeight": 1,
+    "searchTypes": []
+  },
+  {
+    "code": "deal_description",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Oferta",
+    "dataType": "TEXT",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_LISTING",
+      "SEARCH_RESULTS"
+    ],
+    "filterable": false,
+    "sortable": false,
+    "searchable": false,
+    "searchWeight": 1,
+    "searchTypes": []
+  },
+  {
+    "code": "processor",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Procesador",
+    "dataType": "TEXT",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_LISTING",
+      "SEARCH_RESULTS",
+      "PRODUCT_COMPARE"
+    ],
+    "filterable": true,
+    "sortable": false,
+    "searchable": true,
+    "searchWeight": 1,
+    "searchTypes": [
+      "AUTOCOMPLETE"
+    ]
+  },
+  {
+    "code": "memory",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Memoria",
+    "dataType": "TEXT",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_LISTING",
+      "SEARCH_RESULTS",
+      "PRODUCT_COMPARE"
+    ],
+    "filterable": true,
+    "sortable": false,
+    "searchable": false,
+    "searchWeight": 1,
+    "searchTypes": []
+  },
+  {
+    "code": "storage",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Almacenamiento",
+    "dataType": "TEXT",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_LISTING",
+      "SEARCH_RESULTS",
+      "PRODUCT_COMPARE"
+    ],
+    "filterable": true,
+    "sortable": false,
+    "searchable": false,
+    "searchWeight": 1,
+    "searchTypes": []
+  },
+  {
+    "code": "color",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Color",
+    "dataType": "TEXT",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_LISTING",
+      "SEARCH_RESULTS",
+      "PRODUCT_COMPARE"
+    ],
+    "filterable": true,
+    "sortable": false,
+    "searchable": true,
+    "searchWeight": 1,
+    "searchTypes": [
+      "AUTOCOMPLETE"
+    ]
+  },
+  {
+    "code": "display_size",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Tamaño de pantalla",
+    "dataType": "TEXT",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_LISTING",
+      "SEARCH_RESULTS",
+      "PRODUCT_COMPARE"
+    ],
+    "filterable": true,
+    "sortable": false,
+    "searchable": false,
+    "searchWeight": 1,
+    "searchTypes": []
+  },
+  {
+    "code": "configuration_options",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Opciones de configuración",
+    "dataType": "TEXT",
+    "visibleIn": [
+      "PRODUCT_DETAIL"
+    ],
+    "filterable": false,
+    "sortable": false,
+    "searchable": false,
+    "searchWeight": 1,
+    "searchTypes": []
+  },
+  {
+    "code": "price",
+    "source": {
+      "locale": "es-MX"
+    },
+    "label": "Precio",
+    "dataType": "DECIMAL",
+    "visibleIn": [
+      "PRODUCT_DETAIL",
+      "PRODUCT_LISTING",
+      "SEARCH_RESULTS",
+      "PRODUCT_COMPARE"
+    ],
+    "filterable": true,
+    "sortable": true,
+    "searchable": false,
+    "searchWeight": 1,
+    "searchTypes": []
+  }
+]

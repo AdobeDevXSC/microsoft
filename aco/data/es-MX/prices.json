@@ -1,0 +1,214 @@
+[
+  {
+    "sku": "xbox-nano-controller",
+    "priceBookId": "mx",
+    "regular": 1199
+  },
+  {
+    "sku": "surface-pro-13-inch-12th-edition",
+    "priceBookId": "mx",
+    "regular": 34299,
+    "discounts": [
+      {
+        "code": "cyber_week_2026",
+        "price": 22899
+      }
+    ]
+  },
+  {
+    "sku": "surface-laptop-13-8-inch-8th-edition",
+    "priceBookId": "mx",
+    "regular": 38899,
+    "discounts": [
+      {
+        "code": "cyber_week_2026",
+        "price": 27399
+      }
+    ]
+  },
+  {
+    "sku": "surface-laptop-15-inch-8th-edition",
+    "priceBookId": "mx",
+    "regular": 38899,
+    "discounts": [
+      {
+        "code": "cyber_week_2026",
+        "price": 31999
+      }
+    ]
+  },
+  {
+    "sku": "surface-laptop-ultra",
+    "priceBookId": "mx",
+    "regular": 59399
+  },
+  {
+    "sku": "surface-laptop-for-business-7th-edition-intel",
+    "priceBookId": "mx",
+    "regular": 42299,
+    "discounts": [
+      {
+        "code": "cyber_week_2026",
+        "price": 31699
+      }
+    ]
+  },
+  {
+    "sku": "surface-pro-for-business-11th-edition-snapdragon",
+    "priceBookId": "mx",
+    "regular": 31899
+  },
+  {
+    "sku": "surface-pro-12-inch-1st-edition",
+    "priceBookId": "mx",
+    "regular": 19499,
+    "discounts": [
+      {
+        "code": "cyber_week_2026",
+        "price": 17199
+      }
+    ]
+  },
+  {
+    "sku": "surface-laptop-13-inch-1st-edition",
+    "priceBookId": "mx",
+    "regular": 21699,
+    "discounts": [
+      {
+        "code": "black_friday_2026",
+        "price": 19499
+      }
+    ]
+  },
+  {
+    "sku": "surface-pro-12-inch-2nd-edition",
+    "priceBookId": "mx",
+    "regular": 26299
+  },
+  {
+    "sku": "xbox-wireless-controller",
+    "priceBookId": "mx",
+    "regular": 1499,
+    "discounts": [
+      {
+        "code": "black_friday_2026",
+        "price": 1199
+      }
+    ]
+  },
+  {
+    "sku": "xbox-wireless-controller-breaker-special-edition",
+    "priceBookId": "mx",
+    "regular": 1899,
+    "discounts": [
+      {
+        "code": "black_friday_2026",
+        "price": 1399
+      }
+    ]
+  },
+  {
+    "sku": "xbox-elite-wireless-controller-series-2-core",
+    "priceBookId": "mx",
+    "regular": 3499,
+    "discounts": [
+      {
+        "code": "black_friday_2026",
+        "price": 2599
+      }
+    ]
+  },
+  {
+    "sku": "xbox-elite-wireless-controller-series-2",
+    "priceBookId": "mx",
+    "regular": 4599,
+    "discounts": [
+      {
+        "code": "black_friday_2026",
+        "price": 3899
+      }
+    ]
+  },
+  {
+    "sku": "xbox-wireless-controller-plus-usb-c-cable",
+    "priceBookId": "mx",
+    "regular": 1499,
+    "discounts": [
+      {
+        "code": "black_friday_2026",
+        "price": 1199
+      }
+    ]
+  },
+  {
+    "sku": "xbox-wireless-controller-daystrike-camo-special-edition",
+    "priceBookId": "mx",
+    "regular": 1599,
+    "discounts": [
+      {
+        "code": "black_friday_2026",
+        "price": 1199
+      }
+    ]
+  },
+  {
+    "sku": "xbox-wireless-controller-arctic-camo-special-edition",
+    "priceBookId": "mx",
+    "regular": 1599,
+    "discounts": [
+      {
+        "code": "black_friday_2026",
+        "price": 1199
+      }
+    ]
+  },
+  {
+    "sku": "surface-laptop-13-8-inch-7th-edition",
+    "priceBookId": "mx",
+    "regular": 31999,
+    "discounts": [
+      {
+        "code": "cyber_week_2026",
+        "price": 23999
+      }
+    ]
+  },
+  {
+    "sku": "surface-pro-13-inch-11th-edition",
+    "priceBookId": "mx",
+    "regular": 29699
+  },
+  {
+    "sku": "surface-laptop-15-inch-7th-edition",
+    "priceBookId": "mx",
+    "regular": 36599,
+    "discounts": [
+      {
+        "code": "cyber_week_2026",
+        "price": 25199
+      }
+    ]
+  },
+  {
+    "sku": "surface-pro-for-business-13-inch-12th-edition-intel",
+    "priceBookId": "mx",
+    "regular": 52599,
+    "discounts": [
+      {
+        "code": "cyber_week_2026",
+        "price": 49899
+      }
+    ]
+  },
+  {
+    "sku": "xbox-wireless-controller-forza-horizon-6-limited-edition",
+    "priceBookId": "mx",
+    "regular": 2099,
+    "discounts": [
+      {
+        "code": "cyber_week_2026",
+        "price": 1799
+      }
+    ]
+  }
+]

@@ -9,6 +9,9 @@ const dirname = path.dirname(fileURLToPath(import.meta.url));
 
 export const BATCH_SIZE = 100;
 
+// One folder per source locale under ./data; the base (en-US) locale goes first.
+export const DATASETS = ['en-US', 'es-MX'];
+
 export const createAcoClient = () => {
   config({ path: path.join(dirname, '.env') });
 

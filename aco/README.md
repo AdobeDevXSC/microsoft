@@ -8,13 +8,32 @@ This folder is excluded from the EDS site via `.hlxignore`.
 
 ## Data
 
+One folder per source locale: `data/en-US/` (US store, base) and `data/es-MX/` (Mexico). Each has:
+
 | File | Contents |
 |---|---|
-| `data/metadata.json` | Product attribute definitions (must exist before products reference them) |
-| `data/categories.json` | Category tree: `xbox/accessories/controllers`, `surface/{laptops,2-in-1,business}`, `deals/black-friday` |
-| `data/products.json` | Products |
-| `data/pricebooks.json` | Price books (`main`, USD) |
-| `data/prices.json` | Prices per SKU per price book; sale prices are `discounts` (`price` is the final sale price, despite the SDK docs saying "amount off") |
+| `metadata.json` | Product attribute definitions (must exist before products reference them) |
+| `categories.json` | Category tree: `xbox/accessories/controllers`, `surface/{laptops,2-in-1,business}`, `deals/black-friday` |
+| `products.json` | Products |
+| `pricebooks.json` | Price books: `main` (USD) in `en-US/`, `mx` (MXN) in `es-MX/` |
+| `prices.json` | Prices per SKU per price book; sale prices are `discounts` (`price` is the final sale price, despite the SDK docs saying "amount off") |
+
+The storefront picks the locale and price book with the `ac-source-locale` and `ac-price-book-id`
+headers (`config.json` in the site root, overridden for `/es-mx/`). The same catalog view serves both.
+
+### Mexico (es-MX)
+
+Microsoft doesn't sell these devices online in Mexico (there are no `microsoft.com/es-mx` product
+pages), so the Mexico data is derived from the US data:
+
+- **Text:** names, descriptions, meta tags, image alt text, attribute values, attribute labels and
+  category names are translated to Mexican Spanish. Controller copy follows xbox.com/es-MX.
+- **Prices:** USD × 19.68 (USD→MXN on 2026-12-04) × 1.16 (16% IVA, since Mexican prices include
+  tax), rounded up to end in 99, e.g. $64.99 → $1,499. `deal_description` amounts are recalculated
+  in MXN.
+- **Buy links:** each product has a `buy-url` external ID pointing to the retailer finder
+  (xbox.com/es-MX/where-to-buy for XBOX, microsoft.com/es-mx/surface/worldwide for Surface),
+  which the storefront uses instead of a Microsoft Store product page.
 
 ### Black Friday deals
 
@@ -59,7 +78,7 @@ Requires Node.js 20.14+.
 cd aco
 npm install
 npm run ingest   # create metadata, categories, products, price books, prices
-npm run reset    # delete only the entities defined in data/
+npm run reset    # delete only the entities defined in data/ (all locales)
 ```
 
 Ingestion is asynchronous: a `200` response with `acceptedCount` means the items were queued.
