@@ -1073,7 +1073,8 @@ header nav:not(:has(.nav-discover))::before {
   display: none;
 }
 
-header:not(:has(.nav-discover)) {
+/* only once the nav is built: while header.css loads ahead of it, auto would collapse the header */
+header:has(.header[data-block-status="loaded"]):not(:has(.nav-discover)) {
   height: auto;
 }
 
