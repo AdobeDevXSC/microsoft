@@ -14,6 +14,8 @@ import { getMetadata } from './aem.js';
 export const CS_FETCH_GRAPHQL = new FetchGraphQL();
 
 const MS_STORE_PRODUCT_ID_ORIGIN = 'microsoft-store-product-id';
+// a direct buy link (e.g. a retailer finder in markets without an online Microsoft Store)
+const BUY_URL_ORIGIN = 'buy-url';
 
 function sanitizeName(name) {
   return name
@@ -127,6 +129,18 @@ export function rootLink(link) {
 }
 
 /**
+ * Reads a `Custom.{key}` label from the loaded placeholders, replacing `{0}`, `{1}` ... with args.
+ * @param {string} key Label key, e.g. `ShopNow`
+ * @param {string} fallback English default
+ * @param {...string} args Values for `{n}` tokens
+ * @returns {string} The label
+ */
+export function label(key, fallback, ...args) {
+  const text = window.placeholders?.merged?.Custom?.[key] || fallback;
+  return text.replace(/\{(\d+)\}/g, (m, i) => args[i] ?? m);
+}
+
+/**
  * Fetches an optional `placeholders/*.json` sheet and merges it into the global labels.
  * Missing sheets resolve to the drop-ins' built-in English labels.
  * @param {string} [path] Placeholder sheet path, e.g. `placeholders/pdp.json`
@@ -137,7 +151,8 @@ export async function fetchPlaceholders(path) {
   const { placeholders } = window;
   if (!path) return placeholders.merged;
   if (!placeholders.pending[path]) {
-    placeholders.pending[path] = fetch(`/${path}?sheet=data`)
+    // locale folders (e.g. /es-mx/) have their own placeholder sheets
+    placeholders.pending[path] = fetch(`${rootLink(`/${path}`)}?sheet=data`)
       .then((resp) => (resp.ok ? resp.json() : { data: [] }))
       .catch(() => ({ data: [] }))
       .then(({ data = [] }) => {
@@ -192,7 +207,8 @@ export function getOptionsUIDsFromUrl() {
 }
 
 /**
- * Builds the Microsoft Store product URL from the product's external IDs.
+ * Builds the buy URL from the product's external IDs: a `buy-url` link when the locale has one,
+ * otherwise the Microsoft Store product page.
  * @param {string} sku The product SKU
  * @returns {Promise<string|undefined>} e.g. `https://www.microsoft.com/en-us/d/{urlKey}/{productId}`
  */
@@ -204,6 +220,8 @@ export async function getMicrosoftStoreUrl(sku) {
       }
     `, { method: 'GET', variables: { skus: [sku] } });
     const product = data?.products?.[0];
+    const buyUrl = product?.externalIds?.find((e) => e.origin === BUY_URL_ORIGIN)?.id;
+    if (buyUrl) return buyUrl;
     const id = product?.externalIds?.find((e) => e.origin === MS_STORE_PRODUCT_ID_ORIGIN)?.id;
     if (!id || !product.urlKey) return undefined;
     const locale = (getHeaders('cs')['ac-source-locale'] || 'en-US').toLowerCase();

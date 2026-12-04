@@ -1,0 +1,92 @@
+[
+  {
+    "name": "XBOX",
+    "slug": "xbox",
+    "source": {
+      "locale": "es-MX"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "XBOX - Accesorios",
+    "slug": "xbox/accessories",
+    "source": {
+      "locale": "es-MX"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "XBOX - Accesorios - Controles",
+    "slug": "xbox/accessories/controllers",
+    "source": {
+      "locale": "es-MX"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Surface",
+    "slug": "surface",
+    "source": {
+      "locale": "es-MX"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Surface - Laptops",
+    "slug": "surface/laptops",
+    "source": {
+      "locale": "es-MX"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Surface - 2 en 1",
+    "slug": "surface/2-in-1",
+    "source": {
+      "locale": "es-MX"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Surface - Empresas",
+    "slug": "surface/business",
+    "source": {
+      "locale": "es-MX"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Ofertas",
+    "slug": "deals",
+    "source": {
+      "locale": "es-MX"
+    },
+    "families": [
+      "menu"
+    ]
+  },
+  {
+    "name": "Ofertas - Black Friday",
+    "slug": "deals/black-friday",
+    "source": {
+      "locale": "es-MX"
+    },
+    "families": [
+      "menu"
+    ]
+  }
+]

@@ -1,0 +1,3359 @@
+[
+  {
+    "sku": "xbox-nano-controller",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Control XBOX Nano",
+    "slug": "xbox-nano-controller",
+    "status": "ENABLED",
+    "description": "<p>Nuestro control más pequeño, para grandes aventuras. Portátil. De bolsillo. Sin complicaciones.</p><p>Lleva un pedacito de XBOX en tus manos con un control recargable de nivel básico. Conviértelo en tu favorito para jugar donde sea.</p><h3>Hecho para grandes aventuras</h3><p>Entra a Minecraft Dungeons II, Forza Horizon 6 y más (los juegos se venden por separado). Explora juegos de cuatro generaciones de XBOX.</p><h3>Una forma fácil de empezar</h3><p>Ideal para manos pequeñas. Acerca a alguien a los videojuegos. Regálalo, compártelo o juega solo. Empieza a jugar sin una gran configuración.</p>",
+    "shortDescription": "Más juego en tu día a día. Ideal para manos pequeñas, para que toda la familia pueda jugar.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Control XBOX Nano - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "Compra el Control XBOX Nano, un control recargable de nivel básico diseñado para manos pequeñas, para que toda la familia pueda jugar. Obtén la distribución de botones estándar de Xbox en un diseño portátil y de bolsillo.",
+      "keywords": [
+        "xbox",
+        "control",
+        "nano",
+        "control inalámbrico",
+        "control para niños",
+        "videojuegos",
+        "accesorios",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "XBOX"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Control"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Nuevo"
+        ]
+      },
+      {
+        "code": "connectivity",
+        "values": [
+          "Conéctate a las consolas Xbox con la tecnología inalámbrica de Xbox. Conéctate de forma inalámbrica a PC con Windows 10/11, tabletas, iOS, Android y Smart TV compatibles mediante Bluetooth. Admite conexión con cable mediante USB."
+        ]
+      },
+      {
+        "code": "compatible_with",
+        "values": [
+          "Xbox Series X|S",
+          "Xbox One",
+          "Xbox en PC",
+          "Windows",
+          "Android",
+          "iOS"
+        ]
+      },
+      {
+        "code": "includes",
+        "values": [
+          "Control inalámbrico"
+        ]
+      },
+      {
+        "code": "battery",
+        "values": [
+          "Batería interna recargable. Requiere un cable USB-C para cargar, que se vende por separado. Hasta 5 horas de batería."
+        ]
+      },
+      {
+        "code": "battery_life_hours",
+        "values": [
+          "5"
+        ]
+      },
+      {
+        "code": "dimensions",
+        "values": [
+          "133mm x 66.5mm x 36.6mm"
+        ]
+      },
+      {
+        "code": "weight_g",
+        "values": [
+          "101"
+        ]
+      },
+      {
+        "code": "additional_features",
+        "values": [
+          "Botón de acción programable",
+          "Actualizaciones de firmware en segundo plano"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/1145287_MS-Store_Image-Buy-Box-0_2000x2000-1",
+        "label": "Vista frontal del Control XBOX Nano",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/1145287_MS-Store_Image-Gallery-Compare-1-0_2000x20001",
+        "label": "Vista comparativa en ángulo izquierdo del Control XBOX Nano"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/1145287_MS-Store_Image-Gallery-ANL-0_2000x2000-1",
+        "label": "Vista frontal del Control XBOX Nano"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/1145287_MS-Store_Image-Gallery-ANR-0_2000x2000-1",
+        "label": "Vista frontal en ángulo izquierdo del Control XBOX Nano"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/1145287_MS-Store_Image-Gallery-BOB-0_2000x20001",
+        "label": "Vista trasera del Control XBOX Nano"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/1145287_MS-Store_Image-Gallery-Compare-2-0_2000x2000-1",
+        "label": "Control XBOX Nano junto a la consola Xbox Series S"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/1145287_MS-Store_Image-Gallery-TAF-0_2000x2000-1",
+        "label": "Vista de los botones superiores del Control XBOX Nano"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/1145287_MS-Store_Image-Gallery-TOP-0_2000x2000-1",
+        "label": "Vista de los botones inferiores del Control XBOX Nano"
+      }
+    ],
+    "routes": [
+      {
+        "path": "xbox"
+      },
+      {
+        "path": "xbox/accessories"
+      },
+      {
+        "path": "xbox/accessories/controllers"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8WG5VQP0X4G3",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "DR22",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.xbox.com/es-MX/where-to-buy#accessory",
+        "origin": "buy-url"
+      }
+    ]
+  },
+  {
+    "sku": "surface-pro-13-inch-12th-edition",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Surface Pro, 13 pulgadas (12.ª edición)",
+    "slug": "surface-pro-13-inch-12th-edition",
+    "status": "ENABLED",
+    "description": "<p>Surface Pro 2026, 13 pulgadas (12.ª ed.): un 2 en 1 con Snapdragon X2, Windows 11, lápiz y pantalla táctil, NPU integrada, Wi-Fi 7, pantalla PixelSense OLED opcional, hasta 64 GB de memoria y almacenamiento SSD extraíble.</p><p>Para estudiantes, el modo tableta y el lápiz permiten tomar notas a mano, hacer diagramas y bocetos en clase o en el taller, mientras que su diseño ligero y su batería para todo el día aguantan una jornada completa en el campus sin cargador ni otro dispositivo de dibujo.</p><p>Para artistas e ilustradores digitales, el Lápiz Slim, la pantalla PixelSense OLED opcional y la superficie táctil de 120 Hz ofrecen un trazo ágil, colores vivos y entintado preciso sin necesidad de una tableta gráfica.</p><p>Para viajeros, su formato de tableta ligera, el soporte integrado, la pantalla OLED opcional y la batería para todo el día con carga rápida te mantienen entretenido y conectado en aeropuertos, traslados y hoteles sin cargar equipo pesado.</p><p>Para principiantes, el tacto, el teclado, el lápiz y la voz ofrecen varias formas naturales de empezar, para que cada quien use el dispositivo como le resulte más cómodo, sin una curva de aprendizaje pronunciada.</p>",
+    "shortDescription": "Surface Pro 2026, 13 pulgadas (12.ª ed.): un 2 en 1 con Snapdragon X2, Windows 11, lápiz y pantalla táctil, NPU integrada, Wi-Fi 7, pantalla PixelSense OLED opcional, hasta 64 GB de memoria y almacenamiento SSD extraíble.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Surface Pro, 13 pulgadas (12.ª edición) - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "Surface Pro 2026, 13 pulgadas (12.ª ed.): un 2 en 1 con Snapdragon X2, Windows 11, lápiz y pantalla táctil, NPU integrada, Wi-Fi 7, pantalla PixelSense OLED opcional, hasta 64 GB de memoria y almacenamiento SSD extraíble.",
+      "keywords": [
+        "surface",
+        "2 en 1",
+        "copilot+ pc",
+        "windows 11",
+        "black friday",
+        "oferta",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Surface"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "2 en 1"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "featured_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Ahorra hasta $16,000"
+        ]
+      },
+      {
+        "code": "processor",
+        "values": [
+          "Snapdragon® X2 Plus (10 núcleos), con pantalla LCD"
+        ]
+      },
+      {
+        "code": "memory",
+        "values": [
+          "16GB RAM"
+        ]
+      },
+      {
+        "code": "storage",
+        "values": [
+          "256GB SSD"
+        ]
+      },
+      {
+        "code": "color",
+        "values": [
+          "Platino"
+        ]
+      },
+      {
+        "code": "display_size",
+        "values": [
+          "13\""
+        ]
+      },
+      {
+        "code": "configuration_options",
+        "values": [
+          "Procesador: Snapdragon® X2 Plus (10 núcleos), con pantalla LCD, Snapdragon® X2 Elite (12 núcleos), con pantalla OLED",
+          "Color: Duna, Platino, Negro",
+          "Memoria: 16GB RAM, 24GB RAM, 32GB RAM, 64GB RAM",
+          "Almacenamiento: 256GB SSD, 512GB SSD, 1TB SSD"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b00-Surface-Pro-Snapdragon-12Ed-MD-Front",
+        "label": "Surface Pro, 13 pulgadas (12.ª edición), vista frontal",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b01-Surface-Pro-Snapdragon-12Ed-MD-Front-Left",
+        "label": "Surface Pro, 13 pulgadas (12.ª edición), vista frontal izquierda"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b02-Surface-Pro-Snapdragon-12Ed-MD-Rear-Left",
+        "label": "Surface Pro, 13 pulgadas (12.ª edición), vista trasera izquierda"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b03-Surface-Pro-Snapdragon-12Ed-MD-Right-Profile",
+        "label": "Surface Pro, 13 pulgadas (12.ª edición), vista derecha"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b00-Surface-Pro-Snapdragon-12Ed-MB-Front",
+        "label": "Surface Pro, 13 pulgadas (12.ª edición), vista frontal"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b01-Surface-Pro-Snapdragon-12Ed-MB-Front-Left",
+        "label": "Surface Pro, 13 pulgadas (12.ª edición), vista frontal izquierda"
+      }
+    ],
+    "routes": [
+      {
+        "path": "surface"
+      },
+      {
+        "path": "surface/2-in-1"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/black-friday"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8MZBMMCJZPMR",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "94G1",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.microsoft.com/es-mx/surface/worldwide",
+        "origin": "buy-url"
+      }
+    ]
+  },
+  {
+    "sku": "surface-laptop-13-8-inch-8th-edition",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Surface Laptop, 13.8 pulgadas (8.ª edición)",
+    "slug": "surface-laptop-13-8-inch-8th-edition",
+    "status": "ENABLED",
+    "description": "<p>Surface Laptop 2026, 13.8 pulgadas (8.ª ed.): una laptop con Snapdragon X2, Windows 11, pantalla táctil HDR de 120 Hz, NPU integrada, Wi-Fi 7, hasta 64 GB de memoria y almacenamiento SSD extraíble.</p><p>Para estudiantes, su diseño ligero de 13.8 pulgadas, la NPU integrada para herramientas de estudio con IA y la batería para todo el día rinden en clases, tareas e investigación durante toda la jornada escolar sin buscar un cargador.</p><p>Para creadores de contenido, la NPU integrada para herramientas creativas con IA, la batería para todo el día y la pantalla de 13.8 pulgadas permiten editar fotos y videos y producir contenido en cualquier lugar, sin necesidad de un escritorio fijo ni un enchufe cerca.</p><p>Para gamers, el rendimiento del procesador Snapdragon X2, la pantalla táctil HDR de 120 Hz y la batería para todo el día permiten sesiones de juego casuales y en movimiento durante todo el día sin depender de un enchufe.</p><p>Para el uso diario en casa, la pantalla táctil HDR de 120 Hz, la batería para todo el día y el rápido Wi-Fi 7 ofrecen streaming, navegación y tareas cotidianas fluidas desde cualquier habitación sin pensar en el cargador.</p>",
+    "shortDescription": "Surface Laptop 2026, 13.8 pulgadas (8.ª ed.): una laptop con Snapdragon X2, Windows 11, pantalla táctil HDR de 120 Hz, NPU integrada, Wi-Fi 7, hasta 64 GB de memoria y almacenamiento SSD extraíble.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Surface Laptop, 13.8 pulgadas (8.ª edición) - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "Surface Laptop 2026, 13.8 pulgadas (8.ª ed.): una laptop con Snapdragon X2, Windows 11, pantalla táctil HDR de 120 Hz, NPU integrada, Wi-Fi 7, hasta 64 GB de memoria y almacenamiento SSD extraíble.",
+      "keywords": [
+        "surface",
+        "laptop",
+        "copilot+ pc",
+        "windows 11",
+        "black friday",
+        "oferta",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Surface"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Laptop"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "featured_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Ahorra hasta $20,500"
+        ]
+      },
+      {
+        "code": "processor",
+        "values": [
+          "Snapdragon® X2 Plus (10 núcleos)"
+        ]
+      },
+      {
+        "code": "memory",
+        "values": [
+          "16GB RAM"
+        ]
+      },
+      {
+        "code": "storage",
+        "values": [
+          "512GB SSD"
+        ]
+      },
+      {
+        "code": "color",
+        "values": [
+          "Jade"
+        ]
+      },
+      {
+        "code": "display_size",
+        "values": [
+          "13.8\""
+        ]
+      },
+      {
+        "code": "configuration_options",
+        "values": [
+          "Procesador: Snapdragon® X2 Plus (10 núcleos), Snapdragon® X2 Elite (12 núcleos)",
+          "Color: Jade, Platino, Duna, Negro",
+          "Memoria: 16GB RAM, 32GB RAM, 64GB RAM",
+          "Almacenamiento: 512GB SSD, 1TB SSD"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b00-Surface-Laptop-Snapdragon-8Ed-HD-Front",
+        "label": "Surface Laptop, 13.8 pulgadas (8.ª edición), vista frontal",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b01-Surface-Laptop-Snapdragon-8Ed-HD-Left-Angle",
+        "label": "Surface Laptop, 13.8 pulgadas (8.ª edición), vista en ángulo izquierdo"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b02-Surface-Laptop-Snapdragon-8Ed-HD-Top-Down",
+        "label": "Surface Laptop, 13.8 pulgadas (8.ª edición), vista superior"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b03-Surface-Laptop-Snapdragon-8Ed-HD-Rear-Left",
+        "label": "Surface Laptop, 13.8 pulgadas (8.ª edición), vista trasera izquierda"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b00-Surface-Laptop-Snapdragon-8Ed-HR-Front",
+        "label": "Surface Laptop, 13.8 pulgadas (8.ª edición), vista frontal"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b01-Surface-Laptop-Snapdragon-8Ed-HR-Left-Angle",
+        "label": "Surface Laptop, 13.8 pulgadas (8.ª edición), vista en ángulo izquierdo"
+      }
+    ],
+    "routes": [
+      {
+        "path": "surface"
+      },
+      {
+        "path": "surface/laptops"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/black-friday"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8MZBMMCJZPMF",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "65KC",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.microsoft.com/es-mx/surface/worldwide",
+        "origin": "buy-url"
+      }
+    ]
+  },
+  {
+    "sku": "surface-laptop-15-inch-8th-edition",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Surface Laptop, 15 pulgadas (8.ª edición)",
+    "slug": "surface-laptop-15-inch-8th-edition",
+    "status": "ENABLED",
+    "description": "<p>Surface Laptop 2026, 15 pulgadas (8.ª ed.): una laptop con Snapdragon X2, Windows 11, pantalla táctil de 262 PPI, NPU integrada, Wi-Fi 7, hasta 64 GB de memoria y almacenamiento SSD extraíble.</p><p>Para estudiantes, el procesador Snapdragon X2, hasta 64 GB de memoria y la pantalla táctil HDR de 15 pulgadas y 262 PPI manejan cursos exigentes, entornos de programación y proyectos con muchos datos durante largas sesiones de estudio y exámenes.</p><p>Para familias, la gran pantalla táctil de 15 pulgadas y 262 PPI, el lector de tarjetas MicroSDXC Express y la batería para todo el día son ideales para videollamadas compartidas, ver fotos y las tareas diarias de toda la casa.</p><p>Para aficionados a la fotografía, el lector de tarjetas MicroSDXC Express y la pantalla táctil HDR de 15 pulgadas y 262 PPI permiten importar, revisar y editar fotos de alta resolución directamente desde la tarjeta de la cámara sin adaptadores.</p><p>Para el entretenimiento en casa, la pantalla táctil HDR de 15 pulgadas a 120 Hz y la batería para todo el día ofrecen streaming y reproducción de video vívidos y fluidos desde cualquier habitación, sin interrupciones.</p>",
+    "shortDescription": "Surface Laptop 2026, 15 pulgadas (8.ª ed.): una laptop con Snapdragon X2, Windows 11, pantalla táctil de 262 PPI, NPU integrada, Wi-Fi 7, hasta 64 GB de memoria y almacenamiento SSD extraíble.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Surface Laptop, 15 pulgadas (8.ª edición) - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "Surface Laptop 2026, 15 pulgadas (8.ª ed.): una laptop con Snapdragon X2, Windows 11, pantalla táctil de 262 PPI, NPU integrada, Wi-Fi 7, hasta 64 GB de memoria y almacenamiento SSD extraíble.",
+      "keywords": [
+        "surface",
+        "laptop",
+        "copilot+ pc",
+        "windows 11",
+        "black friday",
+        "oferta",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Surface"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Laptop"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "featured_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Ahorra hasta $14,800"
+        ]
+      },
+      {
+        "code": "processor",
+        "values": [
+          "Snapdragon® X2 Plus (10 núcleos)"
+        ]
+      },
+      {
+        "code": "memory",
+        "values": [
+          "16GB RAM"
+        ]
+      },
+      {
+        "code": "storage",
+        "values": [
+          "512GB SSD"
+        ]
+      },
+      {
+        "code": "color",
+        "values": [
+          "Platino"
+        ]
+      },
+      {
+        "code": "display_size",
+        "values": [
+          "15\""
+        ]
+      },
+      {
+        "code": "configuration_options",
+        "values": [
+          "Procesador: Snapdragon® X2 Plus (10 núcleos), Snapdragon® X2 Elite (12 núcleos)",
+          "Color: Platino, Negro",
+          "Memoria: 16GB RAM, 24GB RAM, 32GB RAM, 64GB RAM",
+          "Almacenamiento: 512GB SSD, 1TB SSD"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b00-Surface-Laptop-Snapdragon-8Ed-JD-Front",
+        "label": "Surface Laptop, 15 pulgadas (8.ª edición), vista frontal",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b01-Surface-Laptop-Snapdragon-8Ed-JD-Left-Angle",
+        "label": "Surface Laptop, 15 pulgadas (8.ª edición), vista en ángulo izquierdo"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b02-Surface-Laptop-Snapdragon-8Ed-JD-Top-Down",
+        "label": "Surface Laptop, 15 pulgadas (8.ª edición), vista superior"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b03-Surface-Laptop-Snapdragon-8Ed-JD-Rear-Left",
+        "label": "Surface Laptop, 15 pulgadas (8.ª edición), vista trasera izquierda"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b00-Surface-Laptop-Snapdragon-8Ed-JC-Front",
+        "label": "Surface Laptop, 15 pulgadas (8.ª edición), vista frontal"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b01-Surface-Laptop-Snapdragon-8Ed-JC-Left-Angle",
+        "label": "Surface Laptop, 15 pulgadas (8.ª edición), vista en ángulo izquierdo"
+      }
+    ],
+    "routes": [
+      {
+        "path": "surface"
+      },
+      {
+        "path": "surface/laptops"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/black-friday"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8MZBMMCJZP9W",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "R7PN",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.microsoft.com/es-mx/surface/worldwide",
+        "origin": "buy-url"
+      }
+    ]
+  },
+  {
+    "sku": "surface-laptop-ultra",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Surface Laptop Ultra",
+    "slug": "surface-laptop-ultra",
+    "status": "ENABLED",
+    "description": "<p>Surface Laptop Ultra, la Surface Laptop más potente jamás creada, diseñada con NVIDIA RTX Spark y la arquitectura de GPU Blackwell RTX para ofrecer hasta un petaflop de cómputo de IA y ejecutar localmente modelos de hasta 120 000 millones de parámetros.</p><p>Para creadores, diseñadores y editores de video, Surface Laptop Ultra está hecha para la producción creativa asistida por IA, con una pantalla táctil PixelSense Ultra mini-LED de 15 pulgadas, brillo HDR máximo de hasta 2,000 nits y gran precisión de color para flujos de trabajo visuales exigentes.</p><p>Para desarrolladores, creadores de IA y usuarios técnicos avanzados, está optimizada para experimentar con modelos locales y cargas de trabajo aceleradas, con hasta 128 GB de memoria unificada, asignación dinámica de CPU/GPU y rendimiento sostenido gracias a un sistema térmico totalmente nuevo.</p><p>Para profesionales en movimiento, Surface Laptop Ultra combina alto rendimiento y portabilidad en un diseño delgado y ligero de menos de 18 mm y menos de 2 kg, además de puertos para creadores como lector de tarjetas SD, HDMI, USB-C, USB-A y conector de audio de 3.5 mm.</p>",
+    "shortDescription": "Surface Laptop Ultra, la Surface Laptop más potente jamás creada, diseñada con NVIDIA RTX Spark y la arquitectura de GPU Blackwell RTX para ofrecer hasta un petaflop de cómputo de IA y ejecutar localmente modelos de hasta 120 000 millones de parámetros.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Surface Laptop Ultra - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "Surface Laptop Ultra, la Surface Laptop más potente jamás creada, diseñada con NVIDIA RTX Spark y la arquitectura de GPU Blackwell RTX para ofrecer hasta un petaflop de cómputo de IA y ejecutar localmente modelos de hasta 120 000 millones de parámetros.",
+      "keywords": [
+        "surface",
+        "laptop",
+        "copilot+ pc",
+        "windows 11",
+        "black friday",
+        "oferta",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Surface"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Laptop"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "featured_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Obtén 25 juegos de XBOX gratis"
+        ]
+      },
+      {
+        "code": "processor",
+        "values": [
+          "NVIDIA RTX Spark™ N1X con GPU de 5120 núcleos y CPU de 18 núcleos"
+        ]
+      },
+      {
+        "code": "memory",
+        "values": [
+          "24 GB de memoria unificada"
+        ]
+      },
+      {
+        "code": "storage",
+        "values": [
+          "512 GB SSD"
+        ]
+      },
+      {
+        "code": "color",
+        "values": [
+          "Platino"
+        ]
+      },
+      {
+        "code": "display_size",
+        "values": [
+          "15\""
+        ]
+      },
+      {
+        "code": "configuration_options",
+        "values": [
+          "Procesador: NVIDIA RTX Spark™ N1X con GPU de 5120 núcleos y CPU de 18 núcleos, NVIDIA RTX Spark™ N1X con GPU de 6144 núcleos y CPU de 20 núcleos",
+          "Color: Anochecer, Platino",
+          "Memoria unificada: 24 GB de memoria unificada, 32 GB de memoria unificada, 48 GB de memoria unificada, 64 GB de memoria unificada, 128 GB de memoria unificada",
+          "Almacenamiento (SSD): 512 GB SSD, 1 TB SSD, 2 TB SSD",
+          "Sistema operativo Windows: Windows 11 Home, Windows 11 Pro"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b00-Surface-Laptop-Ultra-NVIDIA-15in-1Ed-Nightfall-Front",
+        "label": "Surface Laptop Ultra, vista frontal",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b01-Surface-Laptop-Ultra-NVIDIA-15in-1Ed-Nightfall-Closed-Attract",
+        "label": "Surface Laptop Ultra, vista cerrada"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b02-Surface-Laptop-Ultra-NVIDIA-15in-1Ed-Nightfall-Top-Down",
+        "label": "Surface Laptop Ultra, vista superior"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b03-Surface-Laptop-Ultra-NVIDIA-15in-1Ed-Nightfall-Rear-Left",
+        "label": "Surface Laptop Ultra, vista trasera izquierda"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b04-Surface-Laptop-Ultra-NVIDIA-15in-1Ed-Duo-Platinum-Nightfall-Attract",
+        "label": "Surface Laptop Ultra"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b00-Surface-Laptop-Ultra-NVIDIA-15in-1Ed-Platinum-Front",
+        "label": "Surface Laptop Ultra, vista frontal"
+      }
+    ],
+    "routes": [
+      {
+        "path": "surface"
+      },
+      {
+        "path": "surface/laptops"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/black-friday"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8WG5VQP0X4B8",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "2ZG8",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.microsoft.com/es-mx/surface/worldwide",
+        "origin": "buy-url"
+      }
+    ]
+  },
+  {
+    "sku": "surface-laptop-for-business-7th-edition-intel",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Surface Laptop para empresas, 13.8 y 15 pulgadas (7.ª edición) | Intel",
+    "slug": "surface-laptop-for-business-7th-edition-intel",
+    "status": "ENABLED",
+    "description": "<p>Surface Laptop para empresas, 7.ª edición, la primera Copilot+ PC creada exclusivamente para empresas, con procesadores Intel® Core™ Ultra (Serie 2) y conectividad 5G opcional. Afronta cargas de trabajo exigentes con un rendimiento potente, batería para todo el día y nuevas experiencias de IA exclusivas de las Copilot+ PC que hacen tu dispositivo más inteligente, rápido y creativo.</p><p>Surface Laptop para empresas de 13.8 o 15 pulgadas (7.ª edición). Incluye pantalla táctil, procesador Intel Core Ultra 5 o 7 (Serie 2), puertos USB-C/USB4, Wi-Fi o 5G, batería de larga duración y funciones de IA.</p>",
+    "shortDescription": "Surface Laptop para empresas, 7.ª edición, la primera Copilot+ PC creada exclusivamente para empresas, con procesadores Intel® Core™ Ultra (Serie 2) y conectividad 5G opcional.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Surface Laptop para empresas, 13.8 y 15 pulgadas (7.ª edición) | Intel - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "Surface Laptop para empresas, 7.ª edición, la primera Copilot+ PC creada exclusivamente para empresas, con procesadores Intel® Core™ Ultra (Serie 2) y conectividad 5G opcional. Afronta cargas de trabajo exigentes con un rendimiento potente y batería para todo el día.",
+      "keywords": [
+        "surface",
+        "laptop",
+        "copilot+ pc",
+        "windows 11",
+        "black friday",
+        "oferta",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Surface"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Laptop"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "featured_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Ahorra hasta $14,000"
+        ]
+      },
+      {
+        "code": "color",
+        "values": [
+          "Platino"
+        ]
+      },
+      {
+        "code": "display_size",
+        "values": [
+          "13.8\" o 15\""
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b00-Surface-Laptop-5G-Platinum-Front-View-COMMR",
+        "label": "Vista frontal de Surface Laptop para empresas de 13.8 pulgadas con 5G en color Platino.",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b01-Surface-Laptop-5G-Platinum-Left-Profile-COMMR",
+        "label": "Vista lateral de Surface Laptop para empresas de 13.8 pulgadas con 5G en color Platino."
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b02-Surface-Laptop-5G-Platinum-Top-Down-COMMR",
+        "label": "Vista superior de Surface Laptop para empresas de 13.8 pulgadas con 5G en color Platino."
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX1B-2000x1500-BB-00",
+        "label": "Vista frontal de Surface Laptop para empresas en color Platino."
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX1B-2000x1500-BB-01",
+        "label": "Vista lateral de Surface Laptop para empresas en color Platino."
+      }
+    ],
+    "routes": [
+      {
+        "path": "surface"
+      },
+      {
+        "path": "surface/business"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/black-friday"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "93DZMW6Q4W2B",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "HRQP",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.microsoft.com/es-mx/surface/worldwide",
+        "origin": "buy-url"
+      }
+    ]
+  },
+  {
+    "sku": "surface-pro-for-business-11th-edition-snapdragon",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Surface Pro para empresas, 13 pulgadas (11.ª edición) | Snapdragon",
+    "slug": "surface-pro-for-business-11th-edition-snapdragon",
+    "status": "ENABLED",
+    "description": "<p>Surface Pro para empresas de 13 pulgadas (11.ª edición). Este 2 en 1 que pasa de tableta a laptop incluye procesador Snapdragon X Elite (12 núcleos) o Plus (10 núcleos), pantalla OLED o LCD, Wi-Fi o 5G y batería de larga duración.</p><p>Surface Pro para empresas de 13 pulgadas, Copilot+ PC. Este 2 en 1 que pasa de tableta a laptop incluye procesador Snapdragon X Elite (12 núcleos) o Plus (10 núcleos), pantalla OLED o LCD, Wi-Fi o 5G y batería de larga duración. Antes conocida como Surface Pro 11 para empresas u 11.ª edición.</p>",
+    "shortDescription": "Surface Pro para empresas de 13 pulgadas (11.ª edición).",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Surface Pro para empresas, 13 pulgadas (11.ª edición) | Snapdragon - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "Surface Pro para empresas de 13 pulgadas (11.ª edición). Este 2 en 1 que pasa de tableta a laptop incluye procesador Snapdragon X Elite (12 núcleos) o Plus (10 núcleos), pantalla OLED o LCD, Wi-Fi o 5G y batería de larga duración.",
+      "keywords": [
+        "surface",
+        "2 en 1",
+        "copilot+ pc",
+        "windows 11",
+        "black friday",
+        "oferta",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Surface"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "2 en 1"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Black Friday"
+        ]
+      },
+      {
+        "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Ahorra hasta $4,300"
+        ]
+      },
+      {
+        "code": "color",
+        "values": [
+          "Platino"
+        ]
+      },
+      {
+        "code": "display_size",
+        "values": [
+          "13\""
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX2B-BB-00",
+        "label": "Vista frontal de Surface Pro para empresas en color Platino.",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX2B-BB-01",
+        "label": "Vista lateral de Surface Pro para empresas en color Platino."
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX2B-BB-02",
+        "label": "Vista frontal de Surface Pro para empresas en color Negro."
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX2B-BB-03",
+        "label": "Vista lateral de Surface Pro para empresas en color Negro."
+      }
+    ],
+    "routes": [
+      {
+        "path": "surface"
+      },
+      {
+        "path": "surface/business"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/black-friday"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8NL1W61JW8ZM",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "GRS3",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.microsoft.com/es-mx/surface/worldwide",
+        "origin": "buy-url"
+      }
+    ]
+  },
+  {
+    "sku": "surface-pro-12-inch-1st-edition",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Surface Pro, 12 pulgadas (1.ª edición)",
+    "slug": "surface-pro-12-inch-1st-edition",
+    "status": "ENABLED",
+    "description": "<p>Surface Pro de 12 pulgadas, 1.ª edición, con la flexibilidad de pasar de tableta a laptop, procesadores Qualcomm Snapdragon X Plus (8 núcleos), pantalla táctil y batería para todo el día.</p>",
+    "shortDescription": "Surface Pro de 12 pulgadas, 1.ª edición, con la flexibilidad de pasar de tableta a laptop, procesadores Qualcomm Snapdragon X Plus (8 núcleos), pantalla táctil y batería para todo el día.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Surface Pro, 12 pulgadas (1.ª edición) - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "Surface Pro de 12 pulgadas, 1.ª edición, con la flexibilidad de pasar de tableta a laptop, procesadores Qualcomm Snapdragon X Plus (8 núcleos), pantalla táctil y batería para todo el día.",
+      "keywords": [
+        "surface",
+        "2 en 1",
+        "copilot+ pc",
+        "windows 11",
+        "black friday",
+        "oferta",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Surface"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "2 en 1"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "featured_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Ahorra hasta $2,300"
+        ]
+      },
+      {
+        "code": "processor",
+        "values": [
+          "Snapdragon® X Plus (8 núcleos)"
+        ]
+      },
+      {
+        "code": "memory",
+        "values": [
+          "8GB RAM"
+        ]
+      },
+      {
+        "code": "storage",
+        "values": [
+          "256GB SSD"
+        ]
+      },
+      {
+        "code": "color",
+        "values": [
+          "Platino"
+        ]
+      },
+      {
+        "code": "display_size",
+        "values": [
+          "12\""
+        ]
+      },
+      {
+        "code": "configuration_options",
+        "values": [
+          "Procesador: Snapdragon® X Plus (8 núcleos)",
+          "Color: Violeta, Océano, Platino",
+          "Red: Wi-Fi",
+          "Memoria: 16GB RAM, 8GB RAM",
+          "Almacenamiento: 256GB SSD, 512GB SSD"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b00-Surface-Pro-12-inch-1Ed-Rational-Ocean-Top-Horizontal",
+        "label": "Surface Pro, 12 pulgadas (1.ª edición), vista superior",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/B01-Surface-Pro-12-inch-1Ed-Rational-Ocean-Front-Left",
+        "label": "Surface Pro, 12 pulgadas (1.ª edición), vista frontal izquierda"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/B02-Surface-Pro-12-inch-1Ed-Rational-Ocean-Rear",
+        "label": "Surface Pro, 12 pulgadas (1.ª edición), vista trasera"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b03-Surface-Pro-Snapdragon-X-Plus-12in-1Ed-Ocean-Profile-Right",
+        "label": "Surface Pro, 12 pulgadas (1.ª edición), vista derecha"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/B04-Surface-Pro-12-inch-1Ed-Family-Rear",
+        "label": "Surface Pro, 12 pulgadas (1.ª edición), vista trasera"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b00-Surface-Pro-12-inch-1Ed-Rational-Violet-Top-Horizontal",
+        "label": "Surface Pro, 12 pulgadas (1.ª edición), vista superior"
+      }
+    ],
+    "routes": [
+      {
+        "path": "surface"
+      },
+      {
+        "path": "surface/2-in-1"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/black-friday"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8MZBMMCJZQV2",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "LB11",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.microsoft.com/es-mx/surface/worldwide",
+        "origin": "buy-url"
+      }
+    ]
+  },
+  {
+    "sku": "surface-laptop-13-inch-1st-edition",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Surface Laptop, 13 pulgadas (1.ª edición)",
+    "slug": "surface-laptop-13-inch-1st-edition",
+    "status": "ENABLED",
+    "description": "<p>Surface Laptop de 13 pulgadas, 1.ª edición. Incluye procesadores Qualcomm Snapdragon X Plus (8 núcleos), pantalla táctil y batería para todo el día.</p>",
+    "shortDescription": "Surface Laptop de 13 pulgadas, 1.ª edición.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Surface Laptop, 13 pulgadas (1.ª edición) - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "Surface Laptop de 13 pulgadas, 1.ª edición. Incluye procesadores Qualcomm Snapdragon X Plus (8 núcleos), pantalla táctil y batería para todo el día.",
+      "keywords": [
+        "surface",
+        "laptop",
+        "copilot+ pc",
+        "windows 11",
+        "black friday",
+        "oferta",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Surface"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Laptop"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Black Friday"
+        ]
+      },
+      {
+        "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Ahorra hasta $2,900"
+        ]
+      },
+      {
+        "code": "processor",
+        "values": [
+          "Snapdragon® X Plus (8 núcleos)"
+        ]
+      },
+      {
+        "code": "memory",
+        "values": [
+          "8GB RAM"
+        ]
+      },
+      {
+        "code": "storage",
+        "values": [
+          "256GB SSD"
+        ]
+      },
+      {
+        "code": "color",
+        "values": [
+          "Platino"
+        ]
+      },
+      {
+        "code": "display_size",
+        "values": [
+          "13\""
+        ]
+      },
+      {
+        "code": "configuration_options",
+        "values": [
+          "Procesador: Snapdragon® X Plus (8 núcleos)",
+          "Color: Violeta, Océano, Platino",
+          "Memoria: 16GB RAM, 8GB RAM",
+          "Almacenamiento: 256GB SSD, 512GB SSD"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b00-Surface-Laptop-13-inch-1Ed-Rational-Ocean-Front",
+        "label": "Surface Laptop, 13 pulgadas (1.ª edición), vista frontal",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/B01-Surface-Laptop-13-inch-1Ed-Rational-Ocean-Front-Left",
+        "label": "Surface Laptop, 13 pulgadas (1.ª edición), vista frontal izquierda"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/B02-Surface-Laptop-13-inch-1Ed-Rational-Ocean-Top",
+        "label": "Surface Laptop, 13 pulgadas (1.ª edición), vista superior"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b03-Surface-Laptop-Snapdragon-X-Plus-13in-1Ed-Ocean-Back",
+        "label": "Surface Laptop, 13 pulgadas (1.ª edición), vista trasera"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/B04-Surface-Laptop-13-inch-1Ed-Family-Floating-All-Colors",
+        "label": "Surface Laptop, 13 pulgadas (1.ª edición) en todos los colores"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b00-Surface-Laptop-13-inch-1Ed-Rational-Violet-Front",
+        "label": "Surface Laptop, 13 pulgadas (1.ª edición), vista frontal"
+      }
+    ],
+    "routes": [
+      {
+        "path": "surface"
+      },
+      {
+        "path": "surface/laptops"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/black-friday"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8MZBMMCJZQV3",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "3HFL",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.microsoft.com/es-mx/surface/worldwide",
+        "origin": "buy-url"
+      }
+    ]
+  },
+  {
+    "sku": "surface-pro-12-inch-2nd-edition",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Surface Pro, 12 pulgadas (2.ª edición)",
+    "slug": "surface-pro-12-inch-2nd-edition",
+    "status": "ENABLED",
+    "description": "<p>Surface Pro, una PC 2 en 1 compacta con Snapdragon X2 Plus que se adapta como tableta, cuaderno de bocetos o laptop. Obtén todo el rendimiento de Windows 11, batería para todo el día e interacciones intuitivas con tacto, lápiz y voz para trabajar y jugar donde sea. El Lápiz Slim y el teclado se venden por separado.</p><p>Para estudiantes y creadores, Surface Pro pasa de las notas a mano y los bocetos a la investigación, la edición y las tareas con interacciones de tacto, lápiz y voz.</p><p>Para viajeros y profesionales en movimiento, el modo tableta hace cómoda la lectura y revisión en el camino, mientras que el modo laptop permite concentrarse en el trabajo dondequiera que estés.</p>",
+    "shortDescription": "Surface Pro, una PC 2 en 1 compacta con Snapdragon X2 Plus que se adapta como tableta, cuaderno de bocetos o laptop.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Surface Pro, 12 pulgadas (2.ª edición) - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "Surface Pro, una PC 2 en 1 compacta con Snapdragon X2 Plus que se adapta como tableta, cuaderno de bocetos o laptop. Obtén todo el rendimiento de Windows 11, batería para todo el día e interacciones intuitivas con tacto, lápiz y voz. El Lápiz Slim y el teclado se venden por separado.",
+      "keywords": [
+        "surface",
+        "2 en 1",
+        "copilot+ pc",
+        "windows 11",
+        "black friday",
+        "oferta",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Surface"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "2 en 1"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Black Friday"
+        ]
+      },
+      {
+        "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Hasta 5% de descuento para estudiantes"
+        ]
+      },
+      {
+        "code": "processor",
+        "values": [
+          "Snapdragon® X2 Plus (6 núcleos)"
+        ]
+      },
+      {
+        "code": "memory",
+        "values": [
+          "16GB RAM"
+        ]
+      },
+      {
+        "code": "storage",
+        "values": [
+          "256GB UFS"
+        ]
+      },
+      {
+        "code": "color",
+        "values": [
+          "Negro"
+        ]
+      },
+      {
+        "code": "display_size",
+        "values": [
+          "12\""
+        ]
+      },
+      {
+        "code": "configuration_options",
+        "values": [
+          "Procesador: Snapdragon® X2 Plus (6 núcleos)",
+          "Color: Violeta, Platino, Negro",
+          "Memoria: 16GB RAM, 24GB RAM",
+          "Almacenamiento: 256GB UFS, 512GB UFS"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b00-Surface-Pro-SnapdragonX2-12-2Ed-Black-Front",
+        "label": "Surface Pro, 12 pulgadas (2.ª edición), vista frontal",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b01-Surface-Pro-SnapdragonX2-12-2Ed-Black-Front-Left",
+        "label": "Surface Pro, 12 pulgadas (2.ª edición), vista frontal izquierda"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b02-Surface-Pro-SnapdragonX2-12-2Ed-Black-Top-Down-Rear",
+        "label": "Surface Pro, 12 pulgadas (2.ª edición), vista superior trasera"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b03-Surface-Pro-SnapdragonX2-12-2Ed-Black-Left-Open",
+        "label": "Surface Pro, 12 pulgadas (2.ª edición), vista izquierda"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b00-Surface-Pro-SnapdragonX2-12-2Ed-Violet-Front",
+        "label": "Surface Pro, 12 pulgadas (2.ª edición), vista frontal"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b01-Surface-Pro-SnapdragonX2-12-2Ed-Violet-Front-Left",
+        "label": "Surface Pro, 12 pulgadas (2.ª edición), vista frontal izquierda"
+      }
+    ],
+    "routes": [
+      {
+        "path": "surface"
+      },
+      {
+        "path": "surface/2-in-1"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/black-friday"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8WG5VQP0X4BW",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "8W3D",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.microsoft.com/es-mx/surface/worldwide",
+        "origin": "buy-url"
+      }
+    ]
+  },
+  {
+    "sku": "xbox-wireless-controller",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Control inalámbrico XBOX",
+    "slug": "xbox-wireless-controller",
+    "status": "ENABLED",
+    "description": "<p>Eleva tu juego con un control diseñado para una mayor comodidad durante el juego. Además, mantén el objetivo con gatillos y botones texturizados, pad direccional híbrido, asignación de botones personalizable y tecnología Bluetooth® para emparejarlo sin problemas.</p><p>Mejora tu experiencia con el Control inalámbrico XBOX. Compatible con XBOX Series X|S, PC Windows, Android e iOS. Personaliza con componentes intercambiables y opciones ilimitadas a través de la aplicación Accesorios de XBOX. 40 horas de batería para sesiones de juego prolongadas. Disfruta de una experiencia inmersiva con funciones adaptables del control. Disponible en Negro carbón, Blanco robot, Azul eléctrico, Rojo pulso, Voltios eléctricos, Rosa intenso y Verde velocidad.</p>",
+    "shortDescription": "Eleva tu juego con un control diseñado para una mayor comodidad durante el juego.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Control inalámbrico XBOX - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "Eleva tu juego con un control diseñado para una mayor comodidad durante el juego. Además, mantén el objetivo con gatillos y botones texturizados, pad direccional híbrido, asignación de botones personalizable y tecnología Bluetooth® para emparejarlo sin problemas.",
+      "keywords": [
+        "xbox",
+        "control",
+        "control inalámbrico",
+        "videojuegos",
+        "accesorios",
+        "black friday",
+        "oferta",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "XBOX"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Control"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Ahorra $300"
+        ]
+      },
+      {
+        "code": "compatible_with",
+        "values": [
+          "Xbox Series X|S",
+          "Xbox One",
+          "Windows",
+          "Android",
+          "iOS"
+        ]
+      },
+      {
+        "code": "color",
+        "values": [
+          "Negro carbón"
+        ]
+      },
+      {
+        "code": "battery_life_hours",
+        "values": [
+          "40"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/gldn-Xbox-Cntrl-Black-b00",
+        "label": "Vista frontal del Control inalámbrico XBOX negro.",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/gldn-Xbox-Cntrl-White-b01-1",
+        "label": "Control inalámbrico Xbox – Blanco robot"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/gldn-Xbox-Cntrl-Blue-b02",
+        "label": "Control inalámbrico Xbox – Azul eléctrico"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b022-Xbox-Wireless-Controller-Shock-Blue",
+        "label": "Vistas frontal y trasera del Control inalámbrico Xbox en Azul eléctrico."
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b02-Xbox-Wireless-Controller-Shock-Blue",
+        "label": "Vista superior del Control inalámbrico Xbox en Azul eléctrico."
+      }
+    ],
+    "routes": [
+      {
+        "path": "xbox"
+      },
+      {
+        "path": "xbox/accessories"
+      },
+      {
+        "path": "xbox/accessories/controllers"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/black-friday"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8XN59CRBSQGZ",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "QP6M",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.xbox.com/es-MX/where-to-buy#accessory",
+        "origin": "buy-url"
+      }
+    ]
+  },
+  {
+    "sku": "xbox-wireless-controller-breaker-special-edition",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Control inalámbrico XBOX – Edición especial Breaker",
+    "slug": "xbox-wireless-controller-breaker-special-edition",
+    "status": "ENABLED",
+    "description": "<p>No te contengas con la serie Edición especial Breaker. Ice Breaker se mantiene siempre fresco con una mezcla de azules helados y escarchados.</p><p>No te contengas con los Controles inalámbricos XBOX Edición especial de la serie Breaker. Con los diseños Ice Breaker, Heart Breaker y Storm Breaker, cada control ofrece un juego inmersivo, 40 horas de batería y compatibilidad total con XBOX Series X|S y PC Windows.</p>",
+    "shortDescription": "No te contengas con la serie Edición especial Breaker.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Control inalámbrico XBOX – Edición especial Breaker - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "No te contengas con la serie Edición especial Breaker. Ice Breaker se mantiene siempre fresco con una mezcla de azules helados y escarchados.",
+      "keywords": [
+        "xbox",
+        "control",
+        "control inalámbrico",
+        "videojuegos",
+        "accesorios",
+        "black friday",
+        "oferta",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "XBOX"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Control"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Ahorra $500"
+        ]
+      },
+      {
+        "code": "compatible_with",
+        "values": [
+          "Xbox Series X|S",
+          "Xbox One",
+          "Windows"
+        ]
+      },
+      {
+        "code": "color",
+        "values": [
+          "Edición especial Ice Breaker"
+        ]
+      },
+      {
+        "code": "battery_life_hours",
+        "values": [
+          "40"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/257427_Image-Buy-Box-0_01_2000x2000",
+        "label": "Ángulo frontal del Control inalámbrico XBOX – Edición especial Ice Breaker",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/257427_Image-Buy-Box-0_02_2000x2000",
+        "label": "Ángulo frontal del Control inalámbrico XBOX – Edición especial Heart Breaker"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/257427_Image-Buy-Box-0_03_2000x2000",
+        "label": "Ángulo frontal del Control inalámbrico XBOX – Edición especial Storm Breaker"
+      }
+    ],
+    "routes": [
+      {
+        "path": "xbox"
+      },
+      {
+        "path": "xbox/accessories"
+      },
+      {
+        "path": "xbox/accessories/controllers"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/black-friday"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8MZBMMCJZNTG",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "WHZ9",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.xbox.com/es-MX/where-to-buy#accessory",
+        "origin": "buy-url"
+      }
+    ]
+  },
+  {
+    "sku": "xbox-elite-wireless-controller-series-2-core",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Control inalámbrico XBOX Elite Series 2 – Core",
+    "slug": "xbox-elite-wireless-controller-series-2-core",
+    "status": "ENABLED",
+    "description": "<p>Descubre el Control inalámbrico XBOX Elite Series 2 – Core, con palancas de tensión ajustable y bloqueos de gatillo más cortos, además de personalización ilimitada con la aplicación Accesorios de XBOX en XBOX Series X|S, XBOX One y PC Windows.</p><p>Mejora tu experiencia con el Control inalámbrico XBOX. Compatible con XBOX Series X|S, PC Windows, Android e iOS. Personaliza con componentes intercambiables y opciones ilimitadas a través de la aplicación Accesorios de XBOX. 40 horas de batería para sesiones de juego prolongadas. Disfruta de una experiencia inmersiva con funciones adaptables del control. Disponible en blanco, azul y rojo.</p>",
+    "shortDescription": "Descubre el Control inalámbrico XBOX Elite Series 2 – Core, con palancas de tensión ajustable y bloqueos de gatillo más cortos, además de personalización ilimitada con la aplicación Accesorios de XBOX en XBOX Series X|S, XBOX One y PC Windows.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Control inalámbrico XBOX Elite Series 2 – Core - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "Descubre el Control inalámbrico XBOX Elite Series 2 – Core, con palancas de tensión ajustable y bloqueos de gatillo más cortos, además de personalización ilimitada con la aplicación Accesorios de XBOX en XBOX Series X|S, XBOX One y PC Windows.",
+      "keywords": [
+        "xbox",
+        "control",
+        "control inalámbrico",
+        "videojuegos",
+        "accesorios",
+        "black friday",
+        "oferta",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "XBOX"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Control"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Ahorra $900"
+        ]
+      },
+      {
+        "code": "compatible_with",
+        "values": [
+          "Xbox Series X|S",
+          "Xbox One",
+          "Windows",
+          "Android",
+          "iOS"
+        ]
+      },
+      {
+        "code": "battery_life_hours",
+        "values": [
+          "40"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/320089_Image-Buy-Box-0_2000x2000-1",
+        "label": "Vista frontal del Control inalámbrico XBOX Elite Series 2 – Core (blanco)",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b00-Xbox-Elite-Controller-right-angle-Series-2-White",
+        "label": "Control inalámbrico XBOX Elite Series 2 – Core en blanco."
+      }
+    ],
+    "routes": [
+      {
+        "path": "xbox"
+      },
+      {
+        "path": "xbox/accessories"
+      },
+      {
+        "path": "xbox/accessories/controllers"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/black-friday"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8V7M3K0BSH52",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "8JFF",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.xbox.com/es-MX/where-to-buy#accessory",
+        "origin": "buy-url"
+      }
+    ]
+  },
+  {
+    "sku": "xbox-elite-wireless-controller-series-2",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Control inalámbrico XBOX Elite Series 2",
+    "slug": "xbox-elite-wireless-controller-series-2",
+    "status": "ENABLED",
+    "description": "<p>El Control inalámbrico XBOX Elite Series 2 ofrece más de 30 formas de jugar como profesional, incluidas palancas de tensión ajustable, nuevos componentes intercambiables, hasta 40 horas de batería recargable y personalización ilimitada con la aplicación Accesorios de XBOX en XBOX One y Windows 10.</p><p>Mejora tu experiencia con el Control inalámbrico XBOX Elite Series 2. Compatible con XBOX Series X|S y PC Windows. Personaliza con componentes intercambiables y opciones ilimitadas a través de la aplicación Accesorios de XBOX. 40 horas de batería para sesiones de juego prolongadas. Disfruta de una experiencia inmersiva con funciones adaptables del control.</p>",
+    "shortDescription": "El Control inalámbrico XBOX Elite Series 2 ofrece más de 30 formas de jugar como profesional, incluidas palancas de tensión ajustable, nuevos componentes intercambiables, hasta 40 horas de batería recargable y personalización ilimitada con la aplicación Accesorios de XBOX en XBOX One y Windows 10.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Control inalámbrico XBOX Elite Series 2 - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "El Control inalámbrico XBOX Elite Series 2 ofrece más de 30 formas de jugar como profesional, incluidas palancas de tensión ajustable, nuevos componentes intercambiables, hasta 40 horas de batería recargable y personalización ilimitada con la aplicación Accesorios de XBOX en XBOX One y Windows 10.",
+      "keywords": [
+        "xbox",
+        "control",
+        "control inalámbrico",
+        "videojuegos",
+        "accesorios",
+        "black friday",
+        "oferta",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "XBOX"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Control"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Ahorra $700"
+        ]
+      },
+      {
+        "code": "compatible_with",
+        "values": [
+          "Xbox Series X|S",
+          "Xbox One",
+          "Windows"
+        ]
+      },
+      {
+        "code": "battery_life_hours",
+        "values": [
+          "40"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/gldn-Xbox-3131-D-b00-1",
+        "label": "Control inalámbrico Xbox Elite negro visto de frente",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/gldn-Xbox-3131-D-b01-1",
+        "label": "Control inalámbrico Xbox Elite negro visto desde atrás"
+      }
+    ],
+    "routes": [
+      {
+        "path": "xbox"
+      },
+      {
+        "path": "xbox/accessories"
+      },
+      {
+        "path": "xbox/accessories/controllers"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/black-friday"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8RSN7J6375GG",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "99WM",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.xbox.com/es-MX/where-to-buy#accessory",
+        "origin": "buy-url"
+      }
+    ]
+  },
+  {
+    "sku": "xbox-wireless-controller-plus-usb-c-cable",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Control inalámbrico XBOX + cable USB-C®",
+    "slug": "xbox-wireless-controller-plus-usb-c-cable",
+    "status": "ENABLED",
+    "description": "<p>Descubre el Control inalámbrico XBOX modernizado, diseñado para una mayor comodidad durante el juego en consolas, PC y celulares o tabletas compatibles. Juega de forma inalámbrica o usa el cable USB-C de 2.7 m incluido para jugar con cable.</p>",
+    "shortDescription": "Descubre el Control inalámbrico XBOX modernizado, diseñado para una mayor comodidad durante el juego en consolas, PC y celulares o tabletas compatibles.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Control inalámbrico XBOX + cable USB-C® - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "Descubre el Control inalámbrico XBOX modernizado, diseñado para una mayor comodidad durante el juego en consolas, PC y celulares o tabletas compatibles. Juega de forma inalámbrica o usa el cable USB-C de 2.7 m incluido para jugar con cable.",
+      "keywords": [
+        "xbox",
+        "control",
+        "control inalámbrico",
+        "videojuegos",
+        "accesorios",
+        "black friday",
+        "oferta",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "XBOX"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Control"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Ahorra $300"
+        ]
+      },
+      {
+        "code": "compatible_with",
+        "values": [
+          "Xbox Series X|S",
+          "Xbox One",
+          "Windows"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/4600923_Image-Buy-Box-0_2555x1555",
+        "label": "Vista frontal del Control inalámbrico XBOX + cable USB-C®",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "xbox"
+      },
+      {
+        "path": "xbox/accessories"
+      },
+      {
+        "path": "xbox/accessories/controllers"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/black-friday"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8T8KCNB1XS3D",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "VP7R",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.xbox.com/es-MX/where-to-buy#accessory",
+        "origin": "buy-url"
+      }
+    ]
+  },
+  {
+    "sku": "xbox-wireless-controller-daystrike-camo-special-edition",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Control inalámbrico XBOX – Edición especial Daystrike Camo",
+    "slug": "xbox-wireless-controller-daystrike-camo-special-edition",
+    "status": "ENABLED",
+    "description": "<p>Descubre el Control inalámbrico XBOX – Edición especial Daystrike Camo, con un llamativo patrón de camuflaje rojo, gris y negro.</p><p>Mejora tu experiencia con el Control inalámbrico XBOX – Edición especial Daystrike Camo. Compatible con XBOX Series X|S y PC Windows. Personaliza con componentes intercambiables y opciones ilimitadas a través de la aplicación Accesorios de XBOX. 40 horas de batería para sesiones de juego prolongadas. Disfruta de una experiencia inmersiva con funciones adaptables del control.</p>",
+    "shortDescription": "Descubre el Control inalámbrico XBOX – Edición especial Daystrike Camo, con un llamativo patrón de camuflaje rojo, gris y negro.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Control inalámbrico XBOX – Edición especial Daystrike Camo - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "Descubre el Control inalámbrico XBOX – Edición especial Daystrike Camo, con un llamativo patrón de camuflaje rojo, gris y negro.",
+      "keywords": [
+        "xbox",
+        "control",
+        "control inalámbrico",
+        "videojuegos",
+        "accesorios",
+        "black friday",
+        "oferta",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "XBOX"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Control"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Ahorra $400"
+        ]
+      },
+      {
+        "code": "compatible_with",
+        "values": [
+          "Xbox Series X|S",
+          "Xbox One",
+          "Windows"
+        ]
+      },
+      {
+        "code": "battery_life_hours",
+        "values": [
+          "40"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/444793_Image-Buy-Box-0_2000x2000",
+        "label": "Control inalámbrico XBOX – Edición especial Daystrike Camo",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "xbox"
+      },
+      {
+        "path": "xbox/accessories"
+      },
+      {
+        "path": "xbox/accessories/controllers"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/black-friday"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "901JF2ZPTLXQ",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "FB4W",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.xbox.com/es-MX/where-to-buy#accessory",
+        "origin": "buy-url"
+      }
+    ]
+  },
+  {
+    "sku": "xbox-wireless-controller-arctic-camo-special-edition",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Control inalámbrico XBOX – Edición especial Arctic Camo",
+    "slug": "xbox-wireless-controller-arctic-camo-special-edition",
+    "status": "ENABLED",
+    "description": "<p>Descubre el Control inalámbrico XBOX – Edición especial Arctic Camo, con un resistente patrón de camuflaje blanco y gris, superficies esculpidas modernas y una geometría refinada.</p><p>Mejora tu experiencia con el Control inalámbrico XBOX – Edición especial Arctic Camo. Compatible con XBOX Series X|S y PC Windows. Personaliza con componentes intercambiables y opciones ilimitadas a través de la aplicación Accesorios de XBOX. 40 horas de batería para sesiones de juego prolongadas. Disfruta de una experiencia inmersiva con funciones adaptables del control.</p>",
+    "shortDescription": "Descubre el Control inalámbrico XBOX – Edición especial Arctic Camo, con un resistente patrón de camuflaje blanco y gris, superficies esculpidas modernas y una geometría refinada.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Control inalámbrico XBOX – Edición especial Arctic Camo - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "Descubre el Control inalámbrico XBOX – Edición especial Arctic Camo, con un resistente patrón de camuflaje blanco y gris, superficies esculpidas modernas y una geometría refinada.",
+      "keywords": [
+        "xbox",
+        "control",
+        "control inalámbrico",
+        "videojuegos",
+        "accesorios",
+        "black friday",
+        "oferta",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "XBOX"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Control"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "black_friday_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Ahorra $400"
+        ]
+      },
+      {
+        "code": "compatible_with",
+        "values": [
+          "Xbox Series X|S",
+          "Xbox One",
+          "Windows"
+        ]
+      },
+      {
+        "code": "battery_life_hours",
+        "values": [
+          "40"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/BuyBox-Xbox-Wireless-Controller-Arctic-Camo-b00",
+        "label": "Vista frontal del Control inalámbrico XBOX – Edición especial Arctic Camo.",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "path": "xbox"
+      },
+      {
+        "path": "xbox/accessories"
+      },
+      {
+        "path": "xbox/accessories/controllers"
+      },
+      {
+        "path": "deals"
+      },
+      {
+        "path": "deals/black-friday"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8QRF79K7JSR6",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "ZHP2",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.xbox.com/es-MX/where-to-buy#accessory",
+        "origin": "buy-url"
+      }
+    ]
+  },
+  {
+    "sku": "surface-laptop-13-8-inch-7th-edition",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Surface Laptop, 13.8 pulgadas (7.ª edición)",
+    "slug": "surface-laptop-13-8-inch-7th-edition",
+    "status": "ENABLED",
+    "description": "<p>Disfruta de un rendimiento increíble, una elegante pantalla de 13.8 pulgadas y una impresionante batería para todo el día con Surface Laptop, 7.ª edición. Elige entre procesadores Snapdragon® X Plus (10 núcleos) o Snapdragon® X Elite (12 núcleos) para impulsar tu día.</p><p>Las Copilot+ PC están diseñadas para experiencias de IA avanzadas que hacen tu dispositivo más inteligente, rápido y creativo, y cada día más eficiente y productivo.</p>",
+    "shortDescription": "Surface Laptop de 13.8 pulgadas (7.ª edición) con procesador Qualcomm Snapdragon X Plus (10 núcleos) o Elite (12 núcleos), pantalla táctil y batería de larga duración.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Surface Laptop, 13.8 pulgadas (7.ª edición) - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "Surface Laptop de 13.8 pulgadas (7.ª edición) con procesador Qualcomm Snapdragon X Plus (10 núcleos) o Elite (12 núcleos), pantalla táctil y batería de larga duración.",
+      "keywords": [
+        "surface",
+        "laptop",
+        "copilot+ pc",
+        "windows 11",
+        "cyber week",
+        "oferta",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Surface"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Laptop"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "featured_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Ahorra hasta $34,200"
+        ]
+      },
+      {
+        "code": "processor",
+        "values": [
+          "Snapdragon® X Elite (12 núcleos)"
+        ]
+      },
+      {
+        "code": "memory",
+        "values": [
+          "16GB RAM"
+        ]
+      },
+      {
+        "code": "storage",
+        "values": [
+          "512GB SSD"
+        ]
+      },
+      {
+        "code": "color",
+        "values": [
+          "Zafiro"
+        ]
+      },
+      {
+        "code": "display_size",
+        "values": [
+          "13.8\""
+        ]
+      },
+      {
+        "code": "configuration_options",
+        "values": [
+          "Procesador: Snapdragon® X Plus (10 núcleos), Snapdragon® X Elite (12 núcleos)",
+          "Color: Zafiro, Negro, Duna, Platino",
+          "Memoria: 16GB RAM, 32GB RAM, 64GB RAM",
+          "Almacenamiento: 512GB SSD, 1TB SSD"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX1C-2000x1500-BB-A-00",
+        "label": "Vista frontal de Surface Laptop en color Zafiro.",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX1C-2000x1500-BB-A-01",
+        "label": "Surface Laptop, 13.8 pulgadas (7.ª edición) en color Zafiro, vista lateral"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX1C-2000x1500-BB-A-02",
+        "label": "Surface Laptop, 13.8 pulgadas (7.ª edición) en color Zafiro, vista superior"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b03-Surface-Laptop-Snapdragon-X-Series-13pt8in-7Ed-15in-7Ed-Duo-Sapphire-Platinum",
+        "label": "Surface Laptop de 13.8 y 15 pulgadas (7.ª edición) en Zafiro y Platino"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX1C-2000x1500-BB-05",
+        "label": "Surface Laptop, 13.8 pulgadas (7.ª edición), vista de puertos"
+      }
+    ],
+    "routes": [
+      {
+        "path": "surface"
+      },
+      {
+        "path": "surface/laptops"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8MZBMMCJZQJK",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "JZCZ",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.microsoft.com/es-mx/surface/worldwide",
+        "origin": "buy-url"
+      }
+    ]
+  },
+  {
+    "sku": "surface-pro-13-inch-11th-edition",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Surface Pro, 13 pulgadas (11.ª edición)",
+    "slug": "surface-pro-13-inch-11th-edition",
+    "status": "ENABLED",
+    "description": "<p>Surface Pro, 11.ª edición. Un rendimiento excepcional, batería para todo el día y nuevas experiencias de IA únicas hacen tu dispositivo más inteligente, rápido y creativo, todo en un diseño flexible que combina la portabilidad de una tableta con la potencia de una laptop.</p><p>Elige entre procesadores Snapdragon® X Plus (10 núcleos) o Snapdragon® X Elite (12 núcleos), con pantalla OLED y 5G opcionales.</p>",
+    "shortDescription": "Surface Pro de 13 pulgadas (11.ª edición) con el potente procesador Snapdragon X Plus (10 núcleos) o Elite (12 núcleos), pantalla táctil y batería de larga duración.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Surface Pro, 13 pulgadas (11.ª edición) - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "Surface Pro de 13 pulgadas (11.ª edición) con el potente procesador Snapdragon X Plus (10 núcleos) o Elite (12 núcleos), pantalla táctil y batería de larga duración.",
+      "keywords": [
+        "surface",
+        "2 en 1",
+        "copilot+ pc",
+        "windows 11",
+        "cyber week",
+        "oferta",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Surface"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "2 en 1"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Ahorra hasta $34,200"
+        ]
+      },
+      {
+        "code": "processor",
+        "values": [
+          "Snapdragon® X Plus (10 núcleos)"
+        ]
+      },
+      {
+        "code": "memory",
+        "values": [
+          "16GB RAM"
+        ]
+      },
+      {
+        "code": "storage",
+        "values": [
+          "512GB SSD"
+        ]
+      },
+      {
+        "code": "color",
+        "values": [
+          "Platino"
+        ]
+      },
+      {
+        "code": "display_size",
+        "values": [
+          "13\""
+        ]
+      },
+      {
+        "code": "configuration_options",
+        "values": [
+          "Procesador: Snapdragon® X Plus (10 núcleos), Snapdragon® X Elite (12 núcleos)",
+          "Pantalla: LCD, OLED",
+          "Color: Platino, Negro, Zafiro, Duna",
+          "Red: Wi-Fi, 5G",
+          "Memoria: 16GB RAM, 32GB RAM, 64GB RAM",
+          "Almacenamiento: 256GB SSD, 512GB SSD, 1TB SSD"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX2C-2000x1500-BB-C-00",
+        "label": "Vista frontal de Surface Pro en color Platino.",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX2C-2000x1500-BB-C-01",
+        "label": "Surface Pro, 13 pulgadas (11.ª edición) en color Platino, vista en ángulo"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX2C-2000x1500-BB-C-02",
+        "label": "Surface Pro, 13 pulgadas (11.ª edición) en color Platino, vista trasera"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b03-Surface-Pro-Snapdragon-X-Series-13in-11Ed-Platinum-Profile-Right",
+        "label": "Surface Pro, 13 pulgadas (11.ª edición) en color Platino, perfil derecho"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX2C-2000x1500-BB-04",
+        "label": "Surface Pro, 13 pulgadas (11.ª edición) con teclado"
+      }
+    ],
+    "routes": [
+      {
+        "path": "surface"
+      },
+      {
+        "path": "surface/2-in-1"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8N9T09P96CMJ",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "DKW2",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.microsoft.com/es-mx/surface/worldwide",
+        "origin": "buy-url"
+      }
+    ]
+  },
+  {
+    "sku": "surface-laptop-15-inch-7th-edition",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Surface Laptop, 15 pulgadas (7.ª edición)",
+    "slug": "surface-laptop-15-inch-7th-edition",
+    "status": "ENABLED",
+    "description": "<p>Más potencia, mayor duración de batería y más puertos: afronta cargas de trabajo exigentes con Surface Laptop, 7.ª edición, con una amplia pantalla de 15 pulgadas y procesadores Snapdragon® X Elite (12 núcleos) de alto rendimiento.</p><p>Las Copilot+ PC están diseñadas para experiencias de IA avanzadas que hacen tu dispositivo más inteligente, rápido y creativo, y cada día más eficiente y productivo.</p>",
+    "shortDescription": "Surface Laptop de 15 pulgadas (7.ª edición) con procesador Qualcomm Snapdragon X Elite (12 núcleos), pantalla táctil y batería de larga duración.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Surface Laptop, 15 pulgadas (7.ª edición) - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "Surface Laptop de 15 pulgadas (7.ª edición) con procesador Qualcomm Snapdragon X Elite (12 núcleos), pantalla táctil y batería de larga duración.",
+      "keywords": [
+        "surface",
+        "laptop",
+        "copilot+ pc",
+        "windows 11",
+        "cyber week",
+        "oferta",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Surface"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Laptop"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Ahorra hasta $16,000"
+        ]
+      },
+      {
+        "code": "processor",
+        "values": [
+          "Snapdragon® X Elite (12 núcleos)"
+        ]
+      },
+      {
+        "code": "memory",
+        "values": [
+          "16GB RAM"
+        ]
+      },
+      {
+        "code": "storage",
+        "values": [
+          "512GB SSD"
+        ]
+      },
+      {
+        "code": "color",
+        "values": [
+          "Platino"
+        ]
+      },
+      {
+        "code": "display_size",
+        "values": [
+          "15\""
+        ]
+      },
+      {
+        "code": "configuration_options",
+        "values": [
+          "Procesador: Snapdragon® X Elite (12 núcleos)",
+          "Color: Platino, Negro",
+          "Memoria: 16GB RAM, 32GB RAM, 64GB RAM",
+          "Almacenamiento: 256GB SSD, 512GB SSD, 1TB SSD"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/B00-Surface-Laptop-AI-7Ed-15-Platinum-02",
+        "label": "Surface Laptop, Copilot+ PC, de 15 pulgadas en color Platino.",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/B01-Surface-Laptop-AI-7Ed-15-Platinum-05",
+        "label": "Surface Laptop, 15 pulgadas (7.ª edición) en color Platino, vista lateral"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/B02-Surface-Laptop-AI-7Ed-15-Platinum-04",
+        "label": "Surface Laptop, 15 pulgadas (7.ª edición) en color Platino, vista superior"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b03-Surface-Laptop-Snapdragon-X-Elite-13pt8in-7Ed-15in-7Ed-Duo-Sapphire-Platinum",
+        "label": "Surface Laptop de 13.8 y 15 pulgadas (7.ª edición) en Zafiro y Platino"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/SPX1C-2000x1500-BB-05",
+        "label": "Surface Laptop (7.ª edición), vista de puertos"
+      }
+    ],
+    "routes": [
+      {
+        "path": "surface"
+      },
+      {
+        "path": "surface/laptops"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8MZBMMCJZQC4",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "B7ZT",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.microsoft.com/es-mx/surface/worldwide",
+        "origin": "buy-url"
+      }
+    ]
+  },
+  {
+    "sku": "surface-pro-for-business-13-inch-12th-edition-intel",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Surface Pro para empresas, 13 pulgadas (12.ª edición) | Intel",
+    "slug": "surface-pro-for-business-13-inch-12th-edition-intel",
+    "status": "ENABLED",
+    "description": "<p>Rendimiento de laptop y flexibilidad de tableta en un solo dispositivo ultraportátil. Los procesadores Intel® Core™ Ultra Serie 3 impulsan aplicaciones exigentes con batería para todo el día, para que resuelvas los flujos de trabajo más complejos con facilidad.</p><p>El 5G opcional te da la flexibilidad de mantenerte conectado y productivo desde cualquier lugar, ya sea en tu escritorio o en movimiento. Windows 11 Pro, Intel AI Boost (50 TOPS), Wi-Fi 7, SSD Gen 4 extraíble y pantalla de 2880 × 1920 con OLED opcional.</p>",
+    "shortDescription": "Surface Pro para empresas, 13 pulgadas (12.ª edición): un 2 en 1 con Windows 11 Pro, procesadores Intel Core Ultra (Serie 3), 5G opcional y pantalla de 2880 × 1920 con OLED opcional.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Surface Pro para empresas, 13 pulgadas (12.ª edición) | Intel - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "Surface Pro para empresas, 13 pulgadas (12.ª edición): un 2 en 1 con Windows 11 Pro, procesadores Intel Core Ultra (Serie 3), 5G opcional y pantalla de 2880 × 1920 con OLED opcional.",
+      "keywords": [
+        "surface",
+        "2 en 1",
+        "empresas",
+        "copilot+ pc",
+        "windows 11",
+        "cyber week",
+        "oferta",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "Surface"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "2 en 1"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "featured_deal",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Ahorra hasta $5,400"
+        ]
+      },
+      {
+        "code": "processor",
+        "values": [
+          "Procesador Intel® Core™ Ultra 5 (Serie 3)"
+        ]
+      },
+      {
+        "code": "memory",
+        "values": [
+          "16GB RAM"
+        ]
+      },
+      {
+        "code": "storage",
+        "values": [
+          "256GB SSD"
+        ]
+      },
+      {
+        "code": "color",
+        "values": [
+          "Negro"
+        ]
+      },
+      {
+        "code": "display_size",
+        "values": [
+          "13\""
+        ]
+      },
+      {
+        "code": "configuration_options",
+        "values": [
+          "Procesador: Intel® Core™ Ultra 5 (Serie 3), Intel® Core™ Ultra 7 (Serie 3)",
+          "Pantalla: LCD, OLED",
+          "Color: Platino, Negro",
+          "Red: Wi-Fi, Wi-Fi + 5G",
+          "Memoria: 16GB RAM, 32GB RAM, 64GB RAM",
+          "Almacenamiento: 256GB SSD, 512GB SSD, 1TB SSD"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b00-Surface-Pro-Intel-13-inch-12Ed-MC-Front",
+        "label": "Surface Pro para empresas en color Platino.",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b01-Surface-Pro-Intel-13-inch-12Ed-MC-Left-Angle",
+        "label": "Vista en ángulo de Surface Pro para empresas en color Platino."
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b02-Surface-Pro-Intel-13-inch-12Ed-MD-Front",
+        "label": "Surface Pro para empresas en color Negro."
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/b03-Surface-Pro-Intel-13-inch-12Ed-MD-Left-Angle",
+        "label": "Vista en ángulo de Surface Pro para empresas en color Negro."
+      }
+    ],
+    "routes": [
+      {
+        "path": "surface"
+      },
+      {
+        "path": "surface/business"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8MZBMMCJZPN4",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "LPC3",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.microsoft.com/es-mx/surface/worldwide",
+        "origin": "buy-url"
+      }
+    ]
+  },
+  {
+    "sku": "xbox-wireless-controller-forza-horizon-6-limited-edition",
+    "source": {
+      "locale": "es-MX"
+    },
+    "name": "Control inalámbrico XBOX – Edición limitada Forza Horizon 6",
+    "slug": "xbox-wireless-controller-forza-horizon-6-limited-edition",
+    "status": "ENABLED",
+    "description": "<p>Explora el impresionante Japón. Inspirado en las sinuosas carreteras Touge de Japón, este control XBOX combina un estilo de alto rendimiento con el espíritu del festival. Sumérgete en la acción de conducción de mundo abierto con empuñaduras con patrón de diamantes en negro y rosa. Obtén hasta 40 horas de batería.</p><p>Parte de la colección de accesorios Edición limitada de Forza Horizon 6. Compatible con XBOX Series X|S y PC Windows.</p>",
+    "shortDescription": "Inspirado en las sinuosas carreteras Touge de Japón, este control XBOX combina un estilo de alto rendimiento con el espíritu del festival.",
+    "visibleIn": [
+      "CATALOG",
+      "SEARCH"
+    ],
+    "metaTags": {
+      "title": "Compra Control inalámbrico XBOX – Edición limitada Forza Horizon 6 - Consulta precio y disponibilidad | Microsoft Store",
+      "description": "Inspirado en las sinuosas carreteras Touge de Japón, este control XBOX combina un estilo de alto rendimiento con el espíritu del festival.",
+      "keywords": [
+        "xbox",
+        "control",
+        "control inalámbrico",
+        "forza horizon 6",
+        "videojuegos",
+        "accesorios",
+        "cyber week",
+        "oferta",
+        "microsoft"
+      ]
+    },
+    "attributes": [
+      {
+        "code": "brand",
+        "values": [
+          "XBOX"
+        ]
+      },
+      {
+        "code": "product_family",
+        "values": [
+          "Dispositivos"
+        ]
+      },
+      {
+        "code": "product_type",
+        "values": [
+          "Control"
+        ]
+      },
+      {
+        "code": "badge",
+        "values": [
+          "Cyber Week"
+        ]
+      },
+      {
+        "code": "cyberweek",
+        "values": [
+          "true"
+        ]
+      },
+      {
+        "code": "deal_description",
+        "values": [
+          "Ahorra $300"
+        ]
+      },
+      {
+        "code": "compatible_with",
+        "values": [
+          "Xbox Series X|S",
+          "Xbox One",
+          "Windows"
+        ]
+      },
+      {
+        "code": "battery_life_hours",
+        "values": [
+          "40"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/394587762-B_Image-Buy-Box-0_01_2000x2000",
+        "label": "Ángulo frontal del Control inalámbrico XBOX – Edición limitada Forza Horizon 6",
+        "roles": [
+          "BASE",
+          "SMALL",
+          "THUMBNAIL"
+        ]
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/394587762-B_Image-Buy-Box-0_02_2000x2000",
+        "label": "Ángulo frontal derecho del Control inalámbrico XBOX – Edición limitada Forza Horizon 6"
+      },
+      {
+        "url": "https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/394587762-B_Image-Buy-Box-0_03_2000x2000",
+        "label": "Ángulo frontal y trasero del Control inalámbrico XBOX – Edición limitada Forza Horizon 6"
+      }
+    ],
+    "routes": [
+      {
+        "path": "xbox"
+      },
+      {
+        "path": "xbox/accessories"
+      },
+      {
+        "path": "xbox/accessories/controllers"
+      }
+    ],
+    "externalIds": [
+      {
+        "id": "8MZBMMCJZPB0",
+        "origin": "microsoft-store-product-id"
+      },
+      {
+        "id": "7521",
+        "origin": "microsoft-store-sku-id"
+      },
+      {
+        "id": "https://www.xbox.com/es-MX/where-to-buy#accessory",
+        "origin": "buy-url"
+      }
+    ]
+  }
+]

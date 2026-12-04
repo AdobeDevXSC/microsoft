@@ -23,7 +23,7 @@
  * Product data is fetched at runtime; nothing about the products is authored.
  * The block hides itself when nothing matches.
  */
-import { CS_FETCH_GRAPHQL, getProductLink } from '../../scripts/commerce.js';
+import { CS_FETCH_GRAPHQL, getProductLink, label } from '../../scripts/commerce.js';
 
 const CONFIG_KEYS = ['urlpath', 'pagesize', 'filter', 'cta'];
 const FALLBACK_PAGE_SIZE = 100;
@@ -130,7 +130,7 @@ function renderCard(product) {
   if (savings >= 0.01) {
     const badge = document.createElement('span');
     badge.className = 'product-carousel-badge';
-    badge.textContent = `Save up to ${formatPrice({ value: savings, currency: final.currency })}`;
+    badge.textContent = label('SaveUpTo', 'Save up to {0}', formatPrice({ value: savings, currency: final.currency }));
     body.append(badge);
   }
 
@@ -143,11 +143,11 @@ function renderCard(product) {
 
   const price = document.createElement('p');
   price.className = 'product-carousel-price';
-  const prefix = from ? 'From ' : '';
+  const prefix = from ? label('FromPrefix', 'From ') : '';
   if (savings >= 0.01) {
     const sr = document.createElement('span');
     sr.className = 'product-carousel-sr';
-    sr.textContent = `Originally ${prefix}${formatPrice(regular)}, now ${prefix}${formatPrice(final)}`;
+    sr.textContent = label('OriginallyNow', 'Originally {0}, now {1}', `${prefix}${formatPrice(regular)}`, `${prefix}${formatPrice(final)}`);
     const visual = document.createElement('span');
     visual.setAttribute('aria-hidden', 'true');
     visual.innerHTML = `${prefix}<s>${formatPrice(regular)}</s> <strong>${formatPrice(final)}</strong>`;
@@ -172,13 +172,13 @@ function renderCard(product) {
 function priceLine(product, savings) {
   const { regular, final } = priceOf(product);
   // configurable devices (Surface) start "From" their lowest configuration
-  const prefix = attributesOf(product).configuration_options ? 'From ' : '';
+  const prefix = attributesOf(product).configuration_options ? label('FromPrefix', 'From ') : '';
   const price = document.createElement('p');
   price.className = 'product-carousel-price';
   if (savings >= 0.01) {
     const sr = document.createElement('span');
     sr.className = 'product-carousel-sr';
-    sr.textContent = `Originally ${prefix}${formatPrice(regular)}, now ${prefix}${formatPrice(final)}`;
+    sr.textContent = label('OriginallyNow', 'Originally {0}, now {1}', `${prefix}${formatPrice(regular)}`, `${prefix}${formatPrice(final)}`);
     const visual = document.createElement('span');
     visual.setAttribute('aria-hidden', 'true');
     visual.innerHTML = `${prefix}<strong>${formatPrice(final)}</strong> <s>${formatPrice(regular)}</s>`;
@@ -236,7 +236,7 @@ function renderOfferCard(product, ctaLabel) {
   const { regular, final } = priceOf(product);
   const savings = regular && final ? regular.value - final.value : 0;
   const deal = attrs.deal_description
-    || (savings >= 0.01 ? `Save up to ${formatPrice({ value: savings, currency: final.currency })}` : '');
+    || (savings >= 0.01 ? label('SaveUpTo', 'Save up to {0}', formatPrice({ value: savings, currency: final.currency })) : '');
   if (deal) {
     const badge = document.createElement('span');
     badge.className = 'product-carousel-badge';
@@ -302,16 +302,16 @@ async function fetchProducts({ urlpath, filters }, pageSize) {
 }
 
 function setupScroller(block, track, status, total) {
-  const button = (dir, label) => {
+  const button = (dir, text) => {
     const b = document.createElement('button');
     b.type = 'button';
     b.className = `product-carousel-${dir}`;
-    b.setAttribute('aria-label', label);
+    b.setAttribute('aria-label', text);
     b.setAttribute('aria-controls', track.id);
     return b;
   };
-  const prev = button('prev', 'Previous products');
-  const next = button('next', 'Next products');
+  const prev = button('prev', label('PreviousProducts', 'Previous products'));
+  const next = button('next', label('NextProducts', 'Next products'));
   const cards = () => [...track.children];
 
   const update = () => {
@@ -324,7 +324,7 @@ function setupScroller(block, track, status, total) {
     });
     const first = items.indexOf(visible[0]) + 1;
     const last = items.indexOf(visible[visible.length - 1]) + 1;
-    if (first > 0) status.textContent = `Showing ${first} through ${last} of ${total} items`;
+    if (first > 0) status.textContent = label('ShowingItems', 'Showing {0} through {1} of {2} items', first, last, total);
     prev.disabled = track.scrollLeft <= 2;
     next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
     const scrollable = track.scrollWidth > track.clientWidth + 2;
@@ -391,7 +391,7 @@ export default async function decorate(block) {
     if (!products.length) { block.hidden = true; return; }
     if (offers) {
       track.removeAttribute('tabindex');
-      track.append(...products.map((p) => renderOfferCard(p, config.cta || 'Shop now')));
+      track.append(...products.map((p) => renderOfferCard(p, config.cta || label('ShopNow', 'Shop now'))));
       status.textContent = `${products.length} deals`;
       return;
     }
