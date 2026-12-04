@@ -30,7 +30,7 @@
 
 .cards-content .cards-content-body h3 {
   margin: 0 0 12px;
-  font-size: 24px;
+  font-size: var(--store-h3-size, 24px);
   font-weight: 600;
   line-height: 1.2;
 }
@@ -87,6 +87,14 @@
 @media (width >= 900px) {
   .cards-content.benefits .cards-content-list {
     grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* breakpoint-exception: on product pages the source keeps 2 benefit cards per row until its
+   1084px desktop grid */
+@media (width >= 900px) and (width < 1084px) {
+  body.store-pdp .cards-content.benefits .cards-content-list {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 

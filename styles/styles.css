@@ -580,6 +580,32 @@ body.store-deals {
   --store-content-width: 1152px;
 }
 
+/* store-pdp sizes follow the source product page's breakpoints (measured on
+   microsoft.com/en-us/d/xbox-nano-controller): h2 24 / 29 / 37px, card h3 21 / 24 / 29px; from
+   1084px the content column is 72.92% of the viewport (933px at 1280, 1050px at 1440), up to
+   1296px */
+body.store-pdp {
+  --store-h2-size: 24px;
+  --store-h3-size: 21px;
+}
+
+/* breakpoint-exception: the source product page switches to its desktop grid at exactly 1084px */
+@media (width >= 1084px) {
+  body.store-pdp {
+    --store-content-width: min(72.92vw, 1296px);
+    --store-h2-size: 29px;
+    --store-h3-size: 24px;
+  }
+}
+
+/* breakpoint-exception: the source product page steps its type up at exactly 1400px */
+@media (width >= 1400px) {
+  body.store-pdp {
+    --store-h2-size: 37px;
+    --store-h3-size: 29px;
+  }
+}
+
 body:is(.store-pdp, .store-deals) main {
   --background-color: #fff;
   --text-color: #000;
@@ -641,6 +667,13 @@ body:is(.store-pdp, .store-deals) main > .section > .default-content-wrapper:fir
   max-width: 622px;
   font-size: var(--store-h2-size);
   text-align: center;
+}
+
+/* store-pdp: centered headings span 2/3 of the column (622px at 1280, 700px at 1440) */
+@media (width >= 1084px) {
+  body.store-pdp main > .section > .default-content-wrapper:first-child h2 {
+    max-width: calc(var(--store-content-width) * 2 / 3);
+  }
 }
 
 /* heading + "See all" above the recommendations (left aligned, like the source) */
