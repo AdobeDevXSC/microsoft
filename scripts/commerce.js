@@ -199,8 +199,11 @@ export function getBlockSku(block) {
   const labelled = rows.map(cells).find(([label]) => label?.toLowerCase() === 'sku');
   if (labelled) return labelled.slice(1).find(Boolean);
   const isSku = (text) => /^[\w.-]+$/.test(text) && text.toLowerCase() !== 'sku';
-  // value cell wins, as in the `sku | value` layout
-  return rows.map((row) => cells(row).filter(isSku).pop()).find(Boolean);
+  const options = ['specs', 'source', 'attributes'];
+  // value cell wins, as in the `sku | value` layout; skip option rows such as `specs | pim`
+  return rows.map(cells)
+    .filter(([label]) => !options.includes(label?.toLowerCase()))
+    .map((row) => row.filter(isSku).pop()).find(Boolean);
 }
 
 /**
