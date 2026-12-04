@@ -292,7 +292,7 @@ export default async function decorate(block) {
   if (renderId !== renderCount) return;
 
   const overviewLabel = labels.Custom?.Overview || 'Overview';
-  const specsLabel = labels.Custom?.TechSpecs || 'Tech specs';
+  const specsLabel = labels.Custom?.TechSpecs || 'Tech Specs';
 
   const fragment = document.createRange().createContextualFragment(`
     <div class="product-details__wrapper">
