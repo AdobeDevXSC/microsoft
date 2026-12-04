@@ -8,6 +8,7 @@ import {
 import { events } from '@dropins/tools/event-bus.js';
 import { initializers } from '@dropins/tools/initializer.js';
 import { FetchGraphQL } from '@dropins/tools/fetch-graphql.js';
+import { setGlobalLocale } from '@dropins/tools/lib.js';
 import { getMetadata } from './aem.js';
 
 // Catalog Service (Adobe Commerce Optimizer) Fetch GraphQL instance
@@ -90,6 +91,8 @@ export async function initializeCommerce() {
   CS_FETCH_GRAPHQL.setEndpoint(getConfigValue('commerce-endpoint'));
   CS_FETCH_GRAPHQL.setFetchGraphQlHeaders((prev) => ({ ...prev, ...getHeaders('cs') }));
   events.enableLogger(false);
+  // drop-in prices and dates follow the page locale (e.g. es-MX formats MXN as $1,199.00)
+  setGlobalLocale(document.documentElement.lang);
   // product images are on Microsoft's Scene7 CDN, which rejects the default `fit`/`crop` params
   initializers.setImageParamKeys({
     width: (v) => ['wid', v ? Math.round(v) : undefined],
