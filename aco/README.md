@@ -79,8 +79,31 @@ cd aco
 npm install
 npm run ingest   # create metadata, categories, products, price books, prices
 npm run reset    # delete only the entities defined in data/ (all locales)
+npm run pim      # sync the PIM sheet to ACO (see below); add -- --dry-run to preview
 ```
 
 Ingestion is asynchronous: a `200` response with `acceptedCount` means the items were queued.
 Verify in the ACO UI or via the Merchandising GraphQL API. Next step after ingesting is to create a
 catalog view and policies in ACO that use the `main` price book.
+
+## PIM sheet
+
+A DA sheet at [`/pim/products`](https://da.live/sheet#/adobedevxsc/microsoft/pim/products) stands in
+for a PIM. It's served at `https://main--microsoft--adobedevxsc.aem.page/pim/products.json` (set
+`PIM_URL` to use another) and is `noindex` via the root `metadata` sheet.
+
+| Tab | Contents |
+|---|---|
+| `attributes` | One row per PIM-owned attribute: `code`, `label`, `dataType` (`TEXT`, `DECIMAL`, ...), `visibleIn` and `filterable` |
+| `products` | One row per SKU: `sku`, `name`, `shortDescription`, then one column per attribute code. Separate multiple values with `;` |
+
+To change product information:
+
+1. Edit the sheet in DA and preview it.
+2. Run `npm run pim`. It merges the sheet over `data/en-US/`, sends the attribute metadata and the
+   changed products to ACO, and saves the result to `data/en-US/` so `npm run ingest` keeps the edits.
+
+To add an attribute, add a row to `attributes` and a column with the same code to `products`. An
+empty cell removes that attribute from the product. Merchandising attributes (deals, badges) and
+SKUs that aren't in `data/en-US/products.json` aren't managed by the sheet. The product-details block
+shows PIM attributes in its Tech specs tab after ACO finishes indexing.

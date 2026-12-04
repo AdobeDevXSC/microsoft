@@ -954,7 +954,9 @@ header .nav-announcement {
   align-items: center;
   justify-content: center;
   box-sizing: border-box;
-  min-height: 40px;
+
+  /* fill the space reserved in styles.css so the header never shrinks back */
+  min-height: max(40px, var(--announcement-height));
   padding: 8px 48px;
   background-color: #882a8b;
   color: #fff;
@@ -1015,7 +1017,7 @@ header .nav-announcement-close::after {
    16px/600 link with no underline and a chevron, left-aligned on mobile, no dismiss) */
 header .nav-announcement.green {
   justify-content: flex-start;
-  min-height: 58px;
+  min-height: max(58px, var(--announcement-height));
   padding: 16px 24px;
   background-color: #107c10;
   letter-spacing: normal;
@@ -1071,7 +1073,8 @@ header nav:not(:has(.nav-discover))::before {
   display: none;
 }
 
-header:not(:has(.nav-discover)) {
+/* only once the nav is built: while header.css loads ahead of it, auto would collapse the header */
+header:has(.header[data-block-status="loaded"]):not(:has(.nav-discover)) {
   height: auto;
 }
 

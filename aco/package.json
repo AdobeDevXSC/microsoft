@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "ingest": "node index.js",
-    "reset": "node reset.js"
+    "reset": "node reset.js",
+    "pim": "node pim.js"
   },
   "engines": {
     "node": ">=20.14.0"
