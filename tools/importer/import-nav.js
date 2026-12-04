@@ -1,9 +1,11 @@
 /* eslint-disable */
 /* global WebImporter */
 
-// Builds the site nav document (/nav) from the Microsoft UHF header on a source page.
+// Builds a nav document from the Microsoft UHF header on a source page: the site nav (/nav)
+// from store pages, the product nav (/nav-product) from product pages (see NAV_PATHS).
 // Output is flat, semantic sections only (no classes/ids/forms) so it round-trips through DA:
-//   0. announcement bar (when the source page has one): text, link, dismiss label
+//   0. announcement bar (when the source page has one): text, link, optional dismiss label,
+//      optional section metadata style (e.g. green)
 //   1. brand: logo link + site brand link
 //   2. contextual (Surface) nav: links and dropdowns (label + nested list), overflow items included
 //   3. All Microsoft megamenu: label, top-row links, headed columns, footer link
@@ -130,18 +132,39 @@ function globalSection(document, hdr) {
   return div;
 }
 
-// Announcement bar under the header (sale pages: purple "This Cyber Week, trade in..." strip).
-// On the source it sits at the top of the page content; on this site it belongs to the header.
+// source alert-bar colour classes -> header announcement styles (purple is the default)
+const ALERT_STYLES = { 'bg-green': 'green' };
+
+// Announcement bar under the header. On the source it sits at the top of the page content;
+// on this site it belongs to the header.
+//   sale pages: purple "This Cyber Week, trade in..." strip with a dismiss button
+//   product pages: green alert bar ("Gift with confidence...") without one
 function announcementSection(document) {
+  const div = document.createElement('div');
   const bar = document.querySelector('reimagine-announcement-v1');
   const label = text(bar?.querySelector('p'));
-  if (!label) return null;
-  const div = document.createElement('div');
-  div.append(para(document, label));
-  const cta = bar.querySelector('a[href]');
+  if (label) {
+    div.append(para(document, label));
+    const cta = bar.querySelector('a[href]');
+    if (cta) div.append(para(document, link(document, cta.href, text(cta))));
+    // plain paragraph = dismiss label; header.js builds the close button
+    div.append(para(document, bar.getAttribute('close-title') || 'Dismiss'));
+    return div;
+  }
+  const alert = document.querySelector('section.alert.announcement-bar-theme');
+  const p = alert?.querySelector('p');
+  if (!p) return null;
+  const cta = p.querySelector('a[href]');
+  const message = text(p).replace(text(cta), '').trim();
+  if (!message) return null;
+  div.append(para(document, message));
   if (cta) div.append(para(document, link(document, cta.href, text(cta))));
-  // plain paragraph = dismiss label; header.js builds the close button
-  div.append(para(document, bar.getAttribute('close-title') || 'Dismiss'));
+  const style = Object.keys(ALERT_STYLES).find((c) => alert.classList.contains(c));
+  if (style) {
+    div.append(WebImporter.Blocks.createBlock(document, {
+      name: 'Section Metadata', cells: { style: ALERT_STYLES[style] },
+    }));
+  }
   return div;
 }
 
@@ -177,6 +200,18 @@ function mobileSection(document, hdr) {
   return div;
 }
 
+// Output document by source page: product pages (/{locale}/d/...) build the product nav
+// (/nav-product, used by pages with `nav: /nav-product` metadata); others build the site nav.
+const NAV_PATHS = [
+  { pattern: /^\/[a-z]{2}-[a-z]{2}\/d\//i, path: '/nav-product' },
+];
+
+function navPath(sourceUrl) {
+  let pathname = '';
+  try { pathname = new URL(sourceUrl).pathname; } catch (e) { /* keep default */ }
+  return NAV_PATHS.find((n) => n.pattern.test(pathname))?.path || '/nav';
+}
+
 // The importer strips <header> before transform(), so the nav is built in onLoad
 // (while the live header exists) and handed over via a placeholder element.
 const HANDOFF_ID = 'eds-nav-import';
@@ -193,7 +228,8 @@ export default {
       await new Promise((r) => { setTimeout(r, 250); });
     }
     // the announcement bar (when the page has one) renders a little after the header
-    for (let i = 0; i < 24 && !document.querySelector('reimagine-announcement-v1 p'); i += 1) {
+    const barReady = () => document.querySelector('reimagine-announcement-v1 p, section.alert.announcement-bar-theme p');
+    for (let i = 0; i < 24 && !barReady(); i += 1) {
       // eslint-disable-next-line no-await-in-loop
       await new Promise((r) => { setTimeout(r, 250); });
     }
@@ -208,8 +244,9 @@ export default {
       });
     document.body.append(out);
   },
-  transform: ({ document }) => {
+  transform: ({ document, url, params }) => {
     const handoff = document.getElementById(HANDOFF_ID);
+    const path = navPath(params?.originalURL || url);
     const main = document.createElement('div');
     // sections are separated by <hr> in the importer's document model
     [...handoff.children].forEach((section, i) => {
@@ -217,6 +254,6 @@ export default {
       main.append(...section.childNodes);
     });
     handoff.remove();
-    return [{ element: main, path: '/nav', report: { title: 'nav', template: 'nav' } }];
+    return [{ element: main, path, report: { title: path.slice(1), template: 'nav' } }];
   },
 };

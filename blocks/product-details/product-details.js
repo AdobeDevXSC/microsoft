@@ -230,7 +230,11 @@ export default async function decorate(block) {
   // containers from a previous decoration still listen for pdp/data
   mounted.splice(0).forEach((instance) => instance?.remove?.());
 
-  decorateTabs($tabs);
+  // pages with a Tech Specs block have page-level Overview (authored) / Tech Specs (PIM) tabs,
+  // which replace the block's own description and catalog-spec tabs
+  const hasTechSpecs = !!document.querySelector('main .tech-specs');
+  if (hasTechSpecs) $tabs.remove();
+  else decorateTabs($tabs);
   block.replaceChildren(fragment);
 
   if (!product) {
@@ -251,12 +255,14 @@ export default async function decorate(block) {
     pdpRendered.render(ProductPrice, {})($price),
     pdpRendered.render(ProductShortDescription, {})($shortDescription),
     pdpRendered.render(ProductOptions, { hideSelectedValue: false })($options),
-    pdpRendered.render(ProductDescription, {})($description),
+    hasTechSpecs ? null : pdpRendered.render(ProductDescription, {})($description),
   ]);
   mounted.push(...instances);
 
-  const specs = events.on('pdp/data', (data) => renderSpecs(data, $specs, $specsTab), { eager: true });
-  mounted.push({ remove: () => specs?.off() });
+  if (!hasTechSpecs) {
+    const specs = events.on('pdp/data', (data) => renderSpecs(data, $specs, $specsTab), { eager: true });
+    mounted.push({ remove: () => specs?.off() });
+  }
 
   const storeUrl = await getMicrosoftStoreUrl(product.sku);
   if (renderId !== renderCount) return;

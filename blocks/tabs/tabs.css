@@ -57,6 +57,53 @@
   outline-offset: 2px;
 }
 
+/* folder variant (source microsoft.com PDP Overview / Tech Specs tabs): centered folder tabs
+   on a full-width 2px #505050 rule; the selected tab (white, 2px #505050 sides, 48px) covers
+   the rule, idle tabs (#f2f2f2, 2px #d2d2d2, 42px) sit on it; 16px/600, 4px top radius */
+.tabs.folder .tabs-list {
+  align-items: flex-end;
+  gap: 0;
+  padding: 0 4px;
+  box-shadow: inset 0 -2px #505050;
+}
+
+.tabs.folder .tabs-tab {
+  position: relative;
+  margin-bottom: 2px;
+  padding: 8px 12px;
+  border: 2px solid #d2d2d2;
+  border-bottom: 0;
+  border-radius: 4px 4px 0 0;
+  background-color: #f2f2f2;
+  color: #505050;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: normal;
+  transition: none;
+}
+
+.tabs.folder .tabs-tab + .tabs-tab {
+  margin-left: -2px;
+}
+
+.tabs.folder .tabs-tab:hover {
+  background-color: #e6e6e6;
+  color: #000;
+}
+
+.tabs.folder .tabs-tab[aria-selected="true"] {
+  z-index: 1;
+  margin-bottom: 0;
+  padding: 12px 12px 10px;
+  border-color: #505050;
+  background-color: #fff;
+  color: #000;
+}
+
+.tabs.folder .tabs-tab:focus-visible {
+  outline-offset: -4px;
+}
+
 /* panels are page sections; hidden ones stay out of layout */
 main > .section.tabs-panel[hidden] {
   display: none;

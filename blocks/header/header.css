@@ -60,10 +60,10 @@ header nav :focus-visible {
   outline-offset: -3px;
 }
 
-/* mobile bar: hamburger · search · centred logo · avatar, then the site-name row */
+/* mobile bar: hamburger · search · centred logo · cart · avatar, then the site-name row */
 header .nav-bar {
   display: grid;
-  grid-template-columns: 28px 26px 1fr auto;
+  grid-template-columns: 28px 26px 1fr auto auto;
   grid-template-rows: var(--header-bar-height) 34px;
   column-gap: 10px;
   align-items: center;
@@ -191,7 +191,7 @@ header .nav-search-toggle::after {
 
 header .nav-account {
   display: flex;
-  grid-area: 1 / 4;
+  grid-area: 1 / 5;
   align-items: center;
   gap: 8px;
   margin-right: 4px;
@@ -587,6 +587,11 @@ header nav.search-open .nav-search-form {
     text-underline-offset: 5px;
   }
 
+  /* open site-link menus only grey the trigger (source UHF contextual dropdowns) */
+  header .nav-sections .nav-trigger[aria-expanded='true'] span {
+    text-decoration: none;
+  }
+
   /* below 1400px the search and sign-in labels collapse to icons (as on the source) */
   header .nav-account {
     margin-right: -8px;
@@ -623,8 +628,10 @@ header nav.search-open .nav-search-form {
     border-bottom: 2px solid #000;
   }
 
+  /* source dropdown rows: 13px text, 53px tall, 24px side padding */
   header .nav-dropdown .nav-link {
     padding: 17px 24px;
+    line-height: 19px;
     white-space: nowrap;
   }
 
@@ -1004,6 +1011,46 @@ header .nav-announcement-close::after {
   transform: translate(-50%, -50%) rotate(-45deg);
 }
 
+/* green variant (source product-page alert bar: #107c10, 16px 24px padding, 16px/24px text,
+   16px/600 link with no underline and a chevron, left-aligned on mobile, no dismiss) */
+header .nav-announcement.green {
+  justify-content: flex-start;
+  min-height: 58px;
+  padding: 16px 24px;
+  background-color: #107c10;
+  letter-spacing: normal;
+  text-align: left;
+}
+
+header .nav-announcement.green a.nav-announcement-link:any-link {
+  margin-left: 0;
+  font-size: 16px;
+  line-height: 24px;
+  text-decoration: none;
+}
+
+header .nav-announcement.green a.nav-announcement-link::after {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-left: 10px;
+  border-top: 1.5px solid currentcolor;
+  border-right: 1.5px solid currentcolor;
+  transform: translateY(-1px) rotate(45deg);
+}
+
+header .nav-announcement.green a.nav-announcement-link:hover {
+  text-decoration: underline;
+}
+
+@media (width >= 900px) {
+  header .nav-announcement.green {
+    justify-content: center;
+    text-align: center;
+  }
+}
+
 header .nav-announcement :focus-visible {
   outline: 2px solid #fff;
   outline-offset: 2px;
@@ -1017,7 +1064,6 @@ header:has(.nav-announcement) {
    and the hamburger menu lists the contextual links above the All Microsoft groups
    (source UHF mobile: 15px items, 43px link rows / 45px group rows, 1px #e6e6e6 dividers) */
 header .nav-bar:not(:has(.nav-discover)) {
-  grid-template-columns: 28px 26px 1fr auto auto;
   grid-template-rows: var(--header-bar-height);
 }
 
@@ -1027,10 +1073,6 @@ header nav:not(:has(.nav-discover))::before {
 
 header:not(:has(.nav-discover)) {
   height: auto;
-}
-
-header .nav-bar:not(:has(.nav-discover)) .nav-account {
-  grid-area: 1 / 5;
 }
 
 header .nav-mega-context .nav-link,
