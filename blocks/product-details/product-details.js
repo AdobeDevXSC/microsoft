@@ -253,7 +253,9 @@ function buildStoreGallery($gallery, labels) {
     trigger.hidden = !images.length;
     if (dialog.open && !images.length) dialog.close();
     dialog.querySelector('.product-details__gallery-dialog-title').textContent = product?.name || '';
-    const count = labels.Custom?.GalleryImageCount || '{0} images';
+    const count = images.length === 1
+      ? labels.Custom?.GalleryImageCountOne || '{0} image'
+      : labels.Custom?.GalleryImageCount || '{0} images';
     dialog.querySelector('.product-details__gallery-dialog-count').textContent = count.replace('{0}', images.length);
     dialog.querySelector('.product-details__gallery-dialog-list').replaceChildren(...images.map((img) => {
       const li = document.createElement('li');
