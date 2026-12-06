@@ -8,8 +8,8 @@ body:is(.store-pdp, .store-deals) main > .section.hero-banner-container > div {
 .hero-banner {
   position: relative;
   overflow: hidden;
-  background-color: #000;
-  color: #fff;
+  background-color: #fff;
+  color: #000;
 }
 
 .hero-banner .hero-banner-media picture,
@@ -42,7 +42,7 @@ body:is(.store-pdp, .store-deals) main > .section.hero-banner-container > div {
 .hero-banner h2,
 .hero-banner h3 {
   margin: 0 0 16px;
-  color: #fff;
+  color: inherit;
   font-size: 29px;
   font-weight: 600;
   line-height: 1.2;
@@ -50,7 +50,7 @@ body:is(.store-pdp, .store-deals) main > .section.hero-banner-container > div {
 
 .hero-banner p {
   margin: 0 0 24px;
-  color: #fff;
+  color: inherit;
 }
 
 .hero-banner p.button-wrapper {
@@ -58,12 +58,14 @@ body:is(.store-pdp, .store-deals) main > .section.hero-banner-container > div {
 }
 
 .hero-banner sup a:any-link {
-  color: #fff;
+  color: inherit;
 }
 
 @media (width >= 900px) {
   .hero-banner {
     min-height: 549px;
+    background-color: #000;
+    color: #fff;
   }
 
   .hero-banner .hero-banner-media {
