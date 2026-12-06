@@ -22,6 +22,9 @@ const experimentationConfig = {
   // .live and custom domains are production: no simulation UI there
   isProd: () => !window.location.hostname.endsWith('.page')
     && window.location.hostname !== 'localhost',
+  // the Sidekick experimentation panel requests Results only when this is set;
+  // until RUM has real data for this host it shows labeled sample data
+  prodHost: 'main--microsoft--adobedevxsc.aem.live',
   audiences: {
     mobile: () => window.innerWidth < 600,
     desktop: () => window.innerWidth >= 600,
