@@ -6,6 +6,17 @@
   background-color: #fff;
 }
 
+/* light cards (default, warm) own their text and link colors, matching the store templates, so
+   they stay readable on pages without one - e.g. block library docs, which use the dark theme */
+.columns-media:not(.dark) .columns-media-inner {
+  --text-color: #000;
+  --background-color: #fff;
+  --link-color: var(--store-accent, #0067b8);
+  --link-hover-color: var(--store-accent-hover, #005da6);
+
+  color: var(--text-color);
+}
+
 .columns-media .columns-media-image {
   order: -1;
 }
