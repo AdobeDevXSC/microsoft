@@ -6,6 +6,7 @@ import {
   fetchPlaceholders,
   getOptionsUIDsFromUrl,
   getProductSku,
+  initializeCommerce,
   loadErrorPage,
   preloadFile,
 } from '../commerce.js';
@@ -17,6 +18,8 @@ export const IMAGES_SIZES = {
 };
 
 await initializeDropin(async () => {
+  // DA's editor can load the block before scripts.js has configured the GraphQL endpoint
+  await initializeCommerce();
   setEndpoint(CS_FETCH_GRAPHQL);
 
   ['api', 'render', 'containers/ProductHeader', 'containers/ProductPrice', 'containers/ProductGallery']

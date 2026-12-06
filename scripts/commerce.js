@@ -82,25 +82,32 @@ export async function getConfigFromSession() {
   return config;
 }
 
+let commerceReady;
+
 /**
  * Initializes the commerce config, the GraphQL client and the global placeholders.
+ * Runs once; later calls return the same promise.
+ * @returns {Promise<void>}
  */
-export async function initializeCommerce() {
-  initializeConfig(await getConfigFromSession());
-  CS_FETCH_GRAPHQL.setEndpoint(getConfigValue('commerce-endpoint'));
-  CS_FETCH_GRAPHQL.setFetchGraphQlHeaders((prev) => ({ ...prev, ...getHeaders('cs') }));
-  events.enableLogger(false);
-  // drop-in prices and dates follow the page locale (e.g. es-MX formats MXN as $1,199.00)
-  initializers.setGlobalLocale(document.documentElement.lang);
-  // product images are on Microsoft's Scene7 CDN, which rejects the default `fit`/`crop` params
-  initializers.setImageParamKeys({
-    width: (v) => ['wid', v ? Math.round(v) : undefined],
-    height: (v) => ['hei', v ? Math.round(v) : undefined],
-    quality: (v) => ['qlt', v ?? 80],
-    auto: () => ['fmt', 'webp'],
-  });
-  // eslint-disable-next-line no-use-before-define
-  await fetchPlaceholders('placeholders/global.json');
+export function initializeCommerce() {
+  commerceReady ??= (async () => {
+    initializeConfig(await getConfigFromSession());
+    CS_FETCH_GRAPHQL.setEndpoint(getConfigValue('commerce-endpoint'));
+    CS_FETCH_GRAPHQL.setFetchGraphQlHeaders((prev) => ({ ...prev, ...getHeaders('cs') }));
+    events.enableLogger(false);
+    // drop-in prices and dates follow the page locale (e.g. es-MX formats MXN as $1,199.00)
+    initializers.setGlobalLocale(document.documentElement.lang);
+    // product images are on Microsoft's Scene7 CDN, which rejects the default `fit`/`crop` params
+    initializers.setImageParamKeys({
+      width: (v) => ['wid', v ? Math.round(v) : undefined],
+      height: (v) => ['hei', v ? Math.round(v) : undefined],
+      quality: (v) => ['qlt', v ?? 80],
+      auto: () => ['fmt', 'webp'],
+    });
+    // eslint-disable-next-line no-use-before-define
+    await fetchPlaceholders('placeholders/global.json');
+  })();
+  return commerceReady;
 }
 
 /**
@@ -269,8 +276,11 @@ export function setJsonLd(data, name) {
 }
 
 /**
- * Sends the visitor to the 404 page.
+ * Sends the visitor to the 404 page. Skipped in DA's Experience Workspace, where leaving
+ * the page drops the editor connection and blanks the canvas.
  */
 export function loadErrorPage() {
+  if (window.location.hostname.endsWith('.preview.da.live')
+    || new URLSearchParams(window.location.search).has('quick-edit')) return;
   window.location.replace('/notfound');
 }

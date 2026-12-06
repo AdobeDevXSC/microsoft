@@ -249,7 +249,9 @@ async function loadEager(doc) {
         console.error('Commerce initialization failed', e);
       }
     }
-    decorateMain(main);
+    // DA quick-edit can replace and decorate main while commerce initializes;
+    // decorating it again re-wraps sections into bogus blocks.
+    if (!main.querySelector(':scope > .section')) decorateMain(main);
     if (commerce) {
       try {
         if (main.querySelector('.product-details')) await import('./initializers/pdp.js');

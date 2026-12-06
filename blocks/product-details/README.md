@@ -29,4 +29,4 @@ The SKU is looked up in this order: the block's `sku` row, then `sku` page metad
 - On pages with a **Tech Specs** block, the page's own Tabs (authored Overview, PIM Tech Specs) replace these tabs: the block shows only the buy box, without the catalog description or specs.
 - No cart. **Buy on Microsoft Store** links to `https://www.microsoft.com/en-us/d/{urlKey}/{microsoft-store-product-id}`, built from the product's `externalIds`. The button is hidden if there's no store id.
 - Writes JSON-LD and the OG/product meta tags.
-- Unknown SKUs redirect to `/notfound`.
+- Unknown SKUs redirect to `/notfound`, except in DA's Experience Workspace, where the block stays empty.
