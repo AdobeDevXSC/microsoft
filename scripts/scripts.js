@@ -19,6 +19,8 @@ import {
 } from './experiment-loader.js';
 
 const experimentationConfig = {
+  // the Sidekick experimentation panel reads RUM results for this host
+  prodHost: 'main--microsoft--adobedevxsc.aem.live',
   // .live and custom domains are production: no simulation UI there
   isProd: () => !window.location.hostname.endsWith('.page')
     && window.location.hostname !== 'localhost',
